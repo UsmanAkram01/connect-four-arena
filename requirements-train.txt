@@ -1,4 +1,4 @@
-# Only needed to train the network (Part 3) and draw charts. Python 3.14 or older.
+# Only needed to train the network and draw charts. Python 3.14 or older.
 -r requirements-dev.txt
 tensorflow==2.22.0
 scikit-learn==1.10.0

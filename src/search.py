@@ -1,4 +1,4 @@
-"""Game-tree search. Part 1: minimax. Part 2 adds alpha-beta and iterative deepening."""
+"""Game-tree search: depth-limited minimax."""
 
 import time
 
@@ -8,7 +8,7 @@ WIN_SCORE = 1_000_000  # every evaluate() result must stay well below this
 
 
 def no_evaluation(board):
-    """Used until Part 2 adds the heuristic: every unfinished position counts as equal."""
+    """Default when no evaluation is given: every unfinished position counts as equal."""
     return 0.0
 
 

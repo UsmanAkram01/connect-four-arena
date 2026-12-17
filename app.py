@@ -1,4 +1,4 @@
-"""Plain Streamlit app: play Connect 4 against an agent. The real design comes in Part 4."""
+"""Plain Streamlit app: play Connect 4 against an agent."""
 
 import streamlit as st
 
