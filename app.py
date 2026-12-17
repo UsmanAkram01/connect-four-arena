@@ -4,8 +4,13 @@ import streamlit as st
 
 from src.agents import RandomAgent
 from src.board import COLUMNS, ROWS, Board
+from src.search import MinimaxAgent
 
-AGENTS = {"Random": RandomAgent}  # name shown in the app -> how to create the agent
+AGENTS = {  # name shown in the app -> how to create the agent
+    "Random": RandomAgent,
+    "Minimax (depth 2)": lambda: MinimaxAgent(2),
+    "Minimax (depth 4)": lambda: MinimaxAgent(4),
+}
 PIECES = {"X": "🔴", "O": "🟡", None: "⚪"}
 
 

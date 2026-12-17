@@ -54,3 +54,13 @@ def test_buttons_are_off_when_the_game_is_over_and_new_game_resets():
     assert all(app.button(key=f"column-{c}").disabled for c in range(7))
     app.button(key="new-game").click().run()
     assert pieces(app) == 0
+
+
+def test_minimax_can_be_chosen_and_blocks_a_line_of_three():
+    app = start()
+    app.selectbox(key="opponent").set_value("Minimax (depth 4)").run()
+    for _ in range(3):
+        app.button(key="column-3").click().run()
+    assert not app.exception
+    column = [app.session_state["boards"][-1].cell(3, row) for row in range(4)]
+    assert column == ["X", "X", "X", "O"]
