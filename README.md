@@ -2,6 +2,8 @@
 
 Play Connect 4 against a computer that looks a few moves ahead.
 
+Play it here: https://usmanakram01.github.io/connect-four-arena/ (the first load takes about 10 seconds)
+
 The project compares ways of choosing a move: random play, minimax, alpha-beta pruning and a small neural network.
 We want to know whether a network trained on labelled positions beats a hand-written scoring function, first at the
 same search depth and then with the same thinking time.
