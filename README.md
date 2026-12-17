@@ -36,7 +36,7 @@ The rules, the opponents and the page are separate files, so each can be changed
 | `src/board.py` | Rules of the game, with the board stored as two integers |
 | `src/agents.py` | What every opponent has in common, and the random one |
 | `src/search.py` | Minimax |
-| `web/index.html` | Runs the same app inside a browser, without a server |
+| `index.html` | Runs the same app inside a browser, without a server |
 | `tests/` | Tests for all of the above |
 
 ## Team
