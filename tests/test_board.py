@@ -104,6 +104,11 @@ def test_mirror_flips_left_and_right():
     assert play([0, 1, 6]).mirror() == play([6, 5, 0])
 
 
+def test_mirror_twice_gives_the_same_board():
+    board = play([0, 1, 6, 3, 3])
+    assert board.mirror().mirror() == board
+
+
 def test_text_display_has_row_one_at_the_bottom():
     lines = str(play([0, 0, 6])).splitlines()
     assert lines[-1] == "1 2 3 4 5 6 7"

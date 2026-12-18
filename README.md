@@ -44,6 +44,7 @@ The rules, the opponents and the page are separate files, so each can be changed
 ## Team
 
 - [@UsmanAkram01](https://github.com/UsmanAkram01)
+- [@OmerSubzwari](https://github.com/OmerSubzwari)
 
 ## Licence
 
