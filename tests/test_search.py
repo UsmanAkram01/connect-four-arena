@@ -1,5 +1,5 @@
 import pytest
-
+import random
 from src.agents import RandomAgent
 from src.board import Board
 from src.search import WIN_SCORE, MinimaxAgent
@@ -101,3 +101,24 @@ def test_alphabeta_agrees_with_minimax_from_the_start():
 
 def test_alphabeta_visits_fewer_positions_than_minimax():
     assert alphabeta(Board(), 4, evaluate)[2] < minimax(Board(), 4, evaluate)[2]
+    
+def random_positions(count, seed=0):
+    """Unfinished positions from random games of different lengths, including the empty board."""
+    rng = random.Random(seed)
+    positions = []
+    while len(positions) < count:
+        board = Board()
+        for _ in range(rng.randrange(0, 30)):
+            board = board.drop(rng.choice(board.legal_moves()))
+            if board.is_over():
+                break
+        if not board.is_over():
+            positions.append(board)
+    return positions
+
+
+@pytest.mark.slow
+@pytest.mark.parametrize("depth", [1, 2, 3, 4, 5])
+def test_alphabeta_gives_exactly_the_same_score_as_minimax(depth):
+    for board in random_positions(200):
+        assert alphabeta(board, depth, evaluate)[0] == minimax(board, depth, evaluate)[0]
