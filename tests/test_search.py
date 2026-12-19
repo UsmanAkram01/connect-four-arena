@@ -3,7 +3,8 @@ import pytest
 from src.agents import RandomAgent
 from src.board import Board
 from src.search import WIN_SCORE, MinimaxAgent
-
+from src.heuristic import evaluate
+from src.search import WIN_SCORE, AlphaBetaAgent, MinimaxAgent, alphabeta, minimax
 
 # X or O to move, and every move loses: the opponent wins 2 or 4 moves from now.
 LOSS_IN_TWO = [6, 0, 4, 3, 0, 2, 5, 3, 6, 5, 2, 3]
@@ -81,3 +82,22 @@ def test_depth_four_beats_random_in_at_least_95_of_100_games():
         wins += board.winner() == minimax_side
     print(f"minimax won {wins} of 100")
     assert wins >= 95
+
+@pytest.mark.parametrize("depth", [1, 2, 5])
+def test_alphabeta_takes_a_win_in_one(depth):
+    move = AlphaBetaAgent(depth).choose(play([0, 0, 1, 1, 2, 2]))
+    assert move.column == 3
+    assert move.score > WIN_SCORE / 2
+
+
+def test_alphabeta_blocks_a_loss_in_one():
+    assert AlphaBetaAgent(2).choose(play([6, 0, 6, 1, 5, 2])).column == 3
+
+
+def test_alphabeta_agrees_with_minimax_from_the_start():
+    score, column, _ = minimax(Board(), 4, evaluate)
+    assert alphabeta(Board(), 4, evaluate)[:2] == (score, column)
+
+
+def test_alphabeta_visits_fewer_positions_than_minimax():
+    assert alphabeta(Board(), 4, evaluate)[2] < minimax(Board(), 4, evaluate)[2]

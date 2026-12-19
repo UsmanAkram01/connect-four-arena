@@ -1,4 +1,4 @@
-"""Game-tree search: depth-limited minimax."""
+"""Game-tree search: depth-limited minimax and alpha-beta."""
 
 import time
 
@@ -50,4 +50,43 @@ class MinimaxAgent:
     def choose(self, board):
         start = time.perf_counter()
         score, column, nodes = minimax(board, self.depth, self.evaluate)
+        return Move(column, score, nodes, self.depth, time.perf_counter() - start)
+
+def alphabeta(board, depth, evaluate, alpha=float("-inf"), beta=float("inf")):
+    """Minimax that skips moves which cannot change the result. Returns (score, column, nodes) like minimax.
+
+    alpha   the score the player to move is already sure of from an earlier move
+    beta    the score the opponent is already sure of, seen from this player's side. If a move here reaches beta,
+            the opponent will never allow this position, so the other moves don't need checking.
+    """
+    if board.last_mover_won:
+        return -(WIN_SCORE + depth), None, 1
+    if board.is_over():
+        return 0.0, None, 1
+    if depth == 0:
+        return evaluate(board), None, 1
+
+    best_score, best_column, nodes = float("-inf"), None, 1
+    for column in board.legal_moves():
+        # The child is scored from the opponent's side, so its window is flipped and negated too.
+        reply_score, _, visited = alphabeta(board.drop(column), depth - 1, evaluate, -beta, -alpha)
+        nodes += visited
+        score = -reply_score
+        if score > best_score:
+            best_score, best_column = score, column
+        alpha = max(alpha, score)
+        if alpha >= beta:
+            break  # the opponent already has a better option earlier on, so stop looking here
+    return best_score, best_column, nodes
+
+
+class AlphaBetaAgent:
+    def __init__(self, depth=5, evaluate=no_evaluation):
+        self.depth = depth
+        self.evaluate = evaluate
+        self.name = f"Alpha-beta (depth {depth})"
+
+    def choose(self, board):
+        start = time.perf_counter()
+        score, column, nodes = alphabeta(board, self.depth, self.evaluate)
         return Move(column, score, nodes, self.depth, time.perf_counter() - start)
