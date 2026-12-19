@@ -1,10 +1,11 @@
-import pytest
 import random
+
+import pytest
+
 from src.agents import RandomAgent
 from src.board import Board
-from src.search import WIN_SCORE, AlphaBetaAgent, IterativeDeepeningAgent, MinimaxAgent, alphabeta, minimax
 from src.heuristic import evaluate
-from src.search import WIN_SCORE, AlphaBetaAgent, MinimaxAgent, alphabeta, minimax
+from src.search import WIN_SCORE, AlphaBetaAgent, IterativeDeepeningAgent, MinimaxAgent, alphabeta, minimax
 
 # X or O to move, and every move loses: the opponent wins 2 or 4 moves from now.
 LOSS_IN_TWO = [6, 0, 4, 3, 0, 2, 5, 3, 6, 5, 2, 3]

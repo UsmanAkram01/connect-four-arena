@@ -26,7 +26,8 @@ streamlit run app.py
 
 On Mac or Linux, replace the two `.venv` lines with `python3.14 -m venv .venv` and `source .venv/bin/activate`.
 
-Run the tests with `python -m pytest`.
+Run the tests with `python -m pytest`. A few slower checks, such as alpha-beta giving the same scores as minimax, run
+with `python -m pytest -m slow` (about a minute and a half).
 
 ## Where the code lives
 
