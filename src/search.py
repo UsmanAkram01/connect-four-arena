@@ -5,7 +5,7 @@ import time
 from src.agents import Move
 
 WIN_SCORE = 1_000_000  # every evaluate() result must stay well below this
-
+CENTRE_FIRST = (3, 2, 4, 1, 5, 0, 6)  # columns from the middle outward: usually the strongest moves first
 
 def no_evaluation(board):
     """Default when no evaluation is given: every unfinished position counts as equal."""
@@ -52,12 +52,13 @@ class MinimaxAgent:
         score, column, nodes = minimax(board, self.depth, self.evaluate)
         return Move(column, score, nodes, self.depth, time.perf_counter() - start)
 
-def alphabeta(board, depth, evaluate, alpha=float("-inf"), beta=float("inf")):
+def alphabeta(board, depth, evaluate, alpha=float("-inf"), beta=float("inf"), ordered=False):
     """Minimax that skips moves which cannot change the result. Returns (score, column, nodes) like minimax.
 
     alpha   the score the player to move is already sure of from an earlier move
     beta    the score the opponent is already sure of, seen from this player's side. If a move here reaches beta,
             the opponent will never allow this position, so the other moves don't need checking.
+    ordered try centre columns first, which finds good moves sooner and so prunes more
     """
     if board.last_mover_won:
         return -(WIN_SCORE + depth), None, 1
@@ -67,9 +68,12 @@ def alphabeta(board, depth, evaluate, alpha=float("-inf"), beta=float("inf")):
         return evaluate(board), None, 1
 
     best_score, best_column, nodes = float("-inf"), None, 1
-    for column in board.legal_moves():
+    moves = board.legal_moves()
+    if ordered:
+        moves = [column for column in CENTRE_FIRST if column in moves]
+    for column in moves:
         # The child is scored from the opponent's side, so its window is flipped and negated too.
-        reply_score, _, visited = alphabeta(board.drop(column), depth - 1, evaluate, -beta, -alpha)
+        reply_score, _, visited = alphabeta(board.drop(column), depth - 1, evaluate, -beta, -alpha, ordered)
         nodes += visited
         score = -reply_score
         if score > best_score:
@@ -81,12 +85,15 @@ def alphabeta(board, depth, evaluate, alpha=float("-inf"), beta=float("inf")):
 
 
 class AlphaBetaAgent:
-    def __init__(self, depth=5, evaluate=no_evaluation):
+    def __init__(self, depth=5, evaluate=no_evaluation, ordered=False):
         self.depth = depth
         self.evaluate = evaluate
-        self.name = f"Alpha-beta (depth {depth})"
+        self.ordered = ordered
+        self.name = f"Alpha-beta (depth {depth}{', centre first' if ordered else ''})"
 
     def choose(self, board):
         start = time.perf_counter()
-        score, column, nodes = alphabeta(board, self.depth, self.evaluate)
+        score, column, nodes = alphabeta(board, self.depth, self.evaluate, ordered=self.ordered)
         return Move(column, score, nodes, self.depth, time.perf_counter() - start)
+    
+    

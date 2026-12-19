@@ -122,3 +122,21 @@ def random_positions(count, seed=0):
 def test_alphabeta_gives_exactly_the_same_score_as_minimax(depth):
     for board in random_positions(200):
         assert alphabeta(board, depth, evaluate)[0] == minimax(board, depth, evaluate)[0]
+
+
+@pytest.mark.parametrize("depth", [1, 2, 3, 4])
+def test_ordering_does_not_change_the_score(depth):
+    for board in random_positions(50):
+        plain = alphabeta(board, depth, evaluate)[0]
+        assert alphabeta(board, depth, evaluate, ordered=True)[0] == plain
+
+
+def test_ordering_visits_fewer_positions():
+    plain = alphabeta(Board(), 6, evaluate)[2]
+    centre_first = alphabeta(Board(), 6, evaluate, ordered=True)[2]
+    assert centre_first < plain
+
+
+def test_ordered_agent_says_so_in_its_name():
+    assert AlphaBetaAgent(5, ordered=True).name == "Alpha-beta (depth 5, centre first)"
+    assert AlphaBetaAgent(5).name == "Alpha-beta (depth 5)"
