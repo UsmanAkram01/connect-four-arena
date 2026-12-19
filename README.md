@@ -8,8 +8,8 @@ The project compares ways of choosing a move: random play, minimax, alpha-beta p
 We want to know whether a network trained on labelled positions beats a hand-written scoring function, first at the
 same search depth and then with the same thinking time.
 
-So far you can play against a random opponent or minimax at depth 2 or 4. Alpha-beta, the neural network and the
-tournament between them aren't built yet.
+So far you can play against a random opponent, minimax at depth 2 or 4, alpha-beta at depth 6, or iterative deepening
+with one second per move. The neural network and the tournament between them aren't built yet.
 
 ## Run the game on your computer
 
@@ -37,7 +37,10 @@ The rules, the opponents and the page are separate files, so each can be changed
 | `app.py` | The page you play on |
 | `src/board.py` | Rules of the game, with the board stored as two integers |
 | `src/agents.py` | What every opponent has in common, and the random one |
-| `src/search.py` | Minimax |
+| `src/heuristic.py` | Scores an unfinished position by counting open lines of four |
+| `src/search.py` | Minimax, alpha-beta and iterative deepening |
+| `experiments/` | Scripts that measure the search and draw charts |
+| `results/` | Measured results, such as how many positions each search visits |
 | `index.html` | Runs the same app inside a browser, without a server |
 | `tests/` | Tests for all of the above |
 

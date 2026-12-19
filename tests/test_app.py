@@ -1,5 +1,5 @@
 """Runs the real app without a browser."""
-
+import pytest
 from streamlit.testing.v1 import AppTest
 
 
@@ -64,3 +64,14 @@ def test_minimax_can_be_chosen_and_blocks_a_line_of_three():
     assert not app.exception
     column = [app.session_state["boards"][-1].cell(3, row) for row in range(4)]
     assert column == ["X", "X", "X", "O"]
+
+@pytest.mark.parametrize("opponent", ["Alpha-beta (depth 6)", "Iterative deepening (1 second)"])
+def test_new_opponents_can_be_chosen_and_stop_a_column_of_four(opponent):
+    app = start()
+    app.selectbox(key="opponent").set_value(opponent).run()
+    for _ in range(3):
+        app.button(key="column-3").click().run()
+    assert not app.exception
+    board = app.session_state["boards"][-1]
+    assert board.winner() != "X"
+    assert "O" in [board.cell(3, row) for row in range(4)]
