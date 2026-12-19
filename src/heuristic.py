@@ -1,0 +1,25 @@
+# To look at all 69 possible lines of four...
+# We can use a heuristic to determine which lines are more likely to be completed. 
+# For example, we can assign a score to each line based on the number of pieces already in that line and the number of empty spaces. 
+# The higher the score, the more likely it is that the line will be completed.
+
+# Across --> 4 col x 6 rows = 24; Up --> 7 col x 3 rows = 21; Diagonal --> 4 x 3 = 12 two times (diag and off-diag), so 24; Total = 69
+
+from src.board import COLUMNS, HEIGHT, ROWS
+
+DIRECTIONS = ((1,0), (0,1), (1,1), (1,-1)) # across, up and both diags
+
+def all_lines():
+    lines = []
+    for col in range(COLUMNS):
+        for row in range(ROWS):
+            for dc, dr in DIRECTIONS:
+                last_col, last_row = col + 3 * dc, row + 3 * dr
+                if 0 <= last_col < COLUMNS and 0 <= last_row < ROWS:
+                    line = 0
+                    for i in range(4): # set to 4 because we are looking for lines of four
+                        line |= 1 << ((col + i * dc) * HEIGHT + row + i * dr)
+                    lines.append(line)
+    return lines
+
+LINES = all_lines()
