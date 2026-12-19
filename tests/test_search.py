@@ -2,7 +2,7 @@ import pytest
 import random
 from src.agents import RandomAgent
 from src.board import Board
-from src.search import WIN_SCORE, MinimaxAgent
+from src.search import WIN_SCORE, AlphaBetaAgent, IterativeDeepeningAgent, MinimaxAgent, alphabeta, minimax
 from src.heuristic import evaluate
 from src.search import WIN_SCORE, AlphaBetaAgent, MinimaxAgent, alphabeta, minimax
 
@@ -140,3 +140,40 @@ def test_ordering_visits_fewer_positions():
 def test_ordered_agent_says_so_in_its_name():
     assert AlphaBetaAgent(5, ordered=True).name == "Alpha-beta (depth 5, centre first)"
     assert AlphaBetaAgent(5).name == "Alpha-beta (depth 5)"
+    
+"-----"
+
+def test_trying_a_move_first_does_not_change_the_score():
+    plain = alphabeta(Board(), 5, evaluate)[0]
+    for column in range(7):
+        assert alphabeta(Board(), 5, evaluate, ordered=True, first=column)[0] == plain
+
+
+def test_deepening_always_returns_a_legal_move():
+    agent = IterativeDeepeningAgent(0.02, evaluate)
+    for board in random_positions(30, seed=2):
+        assert agent.choose(board).column in board.legal_moves()
+
+
+def test_deepening_stays_close_to_the_time_limit():
+    move = IterativeDeepeningAgent(0.2, evaluate).choose(Board())
+    assert move.seconds < 0.3
+
+
+def test_more_time_reaches_deeper():
+    quick = IterativeDeepeningAgent(0.02, evaluate).choose(Board())
+    slow = IterativeDeepeningAgent(0.3, evaluate).choose(Board())
+    assert slow.depth > quick.depth
+
+
+def test_deepening_stops_as_soon_as_it_sees_a_win():
+    move = IterativeDeepeningAgent(1.0, evaluate).choose(play([0, 0, 1, 1, 2, 2]))
+    assert (move.column, move.depth) == (3, 1)
+    assert move.seconds < 0.5
+
+
+def test_deepening_stops_when_the_board_is_nearly_full():
+    almost_full = play([int(c) for c in "01010110101023232332323245454554545466666"])
+    move = IterativeDeepeningAgent(1.0, evaluate).choose(almost_full)
+    assert move.depth == 1
+    assert move.seconds < 0.5
