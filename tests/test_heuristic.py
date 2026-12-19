@@ -42,3 +42,9 @@ def test_swapping_the_players_flips_the_sign():
 def test_scores_stay_far_below_a_win():
     for board in random_positions(200, seed=1):
         assert abs(evaluate(board)) < WIN_SCORE / 100
+        
+        
+def test_centre_piece_gets_a_bonus(): # Bonus points
+    from src.heuristic import CENTRE_BONUS
+    assert evaluate(Board().drop(0)) == -3  # corner: 3 lines, no bonus
+    assert evaluate(Board().drop(3)) == -(7 + CENTRE_BONUS)  # centre: 7 lines plus the bonus
