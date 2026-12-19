@@ -23,3 +23,16 @@ def all_lines():
     return lines
 
 LINES = all_lines()
+
+LINE_SCORES = [0, 1, 4, 16]  # a line with 0, 1, 2 or 3 pieces of one player and none of the other
+
+
+def evaluate(board): # def score for the player to move, +ve is good, -ve is bad (good for opponent)
+    score = 0
+    for line in LINES:
+        mine = (board.mine & line).bit_count()
+        theirs = (board.theirs & line).bit_count()
+        if mine and theirs:
+            continue  # both players are in this line, so nobody can complete it
+        score += LINE_SCORES[mine] - LINE_SCORES[theirs]
+    return score
