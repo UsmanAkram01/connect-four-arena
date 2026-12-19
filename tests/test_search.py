@@ -177,3 +177,25 @@ def test_deepening_stops_when_the_board_is_nearly_full():
     move = IterativeDeepeningAgent(1.0, evaluate).choose(almost_full)
     assert move.depth == 1
     assert move.seconds < 0.5
+    
+    
+def play_match(agent, opponent, openings=10, seed=0):
+    """Games from random 2-move openings, each played twice with sides swapped. Returns agent's wins."""
+    rng = random.Random(seed)
+    wins = 0
+    for _ in range(openings):
+        opening = [rng.randrange(7), rng.randrange(7)]
+        for agent_side in ("X", "O"):
+            board = play(opening)
+            while not board.is_over():
+                player = agent if board.player == agent_side else opponent
+                board = board.drop(player.choose(board).column)
+            wins += board.winner() == agent_side
+    return wins
+
+
+@pytest.mark.slow
+def test_iterative_deepening_clearly_beats_depth_four_minimax():
+    wins = play_match(IterativeDeepeningAgent(0.1, evaluate), MinimaxAgent(4))
+    print(f"iterative deepening won {wins} of 20")
+    assert wins >= 16
