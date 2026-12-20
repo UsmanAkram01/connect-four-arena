@@ -4,13 +4,17 @@ import streamlit as st
 
 from src.agents import RandomAgent
 from src.board import COLUMNS, ROWS, Board
-from src.search import MinimaxAgent
+from src.heuristic import evaluate
+from src.search import AlphaBetaAgent, IterativeDeepeningAgent, MinimaxAgent
 
 AGENTS = {  # name shown in the app -> how to create the agent
     "Random": RandomAgent,
     "Minimax (depth 2)": lambda: MinimaxAgent(2),
     "Minimax (depth 4)": lambda: MinimaxAgent(4),
+    "Alpha-beta (depth 6)": lambda: AlphaBetaAgent(6, evaluate, ordered=True),
+    "Iterative deepening (1 second)": lambda: IterativeDeepeningAgent(1.0, evaluate),
 }
+
 PIECES = {"X": "🔴", "O": "🟡", None: "⚪"}
 
 
