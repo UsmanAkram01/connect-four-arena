@@ -65,7 +65,7 @@ def test_minimax_can_be_chosen_and_blocks_a_line_of_three():
     column = [app.session_state["boards"][-1].cell(3, row) for row in range(4)]
     assert column == ["X", "X", "X", "O"]
 
-@pytest.mark.parametrize("opponent", ["Alpha-beta (depth 6)", "Iterative deepening (1 second)"])
+@pytest.mark.parametrize("opponent", ["Alpha-beta (depth 6)", "Iterative deepening (1 second)", "Network (alpha-beta depth 4)"])
 def test_new_opponents_can_be_chosen_and_stop_a_column_of_four(opponent):
     app = start()
     app.selectbox(key="opponent").set_value(opponent).run()
