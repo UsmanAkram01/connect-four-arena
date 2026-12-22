@@ -1,0 +1,2 @@
+chosen,hidden_layers,net_a_selfplay_val_macro_f1,net_b_selfplay_val_macro_f1
+Net B,256-128,0.4341,0.5418

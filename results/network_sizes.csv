@@ -1,0 +1,4 @@
+hidden_layers,parameters,epochs,seconds,val_macro_f1
+64,5635,60,23.7,0.6859
+128-64,19331,29,18.8,0.717
+256-128,55043,26,28.0,0.736
