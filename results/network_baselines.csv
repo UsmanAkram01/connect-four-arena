@@ -1,0 +1,5 @@
+model,data,macro_f1,accuracy
+always win,UCI validation,0.2647,0.6583
+always win,UCI test,0.2646,0.6582
+logistic regression,UCI validation,0.4997,0.7562
+logistic regression,UCI test,0.4993,0.7547
