@@ -1,0 +1,1501 @@
+x_agent,o_agent,opening,result,moves,plies,x_mean_depth,o_mean_depth,x_mean_seconds,o_mean_seconds,x_nodes,o_nodes
+Random,Minimax d4 (heuristic),6363,O,6363026612510100,16,0.0,4.0,0.0,0.0336,0,14505
+Minimax d4 (heuristic),Random,6363,X,6363663536363,13,4.0,0.0,0.0401,0.0,11874,0
+Random,Minimax d4 (heuristic),0243,O,0243035400244363,16,0.0,4.0,0.0,0.0366,0,15328
+Minimax d4 (heuristic),Random,0243,X,0243364324234633660642224600011,31,4.0,0.0,0.0279,0.0,21325,0
+Random,Minimax d4 (heuristic),3662,O,366262535262,12,0.0,4.0,0.0,0.0447,0,10202
+Minimax d4 (heuristic),Random,3662,X,3662202435435,13,4.0,0.0,0.0449,0.0,13007,0
+Random,Minimax d4 (heuristic),3241,O,324165432403423535,18,0.0,4.0,0.0,0.0399,0,17929
+Minimax d4 (heuristic),Random,3241,X,3241211022143,13,4.0,0.0,0.0408,0.0,12710,0
+Random,Minimax d4 (heuristic),4121,O,412153526161,12,0.0,4.0,0.0,0.0377,0,9916
+Minimax d4 (heuristic),Random,4121,X,4121411335225,13,4.0,0.0,0.0377,0.0,12443,0
+Random,Minimax d4 (heuristic),6046,O,604623634334142211,18,0.0,4.0,0.0,0.0372,0,18668
+Minimax d4 (heuristic),Random,6046,X,6046345,7,4.0,0.0,0.0342,0.0,4783,0
+Random,Minimax d4 (heuristic),2456,O,245652223510236150,18,0.0,4.0,0.0,0.0336,0,17101
+Minimax d4 (heuristic),Random,2456,X,245642502026224663333,21,4.0,0.0,0.0291,0.0,19045,0
+Random,Minimax d4 (heuristic),4120,O,4120012131,10,0.0,4.0,0.0,0.0347,0,7465
+Minimax d4 (heuristic),Random,4120,X,4120152041424,13,4.0,0.0,0.0393,0.0,12973,0
+Random,Minimax d4 (heuristic),5065,O,506563433422,12,0.0,4.0,0.0,0.0393,0,10369
+Minimax d4 (heuristic),Random,5065,X,5065334,7,4.0,0.0,0.0371,0.0,4867,0
+Random,Minimax d4 (heuristic),2340,O,23401211313101,14,0.0,4.0,0.0,0.0389,0,13115
+Minimax d4 (heuristic),Random,2340,X,23403142414,11,4.0,0.0,0.0486,0.0,10504,0
+Random,Minimax d4 (heuristic),2324,O,23241506,8,0.0,4.0,0.0,0.0425,0,4867
+Minimax d4 (heuristic),Random,2324,X,23243652411,11,4.0,0.0,0.0398,0.0,9389,0
+Random,Minimax d4 (heuristic),5143,O,51430443155363,14,0.0,4.0,0.0,0.0379,0,12445
+Minimax d4 (heuristic),Random,5143,X,51433202312211323,17,4.0,0.0,0.0395,0.0,17729,0
+Random,Minimax d4 (heuristic),3642,O,3642235332444555,16,0.0,4.0,0.0,0.0422,0,15888
+Minimax d4 (heuristic),Random,3642,X,3642312624353,13,4.0,0.0,0.0439,0.0,13002,0
+Random,Minimax d4 (heuristic),0640,O,06402303336211,14,0.0,4.0,0.0,0.0439,0,13271
+Minimax d4 (heuristic),Random,0640,X,064031311542542,15,4.0,0.0,0.0383,0.0,15017,0
+Random,Minimax d4 (heuristic),0563,O,05636204,8,0.0,4.0,0.0,0.0487,0,4867
+Minimax d4 (heuristic),Random,0563,X,056333305423234,15,4.0,0.0,0.056,0.0,14044,0
+Random,Minimax d4 (heuristic),5665,O,5665333302122414,16,0.0,4.0,0.0,0.0472,0,15812
+Minimax d4 (heuristic),Random,5665,X,566552251621232,15,4.0,0.0,0.0428,0.0,16000,0
+Random,Minimax d4 (heuristic),5043,O,50434112,8,0.0,4.0,0.0,0.0335,0,4867
+Minimax d4 (heuristic),Random,5043,X,5043344214202001101,19,4.0,0.0,0.0367,0.0,19859,0
+Random,Minimax d4 (heuristic),6621,O,662112323354315525511213325644,30,0.0,4.0,0.0,0.0267,0,24783
+Minimax d4 (heuristic),Random,6621,X,6621113034240,13,4.0,0.0,0.0387,0.0,12972,0
+Random,Minimax d4 (heuristic),5256,O,5256254462434140,16,0.0,4.0,0.0,0.0419,0,15465
+Minimax d4 (heuristic),Random,5256,X,5256213422354,13,4.0,0.0,0.036,0.0,12918,0
+Random,Minimax d4 (heuristic),0141,O,014135433403356151,18,0.0,4.0,0.0,0.0338,0,17734
+Minimax d4 (heuristic),Random,0141,X,014112212331252,15,4.0,0.0,0.035,0.0,15409,0
+Random,Minimax d4 (heuristic),1616,O,16165102336501653344,20,0.0,4.0,0.0,0.0364,0,20939
+Minimax d4 (heuristic),Random,1616,X,161631240,9,4.0,0.0,0.0348,0.0,7540,0
+Random,Minimax d4 (heuristic),4300,O,430063222411,12,0.0,4.0,0.0,0.0408,0,10250
+Minimax d4 (heuristic),Random,4300,X,4300303146313,13,4.0,0.0,0.0549,0.0,13153,0
+Random,Minimax d4 (heuristic),2430,O,24303243541255,14,0.0,4.0,0.0,0.0404,0,13075
+Minimax d4 (heuristic),Random,2430,X,24303125150,11,4.0,0.0,0.0323,0.0,9524,0
+Random,Minimax d4 (heuristic),2425,O,24252254236424,14,0.0,4.0,0.0,0.0315,0,11005
+Minimax d4 (heuristic),Random,2425,X,242533232,9,4.0,0.0,0.0389,0.0,7499,0
+Random,Minimax d4 (heuristic),0426,O,0426555122013121,16,0.0,4.0,0.0,0.0405,0,16068
+Minimax d4 (heuristic),Random,0426,X,0426341,7,4.0,0.0,0.0361,0.0,4867,0
+Random,Minimax d4 (heuristic),4164,O,416435632241,12,0.0,4.0,0.0,0.0376,0,9390
+Minimax d4 (heuristic),Random,4164,X,4164433635343,13,4.0,0.0,0.038,0.0,12532,0
+Random,Minimax d4 (heuristic),4423,O,4423341322236031,16,0.0,4.0,0.0,0.0352,0,15228
+Minimax d4 (heuristic),Random,4423,X,44233224423422353,17,4.0,0.0,0.034,0.0,15938,0
+Random,Minimax d4 (heuristic),0463,O,0463534363,10,0.0,4.0,0.0,0.0366,0,7458
+Minimax d4 (heuristic),Random,0463,X,04632341334012201,17,4.0,0.0,0.0369,0.0,18541,0
+Random,Minimax d4 (heuristic),2412,O,241203235120,12,0.0,4.0,0.0,0.0326,0,9206
+Minimax d4 (heuristic),Random,2412,X,2412350,7,4.0,0.0,0.0355,0.0,4867,0
+Random,Minimax d4 (heuristic),1161,O,116103001030033262,18,0.0,4.0,0.0,0.0313,0,14847
+Minimax d4 (heuristic),Random,1161,X,116136210,9,4.0,0.0,0.0326,0.0,6745,0
+Random,Minimax d4 (heuristic),0452,O,04521162551044546232,20,0.0,4.0,0.0,0.0376,0,20205
+Minimax d4 (heuristic),Random,0452,X,0452152440462113232,19,4.0,0.0,0.0382,0.0,20586,0
+Random,Minimax d4 (heuristic),3005,O,30050003636303,14,0.0,4.0,0.0,0.0347,0,11520
+Minimax d4 (heuristic),Random,3005,X,300536353,9,4.0,0.0,0.0392,0.0,7710,0
+Random,Minimax d4 (heuristic),6110,O,6110032221216200,16,0.0,4.0,0.0,0.064,0,15497
+Minimax d4 (heuristic),Random,6110,X,61103436343,11,4.0,0.0,0.0401,0.0,10490,0
+Random,Minimax d4 (heuristic),6056,O,60562352556211316313,20,0.0,4.0,0.0,0.0444,0,20727
+Minimax d4 (heuristic),Random,6056,X,6056334,7,4.0,0.0,0.0374,0.0,4867,0
+Random,Minimax d4 (heuristic),4536,O,4536630214535152,16,0.0,4.0,0.0,0.0456,0,15545
+Minimax d4 (heuristic),Random,4536,X,453635241,9,4.0,0.0,0.0538,0.0,7493,0
+Random,Minimax d4 (heuristic),5424,O,54245424,8,0.0,4.0,0.0,0.0482,0,4909
+Minimax d4 (heuristic),Random,5424,X,542440555540404,15,4.0,0.0,0.047,0.0,14795,0
+Random,Minimax d4 (heuristic),6161,O,616133331136450055503010,24,0.0,4.0,0.0,0.0329,0,22661
+Minimax d4 (heuristic),Random,6161,X,61611444341441656,17,4.0,0.0,0.0313,0.0,15454,0
+Random,Minimax d4 (heuristic),5463,O,546303244512,12,0.0,4.0,0.0,0.037,0,9599
+Minimax d4 (heuristic),Random,5463,X,546341213110526,15,4.0,0.0,0.0368,0.0,15061,0
+Random,Minimax d4 (heuristic),4233,O,423323562363,12,0.0,4.0,0.0,0.0367,0,10123
+Minimax d4 (heuristic),Random,4233,X,4233536,7,4.0,0.0,0.0405,0.0,4866,0
+Random,Minimax d4 (heuristic),5556,O,5556554222341336,16,0.0,4.0,0.0,0.0431,0,14652
+Minimax d4 (heuristic),Random,5556,X,55565336206630313,17,4.0,0.0,0.0429,0.0,18432,0
+Random,Minimax d4 (heuristic),2024,O,2024226444332345,16,0.0,4.0,0.0,0.0367,0,14840
+Minimax d4 (heuristic),Random,2024,X,202422444435305,15,4.0,0.0,0.0361,0.0,14944,0
+Random,Minimax d4 (heuristic),0345,O,034504002252432111,18,0.0,4.0,0.0,0.0364,0,18094
+Minimax d4 (heuristic),Random,0345,X,034533443114461130155636622,27,4.0,0.0,0.0294,0.0,25709,0
+Random,Minimax d4 (heuristic),2611,O,261163135353,12,0.0,4.0,0.0,0.0415,0,10396
+Minimax d4 (heuristic),Random,2611,X,2611310,7,4.0,0.0,0.0324,0.0,4215,0
+Random,Minimax d4 (heuristic),0520,O,05203153421311533422,20,0.0,4.0,0.0,0.0376,0,20569
+Minimax d4 (heuristic),Random,0520,X,052026301,9,4.0,0.0,0.0419,0.0,7499,0
+Random,Minimax d4 (heuristic),5126,O,51264354356544224266,20,0.0,4.0,0.0,0.0363,0,20188
+Minimax d4 (heuristic),Random,5126,X,51261523232,11,4.0,0.0,0.0379,0.0,10322,0
+Random,Minimax d4 (heuristic),1236,O,12362233316155422300,20,0.0,4.0,0.0,0.036,0,20422
+Minimax d4 (heuristic),Random,1236,X,1236363320120,13,4.0,0.0,0.0389,0.0,13025,0
+Random,Minimax d4 (heuristic),0061,O,006103532251,12,0.0,4.0,0.0,0.045,0,10290
+Minimax d4 (heuristic),Random,0061,X,00614615522640414,17,4.0,0.0,0.0435,0.0,18656,0
+Random,Minimax d4 (heuristic),6510,O,65105066111040,14,0.0,4.0,0.0,0.0386,0,13175
+Minimax d4 (heuristic),Random,6510,X,65103016264,11,4.0,0.0,0.0365,0.0,10300,0
+Random,Minimax d4 (heuristic),6454,O,64546434,8,0.0,4.0,0.0,0.0375,0,4909
+Minimax d4 (heuristic),Random,6454,X,64544546434,11,4.0,0.0,0.0353,0.0,10105,0
+Random,Minimax d4 (heuristic),4500,O,4500213413532262,16,0.0,4.0,0.0,0.0371,0,15733
+Minimax d4 (heuristic),Random,4500,X,450053324222544423233,21,4.0,0.0,0.0356,0.0,21726,0
+Random,Alpha-beta d5 (heuristic),6363,O,63631252666262,14,0.0,5.0,0.0,0.0182,0,7128
+Alpha-beta d5 (heuristic),Random,6363,X,6363353244636,13,5.0,0.0,0.028,0.0,10609,0
+Random,Alpha-beta d5 (heuristic),0243,O,024363445343,12,0.0,5.0,0.0,0.0076,0,2354
+Alpha-beta d5 (heuristic),Random,0243,X,02433040243006411,17,5.0,0.0,0.0145,0.0,8639,0
+Random,Alpha-beta d5 (heuristic),3662,O,3662332363322202665565545404,28,0.0,5.0,0.0,0.0074,0,7281
+Alpha-beta d5 (heuristic),Random,3662,X,36623441303,11,5.0,0.0,0.0106,0.0,3353,0
+Random,Alpha-beta d5 (heuristic),3241,O,3241651343244221,16,0.0,5.0,0.0,0.0126,0,5975
+Alpha-beta d5 (heuristic),Random,3241,X,32414430241,11,5.0,0.0,0.0308,0.0,9459,0
+Random,Alpha-beta d5 (heuristic),4121,O,412142632161,12,0.0,5.0,0.0,0.0217,0,5136
+Alpha-beta d5 (heuristic),Random,4121,X,4121335,7,5.0,0.0,0.0269,0.0,4025,0
+Random,Alpha-beta d5 (heuristic),6046,O,604623446440130231,18,0.0,5.0,0.0,0.0159,0,8126
+Alpha-beta d5 (heuristic),Random,6046,X,6046345,7,5.0,0.0,0.0146,0.0,2254,0
+Random,Alpha-beta d5 (heuristic),2456,O,245622546464,12,0.0,5.0,0.0,0.0209,0,6416
+Alpha-beta d5 (heuristic),Random,2456,X,2456445231365533422,19,5.0,0.0,0.0204,0.0,12840,0
+Random,Alpha-beta d5 (heuristic),4120,O,41200235043344,14,0.0,5.0,0.0,0.0136,0,5722
+Alpha-beta d5 (heuristic),Random,4120,X,412020335,9,5.0,0.0,0.0186,0.0,4350,0
+Random,Alpha-beta d5 (heuristic),5065,O,506503436411335212,18,0.0,5.0,0.0,0.0131,0,7360
+Alpha-beta d5 (heuristic),Random,5065,X,5065304,7,5.0,0.0,0.0092,0.0,1477,0
+Random,Alpha-beta d5 (heuristic),2340,O,2340336364125251,16,0.0,5.0,0.0,0.0106,0,4873
+Alpha-beta d5 (heuristic),Random,2340,X,23403146241,11,5.0,0.0,0.0142,0.0,4711,0
+Random,Alpha-beta d5 (heuristic),2324,O,232404544225264356,18,0.0,5.0,0.0,0.0198,0,11130
+Alpha-beta d5 (heuristic),Random,2324,X,23243651421,11,5.0,0.0,0.0144,0.0,4774,0
+Random,Alpha-beta d5 (heuristic),5143,O,514303223431,12,0.0,5.0,0.0,0.0125,0,4136
+Alpha-beta d5 (heuristic),Random,5143,X,5143463544302421221,19,5.0,0.0,0.0107,0.0,6873,0
+Random,Alpha-beta d5 (heuristic),3642,O,3642133231443300,16,0.0,5.0,0.0,0.0113,0,5725
+Alpha-beta d5 (heuristic),Random,3642,X,364234323,9,5.0,0.0,0.0096,0.0,1652,0
+Random,Alpha-beta d5 (heuristic),0640,O,0640440432132242435353,22,0.0,5.0,0.0,0.0148,0,8199
+Alpha-beta d5 (heuristic),Random,0640,X,064030261,9,5.0,0.0,0.0108,0.0,2826,0
+Random,Alpha-beta d5 (heuristic),0563,O,0563330254,10,0.0,5.0,0.0,0.0137,0,3176
+Alpha-beta d5 (heuristic),Random,0563,X,05633425260036303,17,5.0,0.0,0.0145,0.0,7441,0
+Random,Alpha-beta d5 (heuristic),5665,O,56650365234442,14,0.0,5.0,0.0,0.0144,0,5337
+Alpha-beta d5 (heuristic),Random,5665,X,56655335333563626,17,5.0,0.0,0.0231,0.0,11900,0
+Random,Alpha-beta d5 (heuristic),5043,O,5043444241,10,0.0,5.0,0.0,0.0149,0,3765
+Alpha-beta d5 (heuristic),Random,5043,X,50434410533132254,17,5.0,0.0,0.0126,0.0,7525,0
+Random,Alpha-beta d5 (heuristic),6621,O,66212212214404115333,20,0.0,5.0,0.0,0.0235,0,12162
+Alpha-beta d5 (heuristic),Random,6621,X,662121252,9,5.0,0.0,0.0129,0.0,2794,0
+Random,Alpha-beta d5 (heuristic),5256,O,525635035342642406,18,0.0,5.0,0.0,0.0108,0,6397
+Alpha-beta d5 (heuristic),Random,5256,X,5256322526242,13,5.0,0.0,0.0151,0.0,6170,0
+Random,Alpha-beta d5 (heuristic),0141,O,014135221304,12,0.0,5.0,0.0,0.0161,0,5090
+Alpha-beta d5 (heuristic),Random,0141,X,01413110562,11,5.0,0.0,0.0197,0.0,6437,0
+Random,Alpha-beta d5 (heuristic),1616,O,1616232415,10,0.0,5.0,0.0,0.0306,0,6472
+Alpha-beta d5 (heuristic),Random,1616,X,161635234,9,5.0,0.0,0.0139,0.0,3490,0
+Random,Alpha-beta d5 (heuristic),4300,O,4300235211,10,0.0,5.0,0.0,0.0123,0,2128
+Alpha-beta d5 (heuristic),Random,4300,X,430034343345213521262,21,5.0,0.0,0.0114,0.0,6350,0
+Random,Alpha-beta d5 (heuristic),2430,O,2430031413110202,16,0.0,5.0,0.0,0.0138,0,5352
+Alpha-beta d5 (heuristic),Random,2430,X,2430352543411,13,5.0,0.0,0.0187,0.0,5817,0
+Random,Alpha-beta d5 (heuristic),2425,O,24251346,8,0.0,5.0,0.0,0.0842,0,9736
+Alpha-beta d5 (heuristic),Random,2425,X,24253536130,11,5.0,0.0,0.0209,0.0,6160,0
+Random,Alpha-beta d5 (heuristic),0426,O,04266353433314416210,20,0.0,5.0,0.0,0.0175,0,11659
+Alpha-beta d5 (heuristic),Random,0426,X,042631211034363,15,5.0,0.0,0.0124,0.0,6317,0
+Random,Alpha-beta d5 (heuristic),4164,O,416435226321,12,0.0,5.0,0.0,0.0154,0,4412
+Alpha-beta d5 (heuristic),Random,4164,X,4164463551361016633,19,5.0,0.0,0.0255,0.0,16471,0
+Random,Alpha-beta d5 (heuristic),4423,O,4423432433321140,16,0.0,5.0,0.0,0.0132,0,7048
+Alpha-beta d5 (heuristic),Random,4423,X,44233632353,11,5.0,0.0,0.0086,0.0,2625,0
+Random,Alpha-beta d5 (heuristic),0463,O,04636251,8,0.0,5.0,0.0,0.0157,0,2788
+Alpha-beta d5 (heuristic),Random,0463,X,0463233535313,13,5.0,0.0,0.0098,0.0,3778,0
+Random,Alpha-beta d5 (heuristic),2412,O,241230241355,12,0.0,5.0,0.0,0.0205,0,7151
+Alpha-beta d5 (heuristic),Random,2412,X,241225310,9,5.0,0.0,0.0348,0.0,8157,0
+Random,Alpha-beta d5 (heuristic),1161,O,11615323123200,14,0.0,5.0,0.0,0.0153,0,6129
+Alpha-beta d5 (heuristic),Random,1161,X,116134453112542,15,5.0,0.0,0.018,0.0,8667,0
+Random,Alpha-beta d5 (heuristic),0452,O,04520361,8,0.0,5.0,0.0,0.0193,0,2695
+Alpha-beta d5 (heuristic),Random,0452,X,0452402036345,13,5.0,0.0,0.0135,0.0,5395,0
+Random,Alpha-beta d5 (heuristic),3005,O,300523030062412402,18,0.0,5.0,0.0,0.012,0,7155
+Alpha-beta d5 (heuristic),Random,3005,X,300531363,9,5.0,0.0,0.0079,0.0,1875,0
+Random,Alpha-beta d5 (heuristic),6110,O,61105332,8,0.0,5.0,0.0,0.0074,0,1233
+Alpha-beta d5 (heuristic),Random,6110,X,61103233244,11,5.0,0.0,0.0182,0.0,5207,0
+Random,Alpha-beta d5 (heuristic),6056,O,60561155161656,14,0.0,5.0,0.0,0.0441,0,13931
+Alpha-beta d5 (heuristic),Random,6056,X,6056334,7,5.0,0.0,0.0101,0.0,1475,0
+Random,Alpha-beta d5 (heuristic),4536,O,45365543036343,14,0.0,5.0,0.0,0.0142,0,5157
+Alpha-beta d5 (heuristic),Random,4536,X,4536334321215,13,5.0,0.0,0.0186,0.0,7367,0
+Random,Alpha-beta d5 (heuristic),5424,O,54245404,8,0.0,5.0,0.0,0.021,0,2935
+Alpha-beta d5 (heuristic),Random,5424,X,54244246522334233,17,5.0,0.0,0.0225,0.0,12810,0
+Random,Alpha-beta d5 (heuristic),6161,O,61613366455463140252,20,0.0,5.0,0.0,0.0178,0,12005
+Alpha-beta d5 (heuristic),Random,6161,X,6161423530554,13,5.0,0.0,0.03,0.0,12031,0
+Random,Alpha-beta d5 (heuristic),5463,O,5463552322025323,16,0.0,5.0,0.0,0.0115,0,5307
+Alpha-beta d5 (heuristic),Random,5463,X,546354525,9,5.0,0.0,0.0227,0.0,5501,0
+Random,Alpha-beta d5 (heuristic),4233,O,423302243411,12,0.0,5.0,0.0,0.0217,0,6999
+Alpha-beta d5 (heuristic),Random,4233,X,423335362323262,15,5.0,0.0,0.0161,0.0,7043,0
+Random,Alpha-beta d5 (heuristic),5556,O,55563312152332615114,20,0.0,5.0,0.0,0.0145,0,9871
+Alpha-beta d5 (heuristic),Random,5556,X,555633344542202,15,5.0,0.0,0.0118,0.0,5929,0
+Random,Alpha-beta d5 (heuristic),2024,O,20246244522455115424,20,0.0,5.0,0.0,0.0197,0,12384
+Alpha-beta d5 (heuristic),Random,2024,X,20243231124,11,5.0,0.0,0.0087,0.0,3012,0
+Random,Alpha-beta d5 (heuristic),0345,O,034514231502,12,0.0,5.0,0.0,0.0112,0,3541
+Alpha-beta d5 (heuristic),Random,0345,X,034530334350242,15,5.0,0.0,0.017,0.0,8050,0
+Random,Alpha-beta d5 (heuristic),2611,O,261103226233533525663444,24,0.0,5.0,0.0,0.0212,0,16110
+Alpha-beta d5 (heuristic),Random,2611,X,2611334,7,5.0,0.0,0.0103,0.0,1693,0
+Random,Alpha-beta d5 (heuristic),0520,O,05206244314301,14,0.0,5.0,0.0,0.0126,0,5006
+Alpha-beta d5 (heuristic),Random,0520,X,0520351,7,5.0,0.0,0.013,0.0,2227,0
+Random,Alpha-beta d5 (heuristic),5126,O,512643132363,12,0.0,5.0,0.0,0.0072,0,2213
+Alpha-beta d5 (heuristic),Random,5126,X,5126364,7,5.0,0.0,0.0127,0.0,1713,0
+Random,Alpha-beta d5 (heuristic),1236,O,123622330151134313,18,0.0,5.0,0.0,0.0139,0,7470
+Alpha-beta d5 (heuristic),Random,1236,X,12362534431,11,5.0,0.0,0.0094,0.0,3090,0
+Random,Alpha-beta d5 (heuristic),0061,O,00616441432322043354,20,0.0,5.0,0.0,0.0155,0,10349
+Alpha-beta d5 (heuristic),Random,0061,X,00611444214111404553326,23,5.0,0.0,0.015,0.0,12796,0
+Random,Alpha-beta d5 (heuristic),6510,O,651011312403435343,18,0.0,5.0,0.0,0.0126,0,7506
+Alpha-beta d5 (heuristic),Random,6510,X,651021544243306,15,5.0,0.0,0.0194,0.0,9370,0
+Random,Alpha-beta d5 (heuristic),6454,O,6454332542,10,0.0,5.0,0.0,0.0144,0,3732
+Alpha-beta d5 (heuristic),Random,6454,X,6454465043565,13,5.0,0.0,0.0255,0.0,10645,0
+Random,Alpha-beta d5 (heuristic),4500,O,450014323343021363,18,0.0,5.0,0.0,0.0076,0,4485
+Alpha-beta d5 (heuristic),Random,4500,X,4500403635303,13,5.0,0.0,0.0144,0.0,5939,0
+Random,Alpha-beta d5 (network),6363,O,63631323,8,0.0,5.0,0.0,0.0199,0,1112
+Alpha-beta d5 (network),Random,6363,X,636334606,9,5.0,0.0,0.2113,0.0,14579,0
+Random,Alpha-beta d5 (network),0243,O,024313644201,12,0.0,5.0,0.0,0.0286,0,3412
+Alpha-beta d5 (network),Random,0243,X,02433634303,11,5.0,0.0,0.0221,0.0,2316,0
+Random,Alpha-beta d5 (network),3662,O,366243430343,12,0.0,5.0,0.0,0.0241,0,2614
+Alpha-beta d5 (network),Random,3662,X,366235303,9,5.0,0.0,0.0221,0.0,1851,0
+Random,Alpha-beta d5 (network),3241,O,32416562041345,14,0.0,5.0,0.0,0.0372,0,6031
+Alpha-beta d5 (network),Random,3241,X,324133322525212,15,5.0,0.0,0.095,0.0,16570,0
+Random,Alpha-beta d5 (network),4121,O,41211522442442511204616555056600600633,38,0.0,5.0,0.0,0.0157,0,8755
+Alpha-beta d5 (network),Random,4121,X,41211314151,11,5.0,0.0,0.0416,0.0,5508,0
+Random,Alpha-beta d5 (network),6046,O,60463544036334212404,20,0.0,5.0,0.0,0.0379,0,9807
+Alpha-beta d5 (network),Random,6046,X,6046335,7,5.0,0.0,0.0387,0.0,2518,0
+Random,Alpha-beta d5 (network),2456,O,245633014333141442,18,0.0,5.0,0.0,0.0304,0,6953
+Alpha-beta d5 (network),Random,2456,X,2456424644243525303,19,5.0,0.0,0.0313,0.0,8344,0
+Random,Alpha-beta d5 (network),4120,O,41201443135363,14,0.0,5.0,0.0,0.0333,0,5165
+Alpha-beta d5 (network),Random,4120,X,4120325,7,5.0,0.0,0.0671,0.0,4360,0
+Random,Alpha-beta d5 (network),5065,O,5065655444143454,16,0.0,5.0,0.0,0.0418,0,7834
+Alpha-beta d5 (network),Random,5065,X,5065533122323350565,19,5.0,0.0,0.0421,0.0,10703,0
+Random,Alpha-beta d5 (network),2340,O,234013522461,12,0.0,5.0,0.0,0.0208,0,2884
+Alpha-beta d5 (network),Random,2340,X,2340333021242,13,5.0,0.0,0.0312,0.0,4990,0
+Random,Alpha-beta d5 (network),2324,O,232412365424430305,18,0.0,5.0,0.0,0.0503,0,11619
+Alpha-beta d5 (network),Random,2324,X,23243652411,11,5.0,0.0,0.0401,0.0,5433,0
+Random,Alpha-beta d5 (network),5143,O,5143335240,10,0.0,5.0,0.0,0.0552,0,5294
+Alpha-beta d5 (network),Random,5143,X,5143313113355326544,19,5.0,0.0,0.0348,0.0,7733,0
+Random,Alpha-beta d5 (network),3642,O,36422343334422234640206060,26,0.0,5.0,0.0,0.0284,0,7707
+Alpha-beta d5 (network),Random,3642,X,364243443624366120225,21,5.0,0.0,0.0393,0.0,10176,0
+Random,Alpha-beta d5 (network),0640,O,064003634323,12,0.0,5.0,0.0,0.0177,0,2121
+Alpha-beta d5 (network),Random,0640,X,064030241,9,5.0,0.0,0.0277,0.0,2671,0
+Random,Alpha-beta d5 (network),0563,O,0563236353,10,0.0,5.0,0.0,0.0201,0,1591
+Alpha-beta d5 (network),Random,0563,X,0563363240363,13,5.0,0.0,0.0276,0.0,3626,0
+Random,Alpha-beta d5 (network),5665,O,566523531363,12,0.0,5.0,0.0,0.0215,0,2349
+Alpha-beta d5 (network),Random,5665,X,56653230313,11,5.0,0.0,0.0272,0.0,2935,0
+Random,Alpha-beta d5 (network),5043,O,5043631323,10,0.0,5.0,0.0,0.0264,0,2306
+Alpha-beta d5 (network),Random,5043,X,5043343215323,13,5.0,0.0,0.0239,0.0,3567,0
+Random,Alpha-beta d5 (network),6621,O,662114045424,12,0.0,5.0,0.0,0.0568,0,6115
+Alpha-beta d5 (network),Random,6621,X,6621151224121,13,5.0,0.0,0.0593,0.0,7899,0
+Random,Alpha-beta d5 (network),5256,O,52565523436332351311616644,26,0.0,5.0,0.0,0.0493,0,15917
+Alpha-beta d5 (network),Random,5256,X,525621565,9,5.0,0.0,0.066,0.0,6112,0
+Random,Alpha-beta d5 (network),0141,O,01413151,8,0.0,5.0,0.0,0.0386,0,2799
+Alpha-beta d5 (network),Random,0141,X,014142454,9,5.0,0.0,0.0605,0.0,5258,0
+Random,Alpha-beta d5 (network),1616,O,1616111333132343,16,0.0,5.0,0.0,0.063,0,11545
+Alpha-beta d5 (network),Random,1616,X,161633214,9,5.0,0.0,0.0365,0.0,3566,0
+Random,Alpha-beta d5 (network),4300,O,4300634303,10,0.0,5.0,0.0,0.0184,0,1583
+Alpha-beta d5 (network),Random,4300,X,4300353033035552402,19,5.0,0.0,0.038,0.0,8544,0
+Random,Alpha-beta d5 (network),2430,O,24303353233204622454,20,0.0,5.0,0.0,0.0153,0,4193
+Alpha-beta d5 (network),Random,2430,X,243022333430224461545,21,5.0,0.0,0.0747,0.0,18510,0
+Random,Alpha-beta d5 (network),2425,O,24256242242433105335,20,0.0,5.0,0.0,0.0234,0,6553
+Alpha-beta d5 (network),Random,2425,X,2425262,7,5.0,0.0,0.025,0.0,1448,0
+Random,Alpha-beta d5 (network),0426,O,0426520554133424,16,0.0,5.0,0.0,0.0411,0,6547
+Alpha-beta d5 (network),Random,0426,X,0426321,7,5.0,0.0,0.0404,0.0,2063,0
+Random,Alpha-beta d5 (network),4164,O,416443334240,12,0.0,5.0,0.0,0.0736,0,6349
+Alpha-beta d5 (network),Random,4164,X,4164345,7,5.0,0.0,0.0713,0.0,3580,0
+Random,Alpha-beta d5 (network),4423,O,4423132323,10,0.0,5.0,0.0,0.0183,0,1519
+Alpha-beta d5 (network),Random,4423,X,442331313346443011141505262,27,5.0,0.0,0.0288,0.0,9131,0
+Random,Alpha-beta d5 (network),0463,O,046324424355,12,0.0,5.0,0.0,0.0233,0,2744
+Alpha-beta d5 (network),Random,0463,X,0463203231303,13,5.0,0.0,0.0285,0.0,3761,0
+Random,Alpha-beta d5 (network),2412,O,241230032421,12,0.0,5.0,0.0,0.0543,0,6828
+Alpha-beta d5 (network),Random,2412,X,241230254135363,15,5.0,0.0,0.028,0.0,5233,0
+Random,Alpha-beta d5 (network),1161,O,11614161,8,0.0,5.0,0.0,0.0344,0,2217
+Alpha-beta d5 (network),Random,1161,X,1161144431250,13,5.0,0.0,0.0545,0.0,8300,0
+Random,Alpha-beta d5 (network),0452,O,04521122143361,14,0.0,5.0,0.0,0.0513,0,7561
+Alpha-beta d5 (network),Random,0452,X,04524545434,11,5.0,0.0,0.0374,0.0,4575,0
+Random,Alpha-beta d5 (network),3005,O,300503635363,12,0.0,5.0,0.0,0.0217,0,2757
+Alpha-beta d5 (network),Random,3005,X,3005353326104,13,5.0,0.0,0.0451,0.0,7158,0
+Random,Alpha-beta d5 (network),6110,O,611003235353,12,0.0,5.0,0.0,0.0192,0,2422
+Alpha-beta d5 (network),Random,6110,X,611010141,9,5.0,0.0,0.0377,0.0,3766,0
+Random,Alpha-beta d5 (network),6056,O,605623531323,12,0.0,5.0,0.0,0.0252,0,2766
+Alpha-beta d5 (network),Random,6056,X,6056324,7,5.0,0.0,0.0229,0.0,1447,0
+Random,Alpha-beta d5 (network),4536,O,45364421320354,14,0.0,5.0,0.0,0.0335,0,5453
+Alpha-beta d5 (network),Random,4536,X,45363246353,11,5.0,0.0,0.0372,0.0,4070,0
+Random,Alpha-beta d5 (network),5424,O,54240464,8,0.0,5.0,0.0,0.032,0,2211
+Alpha-beta d5 (network),Random,5424,X,5424433542355,13,5.0,0.0,0.0321,0.0,5508,0
+Random,Alpha-beta d5 (network),6161,O,6161455533444532,16,0.0,5.0,0.0,0.0571,0,11012
+Alpha-beta d5 (network),Random,6161,X,616132435,9,5.0,0.0,0.1035,0.0,9755,0
+Random,Alpha-beta d5 (network),5463,O,546353332305530012641061,24,0.0,5.0,0.0,0.0319,0,10790
+Alpha-beta d5 (network),Random,5463,X,54633336365563544,17,5.0,0.0,0.0491,0.0,9841,0
+Random,Alpha-beta d5 (network),4233,O,4233034343,10,0.0,5.0,0.0,0.0208,0,1733
+Alpha-beta d5 (network),Random,4233,X,42333131303,11,5.0,0.0,0.1121,0.0,9715,0
+Random,Alpha-beta d5 (network),5556,O,555654651122242414,18,0.0,5.0,0.0,0.0554,0,10560
+Alpha-beta d5 (network),Random,5556,X,555621334,9,5.0,0.0,0.0435,0.0,3588,0
+Random,Alpha-beta d5 (network),2024,O,202412620242,12,0.0,5.0,0.0,0.0306,0,4110
+Alpha-beta d5 (network),Random,2024,X,2024262,7,5.0,0.0,0.0226,0.0,1446,0
+Random,Alpha-beta d5 (network),0345,O,0345134363,10,0.0,5.0,0.0,0.0189,0,1559
+Alpha-beta d5 (network),Random,0345,X,03453633544541404,17,5.0,0.0,0.0497,0.0,10076,0
+Random,Alpha-beta d5 (network),2611,O,26112333226534,14,0.0,5.0,0.0,0.0399,0,6726
+Alpha-beta d5 (network),Random,2611,X,2611364,7,5.0,0.0,0.0208,0.0,1460,0
+Random,Alpha-beta d5 (network),0520,O,0520131406,10,0.0,5.0,0.0,0.1645,0,12023
+Alpha-beta d5 (network),Random,0520,X,0520361,7,5.0,0.0,0.032,0.0,2212,0
+Random,Alpha-beta d5 (network),5126,O,51264333136323,14,0.0,5.0,0.0,0.0168,0,2669
+Alpha-beta d5 (network),Random,5126,X,512612202460224145464,21,5.0,0.0,0.0363,0.0,11230,0
+Random,Alpha-beta d5 (network),1236,O,123653130323,12,0.0,5.0,0.0,0.0195,0,2433
+Alpha-beta d5 (network),Random,1236,X,123632343,9,5.0,0.0,0.0158,0.0,1495,0
+Random,Alpha-beta d5 (network),0061,O,006114540362,12,0.0,5.0,0.0,0.0352,0,4268
+Alpha-beta d5 (network),Random,0061,X,00611214353533254,17,5.0,0.0,0.0375,0.0,7850,0
+Random,Alpha-beta d5 (network),6510,O,65104414233443204221,20,0.0,5.0,0.0,0.0329,0,8207
+Alpha-beta d5 (network),Random,6510,X,651022364,9,5.0,0.0,0.0447,0.0,3452,0
+Random,Alpha-beta d5 (network),6454,O,645445225566054112641133,24,0.0,5.0,0.0,0.0662,0,17570
+Alpha-beta d5 (network),Random,6454,X,64544543454,11,5.0,0.0,0.0339,0.0,4537,0
+Random,Alpha-beta d5 (network),4500,O,4500441423032353,16,0.0,5.0,0.0,0.0243,0,4792
+Alpha-beta d5 (network),Random,4500,X,45003331343345455665414,23,5.0,0.0,0.0257,0.0,7295,0
+Random,Deepening 0.1 s (heuristic),6363,O,63631303,8,0.0,3.5,0.0,0.0501,0,4685
+Deepening 0.1 s (heuristic),Random,6363,X,63633455606,11,4.0,0.0,0.0751,0.0,10904,0
+Random,Deepening 0.1 s (heuristic),0243,O,024313045221,12,0.0,4.0,0.0,0.0507,0,7262
+Deepening 0.1 s (heuristic),Random,0243,X,02433645526,11,4.0,0.0,0.0508,0.0,7566,0
+Random,Deepening 0.1 s (heuristic),3662,O,3662633311503202,16,0.0,4.3333,0.0,0.0678,0,15170
+Deepening 0.1 s (heuristic),Random,3662,X,366232343,9,4.3333,0.0,0.0667,0.0,4233,0
+Random,Deepening 0.1 s (heuristic),3241,O,3241444365034353,16,0.0,5.0,0.0,0.0834,0,15837
+Deepening 0.1 s (heuristic),Random,3241,X,324142556,9,3.6667,0.0,0.0667,0.0,8237,0
+Random,Deepening 0.1 s (heuristic),4121,O,412135433151,12,0.0,4.75,0.0,0.075,0,15262
+Deepening 0.1 s (heuristic),Random,4121,X,41211014513,11,4.75,0.0,0.075,0.0,22004,0
+Random,Deepening 0.1 s (heuristic),6046,O,60462561522211315546602544041426150033,38,0.0,5.7059,0.0,0.0767,0,71863
+Deepening 0.1 s (heuristic),Random,6046,X,6046345,7,3.5,0.0,0.0501,0.0,4208,0
+Random,Deepening 0.1 s (heuristic),2456,O,245615112022206551640151,24,0.0,5.0,0.0,0.09,0,42851
+Deepening 0.1 s (heuristic),Random,2456,X,24564241454,11,4.25,0.0,0.0855,0.0,11435,0
+Random,Deepening 0.1 s (heuristic),4120,O,4120124402353304,16,0.0,4.5,0.0,0.0671,0,17733
+Deepening 0.1 s (heuristic),Random,4120,X,41201626315,11,4.5,0.0,0.0546,0.0,15804,0
+Random,Deepening 0.1 s (heuristic),5065,O,50651333536353,14,0.0,5.0,0.0,0.0801,0,13532
+Deepening 0.1 s (heuristic),Random,5065,X,50653446445555440111066,23,5.2,0.0,0.09,0.0,34267,0
+Random,Deepening 0.1 s (heuristic),2340,O,234063545363,12,0.0,4.75,0.0,0.075,0,10702
+Deepening 0.1 s (heuristic),Random,2340,X,2340344232353,13,5.6,0.0,0.08,0.0,23267,0
+Random,Deepening 0.1 s (heuristic),2324,O,2324222536,10,0.0,4.0,0.0,0.0667,0,6900
+Deepening 0.1 s (heuristic),Random,2324,X,23243561421,11,4.0,0.0,0.0504,0.0,14234,0
+Random,Deepening 0.1 s (heuristic),5143,O,514355045344516122,18,0.0,5.2857,0.0,0.0857,0,28937
+Deepening 0.1 s (heuristic),Random,5143,X,51434133545541122,17,4.8571,0.0,0.0739,0.0,25839,0
+Random,Deepening 0.1 s (heuristic),3642,O,36422313321144,14,0.0,5.0,0.0,0.08,0,15049
+Deepening 0.1 s (heuristic),Random,3642,X,3642333645225,13,4.8,0.0,0.0801,0.0,16745,0
+Random,Deepening 0.1 s (heuristic),0640,O,064012544422324202,18,0.0,5.1429,0.0,0.0858,0,30945
+Deepening 0.1 s (heuristic),Random,0640,X,064036231,9,3.3333,0.0,0.0341,0.0,3468,0
+Random,Deepening 0.1 s (heuristic),0563,O,056353331214,12,0.0,4.5,0.0,0.075,0,11371
+Deepening 0.1 s (heuristic),Random,0563,X,0563363330265221255666242,25,5.3636,0.0,0.0909,0.0,40217,0
+Random,Deepening 0.1 s (heuristic),5665,O,56651513444565,14,0.0,4.8,0.0,0.08,0,22325
+Deepening 0.1 s (heuristic),Random,5665,X,56655211133534343,17,5.2857,0.0,0.0857,0.0,24442,0
+Random,Deepening 0.1 s (heuristic),5043,O,5043332342523161,16,0.0,5.0,0.0,0.0705,0,23045
+Deepening 0.1 s (heuristic),Random,5043,X,5043344034323,13,5.0,0.0,0.08,0.0,17099,0
+Random,Deepening 0.1 s (heuristic),6621,O,662152223455536114,18,0.0,5.2857,0.0,0.0857,0,30201
+Deepening 0.1 s (heuristic),Random,6621,X,66211334204,11,5.0,0.0,0.075,0.0,15768,0
+Random,Deepening 0.1 s (heuristic),5256,O,5256254224646613,16,0.0,5.0,0.0,0.0722,0,22619
+Deepening 0.1 s (heuristic),Random,5256,X,525632252446233,15,5.0,0.0,0.0834,0.0,21344,0
+Random,Deepening 0.1 s (heuristic),0141,O,014135632264,12,0.0,4.0,0.0,0.0504,0,12299
+Deepening 0.1 s (heuristic),Random,0141,X,014116322025351,15,5.0,0.0,0.0694,0.0,26484,0
+Random,Deepening 0.1 s (heuristic),1616,O,161641320436606314431515,24,0.0,4.8,0.0,0.0732,0,24899
+Deepening 0.1 s (heuristic),Random,1616,X,1616303660234,13,4.8,0.0,0.08,0.0,17312,0
+Random,Deepening 0.1 s (heuristic),4300,O,43000313310400434322,20,0.0,5.75,0.0,0.0875,0,43751
+Deepening 0.1 s (heuristic),Random,4300,X,43003534363,11,5.25,0.0,0.075,0.0,16308,0
+Random,Deepening 0.1 s (heuristic),2430,O,2430234213345151,16,0.0,4.5,0.0,0.0529,0,11027
+Deepening 0.1 s (heuristic),Random,2430,X,24303145215,11,4.25,0.0,0.0504,0.0,12404,0
+Random,Deepening 0.1 s (heuristic),2425,O,242562044231144343,18,0.0,5.2857,0.0,0.0857,0,29364
+Deepening 0.1 s (heuristic),Random,2425,X,24253032465,11,4.75,0.0,0.075,0.0,11752,0
+Random,Deepening 0.1 s (heuristic),0426,O,042613531462524202,18,0.0,5.2857,0.0,0.0857,0,28841
+Deepening 0.1 s (heuristic),Random,0426,X,0426351,7,3.5,0.0,0.0501,0.0,3261,0
+Random,Deepening 0.1 s (heuristic),4164,O,416443146062,12,0.0,4.5,0.0,0.075,0,15291
+Deepening 0.1 s (heuristic),Random,4164,X,41644332003345464,17,5.1429,0.0,0.0858,0.0,24817,0
+Random,Deepening 0.1 s (heuristic),4423,O,442364032323,12,0.0,4.75,0.0,0.075,0,9526
+Deepening 0.1 s (heuristic),Random,4423,X,4423344632363,13,5.4,0.0,0.0801,0.0,18149,0
+Random,Deepening 0.1 s (heuristic),0463,O,04634231,8,0.0,2.0,0.0,0.001,0,132
+Deepening 0.1 s (heuristic),Random,0463,X,046323343445201,15,5.1667,0.0,0.069,0.0,20099,0
+Random,Deepening 0.1 s (heuristic),2412,O,2412033311621044,16,0.0,4.3333,0.0,0.0534,0,16460
+Deepening 0.1 s (heuristic),Random,2412,X,241225360,9,4.3333,0.0,0.0667,0.0,12724,0
+Random,Deepening 0.1 s (heuristic),1161,O,116123223233030121,18,0.0,5.2857,0.0,0.0857,0,26141
+Deepening 0.1 s (heuristic),Random,1161,X,11611644302,11,4.0,0.0,0.0504,0.0,7399,0
+Random,Deepening 0.1 s (heuristic),0452,O,0452114414334210,16,0.0,4.8333,0.0,0.0702,0,21105
+Deepening 0.1 s (heuristic),Random,0452,X,045216104620303,15,4.8333,0.0,0.0709,0.0,25703,0
+Random,Deepening 0.1 s (heuristic),3005,O,30051342131164246212,20,0.0,5.375,0.0,0.0769,0,31540
+Deepening 0.1 s (heuristic),Random,3005,X,30053224435,11,4.75,0.0,0.075,0.0,10714,0
+Random,Deepening 0.1 s (heuristic),6110,O,61105342,8,0.0,4.0,0.0,0.0501,0,8193
+Deepening 0.1 s (heuristic),Random,6110,X,6110311236230,13,4.8,0.0,0.0636,0.0,16766,0
+Random,Deepening 0.1 s (heuristic),6056,O,60561422333415,14,0.0,4.4,0.0,0.0603,0,16848
+Deepening 0.1 s (heuristic),Random,6056,X,6056354,7,3.5,0.0,0.0501,0.0,2865,0
+Random,Deepening 0.1 s (heuristic),4536,O,453621030334241221,18,0.0,4.4286,0.0,0.0717,0,16209
+Deepening 0.1 s (heuristic),Random,4536,X,45363044536,11,4.5,0.0,0.0561,0.0,12371,0
+Random,Deepening 0.1 s (heuristic),5424,O,54244254126212,14,0.0,4.2,0.0,0.08,0,9117
+Deepening 0.1 s (heuristic),Random,5424,X,54244511330,11,4.5,0.0,0.075,0.0,12610,0
+Random,Deepening 0.1 s (heuristic),6161,O,616143035303,12,0.0,4.5,0.0,0.075,0,11650
+Deepening 0.1 s (heuristic),Random,6161,X,616140315,9,3.6667,0.0,0.0667,0.0,6394,0
+Random,Deepening 0.1 s (heuristic),5463,O,54635325641464,14,0.0,4.8,0.0,0.0639,0,16757
+Deepening 0.1 s (heuristic),Random,5463,X,54633445354553414,17,5.2857,0.0,0.0859,0.0,26322,0
+Random,Deepening 0.1 s (heuristic),4233,O,423302043400436525,18,0.0,4.8571,0.0,0.0857,0,28138
+Deepening 0.1 s (heuristic),Random,4233,X,42333424413411210,17,4.5714,0.0,0.0743,0.0,25039,0
+Random,Deepening 0.1 s (heuristic),5556,O,555612115105335003043402,24,0.0,5.2,0.0,0.0793,0,44547
+Deepening 0.1 s (heuristic),Random,5556,X,55565130214,11,4.75,0.0,0.075,0.0,16833,0
+Random,Deepening 0.1 s (heuristic),2024,O,20241233135211,14,0.0,5.0,0.0,0.08,0,19368
+Deepening 0.1 s (heuristic),Random,2024,X,2024232,7,3.5,0.0,0.0501,0.0,6156,0
+Random,Deepening 0.1 s (heuristic),0345,O,03450444131323,14,0.0,5.0,0.0,0.0807,0,18945
+Deepening 0.1 s (heuristic),Random,0345,X,034535355045424,15,4.6667,0.0,0.0669,0.0,12643,0
+Random,Deepening 0.1 s (heuristic),2611,O,261143443363040404,18,0.0,5.5714,0.0,0.0858,0,29030
+Deepening 0.1 s (heuristic),Random,2611,X,2611354,7,2.0,0.0,0.0009,0.0,128,0
+Random,Deepening 0.1 s (heuristic),0520,O,052013222426,12,0.0,4.5,0.0,0.075,0,15056
+Deepening 0.1 s (heuristic),Random,0520,X,0520361,7,3.5,0.0,0.0501,0.0,4484,0
+Random,Deepening 0.1 s (heuristic),5126,O,5126345363326154,16,0.0,4.8333,0.0,0.0834,0,18627
+Deepening 0.1 s (heuristic),Random,5126,X,5126364,7,3.5,0.0,0.0501,0.0,4152,0
+Random,Deepening 0.1 s (heuristic),1236,O,12362322231303,14,0.0,5.0,0.0,0.08,0,11000
+Deepening 0.1 s (heuristic),Random,1236,X,1236212335212,13,5.0,0.0,0.08,0.0,13718,0
+Random,Deepening 0.1 s (heuristic),0061,O,00614333030363,14,0.0,5.4,0.0,0.08,0,25549
+Deepening 0.1 s (heuristic),Random,0061,X,00611635355333165120262,23,5.0,0.0,0.0802,0.0,30408,0
+Random,Deepening 0.1 s (heuristic),6510,O,65104523130442,14,0.0,4.6,0.0,0.0604,0,17745
+Deepening 0.1 s (heuristic),Random,6510,X,65102226443,11,4.5,0.0,0.0754,0.0,9406,0
+Random,Deepening 0.1 s (heuristic),6454,O,645433620265,12,0.0,4.5,0.0,0.075,0,12086
+Deepening 0.1 s (heuristic),Random,6454,X,64544252565,11,4.75,0.0,0.0751,0.0,15210,0
+Random,Deepening 0.1 s (heuristic),4500,O,450021224464553303,18,0.0,5.4286,0.0,0.0857,0,35311
+Deepening 0.1 s (heuristic),Random,4500,X,45005242454,11,4.75,0.0,0.075,0.0,17879,0
+Random,Deepening 0.1 s (network),6363,O,63634303,8,0.0,3.5,0.0,0.0502,0,2734
+Deepening 0.1 s (network),Random,6363,X,636334646,9,3.3333,0.0,0.0668,0.0,3459,0
+Random,Deepening 0.1 s (network),0243,O,0243224464534303,16,0.0,4.5,0.0,0.0706,0,7375
+Deepening 0.1 s (network),Random,0243,X,02433530313,11,4.5,0.0,0.0751,0.0,6080,0
+Random,Deepening 0.1 s (network),3662,O,36621153131353,14,0.0,4.6,0.0,0.0801,0,7973
+Deepening 0.1 s (network),Random,3662,X,366234303,9,3.6667,0.0,0.0668,0.0,2025,0
+Random,Deepening 0.1 s (network),3241,O,32411465036265,14,0.0,4.2,0.0,0.0801,0,6511
+Deepening 0.1 s (network),Random,3241,X,32414536261,11,3.25,0.0,0.0518,0.0,2402,0
+Random,Deepening 0.1 s (network),4121,O,41211153631442,14,0.0,4.2,0.0,0.0805,0,4886
+Deepening 0.1 s (network),Random,4121,X,412142424,9,3.3333,0.0,0.0668,0.0,2460,0
+Random,Deepening 0.1 s (network),6046,O,604603231323,12,0.0,4.25,0.0,0.0752,0,4666
+Deepening 0.1 s (network),Random,6046,X,6046365,7,3.0,0.0,0.0502,0.0,1436,0
+Random,Deepening 0.1 s (network),2456,O,245633533332551012250151,24,0.0,4.4,0.0,0.0806,0,10839
+Deepening 0.1 s (network),Random,2456,X,24564334512,11,3.5,0.0,0.0518,0.0,3244,0
+Random,Deepening 0.1 s (network),4120,O,41204443431353,14,0.0,4.4,0.0,0.0809,0,6015
+Deepening 0.1 s (network),Random,4120,X,4120411414161,13,4.0,0.0,0.0801,0.0,8044,0
+Random,Deepening 0.1 s (network),5065,O,50655522435324,14,0.0,4.8,0.0,0.0801,0,7984
+Deepening 0.1 s (network),Random,5065,X,506552354,9,4.0,0.0,0.0668,0.0,4313,0
+Random,Deepening 0.1 s (network),2340,O,234054342424,12,0.0,4.5,0.0,0.0751,0,7685
+Deepening 0.1 s (network),Random,2340,X,23403642434,11,4.25,0.0,0.0751,0.0,6050,0
+Random,Deepening 0.1 s (network),2324,O,2324524435326263,16,0.0,3.8333,0.0,0.0535,0,4899
+Deepening 0.1 s (network),Random,2324,X,23243651451,11,3.5,0.0,0.0524,0.0,3903,0
+Random,Deepening 0.1 s (network),5143,O,514364636655,12,0.0,3.5,0.0,0.0751,0,4076
+Deepening 0.1 s (network),Random,5143,X,51433435343,11,4.0,0.0,0.0751,0.0,3227,0
+Random,Deepening 0.1 s (network),3642,O,364253135353,12,0.0,4.0,0.0,0.0751,0,4226
+Deepening 0.1 s (network),Random,3642,X,364246442434313,15,4.5,0.0,0.0834,0.0,8174,0
+Random,Deepening 0.1 s (network),0640,O,064053130363,12,0.0,4.0,0.0,0.0751,0,3309
+Deepening 0.1 s (network),Random,0640,X,064034231,9,3.0,0.0,0.0352,0.0,1260,0
+Random,Deepening 0.1 s (network),0563,O,05635264,8,0.0,3.5,0.0,0.0501,0,3237
+Deepening 0.1 s (network),Random,0563,X,056330335151552611244,21,4.4444,0.0,0.0853,0.0,14919,0
+Random,Deepening 0.1 s (network),5665,O,56651166452364,14,0.0,4.2,0.0,0.0801,0,6512
+Deepening 0.1 s (network),Random,5665,X,566536224,9,3.6667,0.0,0.0668,0.0,3591,0
+Random,Deepening 0.1 s (network),5043,O,5043031323,10,0.0,4.0,0.0,0.0668,0,3706
+Deepening 0.1 s (network),Random,5043,X,5043303000363,13,4.6,0.0,0.0801,0.0,7801,0
+Random,Deepening 0.1 s (network),6621,O,66211422145454,14,0.0,4.2,0.0,0.0801,0,7738
+Deepening 0.1 s (network),Random,6621,X,66211012121,11,4.0,0.0,0.0751,0.0,4209,0
+Random,Deepening 0.1 s (network),5256,O,52565502331144,14,0.0,4.2,0.0,0.079,0,6995
+Deepening 0.1 s (network),Random,5256,X,5256231443344,13,4.4,0.0,0.0801,0.0,10695,0
+Random,Deepening 0.1 s (network),0141,O,0141056141,10,0.0,3.6667,0.0,0.0668,0,4471
+Deepening 0.1 s (network),Random,0141,X,01415114352,11,3.5,0.0,0.0509,0.0,4195,0
+Random,Deepening 0.1 s (network),1616,O,1616236445,10,0.0,3.6667,0.0,0.0668,0,4700
+Deepening 0.1 s (network),Random,1616,X,161634230,9,3.3333,0.0,0.0668,0.0,2544,0
+Random,Deepening 0.1 s (network),4300,O,43002002324202,14,0.0,5.0,0.0,0.0801,0,12740
+Deepening 0.1 s (network),Random,4300,X,43003134353,11,4.75,0.0,0.0751,0.0,6647,0
+Random,Deepening 0.1 s (network),2430,O,243053635343,12,0.0,4.75,0.0,0.0751,0,8618
+Deepening 0.1 s (network),Random,2430,X,2430253345262,13,4.6,0.0,0.0801,0.0,9658,0
+Random,Deepening 0.1 s (network),2425,O,24251362021242,14,0.0,4.4,0.0,0.0801,0,9757
+Deepening 0.1 s (network),Random,2425,X,2425212,7,3.5,0.0,0.0502,0.0,3249,0
+Random,Deepening 0.1 s (network),0426,O,04266305,8,0.0,3.0,0.0,0.0505,0,1552
+Deepening 0.1 s (network),Random,0426,X,0426321,7,3.5,0.0,0.0502,0.0,3095,0
+Random,Deepening 0.1 s (network),4164,O,4164642443665255,16,0.0,4.3333,0.0,0.0722,0,8134
+Deepening 0.1 s (network),Random,4164,X,4164365,7,3.0,0.0,0.0502,0.0,1673,0
+Random,Deepening 0.1 s (network),4423,O,442322243424,12,0.0,4.25,0.0,0.0752,0,5154
+Deepening 0.1 s (network),Random,4423,X,4423303336122044141,19,4.25,0.0,0.0757,0.0,9086,0
+Random,Deepening 0.1 s (network),0463,O,04630231,8,0.0,2.0,0.0,0.0046,0,182
+Deepening 0.1 s (network),Random,0463,X,04632030313313202,17,4.1429,0.0,0.0719,0.0,6960,0
+Random,Deepening 0.1 s (network),2412,O,24123033523202,14,0.0,4.4,0.0,0.0801,0,6121
+Deepening 0.1 s (network),Random,2412,X,2412310,7,3.0,0.0,0.0501,0.0,2480,0
+Random,Deepening 0.1 s (network),1161,O,1161411363331422,16,0.0,4.6667,0.0,0.0834,0,10172
+Deepening 0.1 s (network),Random,1161,X,1161141641362020262,19,4.375,0.0,0.0876,0.0,8958,0
+Random,Deepening 0.1 s (network),0452,O,045214332342125111,18,0.0,4.0,0.0,0.0653,0,6541
+Deepening 0.1 s (network),Random,0452,X,045241322231343,15,4.6667,0.0,0.0834,0.0,8482,0
+Random,Deepening 0.1 s (network),3005,O,3005435335300111350551602262,28,0.0,4.75,0.0,0.0841,0,19581
+Deepening 0.1 s (network),Random,3005,X,30053331363662221,17,4.5714,0.0,0.0858,0.0,9997,0
+Random,Deepening 0.1 s (network),6110,O,61105352,8,0.0,3.0,0.0,0.0503,0,1470
+Deepening 0.1 s (network),Random,6110,X,611011222123262,15,4.5,0.0,0.0834,0.0,8282,0
+Random,Deepening 0.1 s (network),6056,O,605643233465,12,0.0,4.5,0.0,0.0751,0,6443
+Deepening 0.1 s (network),Random,6056,X,6056334,7,3.5,0.0,0.0502,0.0,2624,0
+Random,Deepening 0.1 s (network),4536,O,45362122430433540414,20,0.0,4.375,0.0,0.0757,0,11472
+Deepening 0.1 s (network),Random,4536,X,453636353,9,3.6667,0.0,0.0668,0.0,2907,0
+Random,Deepening 0.1 s (network),5424,O,54246434,8,0.0,3.0,0.0,0.0502,0,1612
+Deepening 0.1 s (network),Random,5424,X,54244152242226535,17,4.2857,0.0,0.0858,0.0,9344,0
+Random,Deepening 0.1 s (network),6161,O,61613121,8,0.0,2.5,0.0,0.0509,0,513
+Deepening 0.1 s (network),Random,6161,X,6161333232343,13,3.6,0.0,0.0801,0.0,4078,0
+Random,Deepening 0.1 s (network),5463,O,546364544241,12,0.0,3.75,0.0,0.0751,0,4953
+Deepening 0.1 s (network),Random,5463,X,546333363616631411425,21,4.3333,0.0,0.089,0.0,10748,0
+Random,Deepening 0.1 s (network),4233,O,4233332365521110,16,0.0,4.1667,0.0,0.0835,0,6832
+Deepening 0.1 s (network),Random,4233,X,423331304144655,15,3.5,0.0,0.0661,0.0,4239,0
+Random,Deepening 0.1 s (network),5556,O,555655420224442353,18,0.0,4.0,0.0,0.0671,0,6586
+Deepening 0.1 s (network),Random,5556,X,5556233536313,13,4.8,0.0,0.0801,0.0,8426,0
+Random,Deepening 0.1 s (network),2024,O,20242263443324110442603366631101615505,38,0.0,5.8235,0.0,0.0839,0,26733
+Deepening 0.1 s (network),Random,2024,X,2024262,7,3.0,0.0,0.0502,0.0,1017,0
+Random,Deepening 0.1 s (network),0345,O,034533534363,12,0.0,4.75,0.0,0.0751,0,6522
+Deepening 0.1 s (network),Random,0345,X,0345353133561041232,19,4.25,0.0,0.0732,0.0,9245,0
+Random,Deepening 0.1 s (network),2611,X,2611334,7,0.0,2.0,0.0,0.0012,0,44
+Deepening 0.1 s (network),Random,2611,X,2611314,7,2.0,0.0,0.002,0.0,135,0
+Random,Deepening 0.1 s (network),0520,O,052013633221,12,0.0,4.5,0.0,0.0751,0,5271
+Deepening 0.1 s (network),Random,0520,X,0520301,7,3.0,0.0,0.0502,0.0,1738,0
+Random,Deepening 0.1 s (network),5126,O,51264333032303,14,0.0,4.4,0.0,0.0801,0,4196
+Deepening 0.1 s (network),Random,5126,X,5126163441352,13,4.4,0.0,0.0801,0.0,8736,0
+Random,Deepening 0.1 s (network),1236,O,123633036313,12,0.0,4.5,0.0,0.0751,0,5852
+Deepening 0.1 s (network),Random,1236,X,123632363,9,4.3333,0.0,0.0668,0.0,4086,0
+Random,Deepening 0.1 s (network),0061,O,00612254520242,14,0.0,4.0,0.0,0.0801,0,5743
+Deepening 0.1 s (network),Random,0061,X,006111163235363,15,4.5,0.0,0.0834,0.0,9811,0
+Random,Deepening 0.1 s (network),6510,O,65102243032431,14,0.0,4.4,0.0,0.0611,0,8193
+Deepening 0.1 s (network),Random,6510,X,651021544642404,15,4.3333,0.0,0.0834,0.0,11020,0
+Random,Deepening 0.1 s (network),6454,O,64542424,8,0.0,3.0,0.0,0.0502,0,1612
+Deepening 0.1 s (network),Random,6454,X,64544640454,11,4.0,0.0,0.0751,0.0,5778,0
+Random,Deepening 0.1 s (network),4500,O,45006544546424,14,0.0,4.2,0.0,0.0801,0,8276
+Deepening 0.1 s (network),Random,4500,X,45003245414,11,4.0,0.0,0.0751,0.0,4508,0
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),6363,O,6363663212245401,16,4.0,5.0,0.0363,0.0271,15567,12581
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),6363,X,636333324012661144432222440511100600655,39,5.0,4.0,0.0148,0.0194,20345,23804
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0243,draw,024333334444222232000040666655555511111166,42,4.0,5.0,0.0146,0.0044,19039,7252
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0243,X,024334333304422000446222601615111,33,5.0,4.0,0.0067,0.0163,8912,17178
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),3662,X,366222233332030002164466554444655550011,39,4.0,5.0,0.0156,0.0072,20272,9887
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),3662,O,36623332223235026655555000001111116644,38,5.0,4.0,0.0066,0.0138,8928,16404
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),3241,X,32412324343322443056524666066000011,35,4.0,5.0,0.0215,0.0109,20903,11724
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),3241,X,324143443356311411431006000066555655622,39,5.0,4.0,0.0151,0.0158,20904,19943
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),4121,O,41214224353343533566624546522566001100,38,4.0,5.0,0.0205,0.0103,24686,13546
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),4121,O,4121353341153445533441155600000022,34,5.0,4.0,0.0121,0.027,11212,21023
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),6046,X,604635214333131114422223246466610000055,39,4.0,5.0,0.0223,0.0119,27345,15325
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),6046,X,604635334421201,15,5.0,4.0,0.0179,0.0346,7830,12649
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),2456,X,2456445222433664552234533350010000611,37,4.0,5.0,0.0228,0.0181,24647,20513
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),2456,X,2456424410364021333332122004010666611,37,5.0,4.0,0.0129,0.0226,17012,24834
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),4120,X,412012112235424442664110006650555506633,39,4.0,5.0,0.0176,0.0096,22741,13932
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),4120,O,412022143530432030,18,5.0,4.0,0.0196,0.0403,9806,17317
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),5065,O,5065343333544553050414004011111666662222,40,4.0,5.0,0.0199,0.0103,20211,13026
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),5065,draw,506534455444545000600661111113333322222266,42,5.0,4.0,0.0107,0.014,14479,16891
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),2340,draw,234033333002224200145550264445556666611111,42,4.0,5.0,0.0151,0.0058,18850,8139
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),2340,draw,234033322243441241326655555504111010006666,42,5.0,4.0,0.0083,0.0156,12104,20812
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),2324,X,23243443356534422255543216111611500,35,4.0,5.0,0.0206,0.0168,23379,19406
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),2324,X,2324356254423341505,19,5.0,4.0,0.0212,0.0367,13071,17357
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),5143,draw,514333320221232255444535544066666600110101,42,4.0,5.0,0.0165,0.009,21588,12616
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),5143,draw,514340222442352452405366000533311150116666,42,5.0,4.0,0.0076,0.0162,12533,23039
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),3642,O,36423334442324564663220505,26,4.0,5.0,0.0264,0.0121,20919,10844
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),3642,O,364234333322222441114614660000006611,36,5.0,4.0,0.0056,0.013,7387,15058
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0640,draw,064032333435442500345405501612221112156666,42,4.0,5.0,0.0219,0.0101,24818,12800
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0640,X,064032343333044140224660602226655555511,39,5.0,4.0,0.0085,0.0186,10395,18667
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0563,O,0563333244454344552060031661110202,34,4.0,5.0,0.0258,0.0149,24444,14925
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0563,X,056333353245544420522440322506066610611,39,5.0,4.0,0.0101,0.024,12390,24361
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),5665,X,56655331433301115325216266424,29,4.0,5.0,0.0288,0.0186,25353,15390
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),5665,X,5665533333554222201111204236500001414,37,5.0,4.0,0.0118,0.0265,15016,27313
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),5043,O,50433333232245440044222000665555661111,38,4.0,5.0,0.0158,0.0079,17350,10069
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),5043,draw,504341222442352452405366000533311150116666,42,5.0,4.0,0.0102,0.0206,12475,23039
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),6621,X,662111333354413222211326666000044404055,39,4.0,5.0,0.0216,0.0092,24294,10670
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),6621,X,66212122113154544421465552450660600,35,5.0,4.0,0.0148,0.03,14526,23203
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),5256,O,52562512251151122333630001353066600644,38,4.0,5.0,0.0272,0.0187,23654,17903
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),5256,O,5256333523355531222266111104001444,34,5.0,4.0,0.0111,0.0219,10157,16989
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0141,O,01411411440340333313006055555645666622,38,4.0,5.0,0.0259,0.0121,21647,12222
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0141,X,014135334443511330202,21,5.0,4.0,0.0187,0.0418,9848,18758
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),1616,X,161630112426632233030,21,4.0,5.0,0.0469,0.0232,22471,11768
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),1616,X,1616343320204,13,5.0,4.0,0.0283,0.0471,8338,10047
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),4300,O,43003333444344005555001111211266665522,38,4.0,5.0,0.0179,0.0081,16779,9386
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),4300,draw,430033332444143600625254555600562221111166,42,5.0,4.0,0.0087,0.0173,13316,21450
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),2430,O,243033322243021423011544455600055511,36,4.0,5.0,0.0219,0.0087,21967,9642
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),2430,O,243032333344444225552050026600666611,36,5.0,4.0,0.0064,0.0157,8031,15149
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),2425,O,2425323433011044234314610011666555005522,40,4.0,5.0,0.0224,0.0126,26102,16776
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),2425,X,242533223310355255235660000066111611644,39,5.0,4.0,0.0116,0.0186,14792,19927
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0426,X,04263122344323300300660666522444511,35,4.0,5.0,0.0233,0.0119,24347,13916
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0426,X,042631232244411333411342666650002010655,39,5.0,4.0,0.0083,0.0213,12073,25366
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),4164,O,41644333340314014030600111555555666622,38,4.0,5.0,0.0186,0.0101,20322,12895
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),4164,X,416444355355441110110002550033332222266,39,5.0,4.0,0.0123,0.018,15887,19802
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),4423,O,4423344335550202,16,4.0,5.0,0.0432,0.0166,16167,6178
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),4423,O,4423344333434562622220166111116655,34,5.0,4.0,0.0058,0.0147,7283,15022
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0463,X,046323433334440450000115656651111565622,39,4.0,5.0,0.0148,0.009,17388,10014
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0463,O,04632333444230600325664400555552226611,38,5.0,4.0,0.0188,0.0247,18786,23607
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),2412,X,24123024332443223306055554400665111,35,4.0,5.0,0.0232,0.0093,21693,10586
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),2412,X,24122326543442543355302,23,5.0,4.0,0.0192,0.0344,14413,22015
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),1161,X,1161325433335113224,19,4.0,5.0,0.0345,0.0167,17700,8277
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),1161,O,1161324544311533423554222532451600666600,40,5.0,4.0,0.0086,0.02,12717,26117
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0452,X,04521122234544113342420005555106016666633,41,4.0,5.0,0.0199,0.0118,26909,15727
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0452,X,045243122251315543302,21,5.0,4.0,0.0197,0.0336,14326,20326
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),3005,draw,300533333555550000666666114244111442122224,42,4.0,5.0,0.0103,0.0064,14495,10024
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),3005,draw,300533335344212146440011122240201666555566,42,5.0,4.0,0.0084,0.0159,12099,20142
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),6110,X,611031330331544116344640406006622,33,4.0,5.0,0.0199,0.0103,21330,11682
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),6110,X,61103145334554433610202,23,5.0,4.0,0.0182,0.0442,12285,22771
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),6056,draw,605634333330014444411111000555556622222266,42,4.0,5.0,0.0169,0.0104,19227,13832
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),6056,X,605634444333343401051115551150262660202,39,5.0,4.0,0.0086,0.0159,12588,19468
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),4536,X,453633454421212211324133246010006655556,39,4.0,5.0,0.0232,0.013,26655,15954
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),4536,X,4536334421201,13,5.0,4.0,0.024,0.0471,7458,10051
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),5424,O,542442542554514222665111110000006633,36,4.0,5.0,0.0212,0.0115,19148,11869
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),5424,X,5424451203334223443320205,25,5.0,4.0,0.0151,0.0333,11534,20508
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),6161,X,616113024322244441324001213366535,33,4.0,5.0,0.0302,0.0119,26591,12396
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),6161,X,61614444351556335221553310130222002040466,41,5.0,4.0,0.0236,0.0258,28605,27030
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),5463,X,5463443125333245222432411116555016600,37,4.0,5.0,0.0243,0.0113,24359,12264
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),5463,O,546352123442254544255011111260333300,36,5.0,4.0,0.0126,0.0204,14968,22108
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),4233,O,423356256223336322065566150404,30,4.0,5.0,0.0323,0.0201,20885,16064
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),4233,X,42333322243021114324454055066666605500511,41,5.0,4.0,0.0226,0.0162,30301,20694
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),5556,X,555655242222611111620100000566334,33,4.0,5.0,0.0231,0.0179,22334,18486
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),5556,O,5556333324013234,16,5.0,4.0,0.0211,0.0354,8645,13595
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),2024,draw,202422444211133336554112556334010000665566,42,4.0,5.0,0.0203,0.013,28652,20357
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),2024,X,20243322331340322500006666555556611,35,5.0,4.0,0.007,0.0156,10039,17568
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0345,O,03453345443355534540001101101166666622,38,4.0,5.0,0.0158,0.008,19529,11137
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0345,X,03453533355326002220101,23,5.0,4.0,0.0117,0.0273,9178,17352
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),2611,X,2611330,7,4.0,5.0,0.0362,0.0244,4216,1562
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),2611,X,2611304,7,5.0,4.0,0.0134,0.0349,1691,2129
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0520,O,0520223123333424344506,22,4.0,5.0,0.0415,0.0133,20798,8506
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0520,X,05203133322122435550404,23,5.0,4.0,0.0147,0.0394,10643,21573
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),5126,X,512611341443545533334411055000666006222,39,4.0,5.0,0.0259,0.0091,24596,9660
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),5126,draw,512634323344565543354405000001111166222266,42,5.0,4.0,0.0118,0.0169,17875,21503
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),1236,draw,123633332222326666651100011100055555444444,42,4.0,5.0,0.0131,0.0051,16544,7840
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),1236,draw,123622112331411463336226505555566000004444,42,5.0,4.0,0.0062,0.0146,10304,20110
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),0061,X,006144411411355333554303010045522,33,4.0,5.0,0.0257,0.0131,26679,14413
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),0061,X,006114432221211000303,21,5.0,4.0,0.0162,0.0385,11141,20513
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),6510,O,651030110113354223300463061666444422,36,4.0,5.0,0.0242,0.0151,26724,18200
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),6510,X,65102151343112464420303,23,5.0,4.0,0.0177,0.0394,11538,21784
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),6454,O,64544546445212211256666551110000020233,38,4.0,5.0,0.0208,0.0136,19744,15753
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),6454,draw,645445545542221101122141250066306603333036,42,5.0,4.0,0.0212,0.0189,27959,23393
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),4500,X,450055333312253444455340000666622226611,39,4.0,5.0,0.0202,0.0092,24294,11772
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),4500,X,450045445152315533211202422160600331346,39,5.0,4.0,0.011,0.0202,14377,24292
+Minimax d4 (heuristic),Alpha-beta d5 (network),6363,O,6363663311331105042202,22,4.0,5.0,0.0294,0.0458,17871,12979
+Alpha-beta d5 (network),Minimax d4 (heuristic),6363,O,63633353222223666515526111115544,32,5.0,4.0,0.0645,0.0193,23175,18349
+Minimax d4 (heuristic),Alpha-beta d5 (network),0243,O,0243333342244243466066226655500500111111,40,4.0,5.0,0.0169,0.0236,19567,10452
+Alpha-beta d5 (network),Minimax d4 (heuristic),0243,O,0243343333122440221002446600666511,34,5.0,4.0,0.0179,0.0192,8016,17803
+Minimax d4 (heuristic),Alpha-beta d5 (network),3662,draw,366223332233201626660400111145555551004444,42,4.0,5.0,0.0139,0.0185,18271,9945
+Alpha-beta d5 (network),Minimax d4 (heuristic),3662,O,3662333232213211126616555560145444,34,5.0,4.0,0.0239,0.0202,7958,17660
+Minimax d4 (heuristic),Alpha-beta d5 (network),3241,O,3241211224444165532410052556000015666633,40,4.0,5.0,0.0198,0.0254,25727,14562
+Alpha-beta d5 (network),Minimax d4 (heuristic),3241,X,3241333465454344111550202,25,5.0,4.0,0.0699,0.0281,20388,19809
+Minimax d4 (heuristic),Alpha-beta d5 (network),4121,X,412144354313331124312222455505050,33,4.0,5.0,0.0221,0.0258,22218,10634
+Alpha-beta d5 (network),Minimax d4 (heuristic),4121,X,41211221354424221155555440000006633,35,5.0,4.0,0.0235,0.0195,10381,18708
+Minimax d4 (heuristic),Alpha-beta d5 (network),6046,X,60463521444333221553122000131,29,4.0,5.0,0.0426,0.0603,30433,17027
+Alpha-beta d5 (network),Minimax d4 (heuristic),6046,X,60463533335521204,17,5.0,4.0,0.0391,0.0375,7656,14846
+Minimax d4 (heuristic),Alpha-beta d5 (network),2456,X,2456445222454425505336333,25,4.0,5.0,0.0291,0.0401,19524,10894
+Alpha-beta d5 (network),Minimax d4 (heuristic),2456,X,245642442231233334324600111000011666655,39,5.0,4.0,0.0202,0.0185,10067,20654
+Minimax d4 (heuristic),Alpha-beta d5 (network),4120,X,41201443333420232,17,4.0,5.0,0.0427,0.0651,17197,8585
+Alpha-beta d5 (network),Minimax d4 (heuristic),4120,draw,412035333222433444555254506666200006611111,42,5.0,4.0,0.0272,0.016,14025,20628
+Minimax d4 (heuristic),Alpha-beta d5 (network),5065,O,506534333355445304454006111100116622626222,42,4.0,5.0,0.0191,0.0198,20598,9494
+Alpha-beta d5 (network),Minimax d4 (heuristic),5065,O,5065533213535520321030,22,5.0,4.0,0.0393,0.0308,9276,17612
+Minimax d4 (heuristic),Alpha-beta d5 (network),2340,draw,234033333222444426420000660616615555551111,42,4.0,5.0,0.0128,0.0169,16684,8434
+Alpha-beta d5 (network),Minimax d4 (heuristic),2340,draw,234033322243441241321116665555554000001666,42,5.0,4.0,0.0176,0.0188,10100,21481
+Minimax d4 (heuristic),Alpha-beta d5 (network),2324,draw,232433442233030400465555420026556666111111,42,4.0,5.0,0.0158,0.0347,21611,19301
+Alpha-beta d5 (network),Minimax d4 (heuristic),2324,X,2324356233344424005430550221111115500,37,5.0,4.0,0.0457,0.0213,22111,22913
+Minimax d4 (heuristic),Alpha-beta d5 (network),5143,O,5143333302412525225653266566600000111144,40,4.0,5.0,0.0243,0.0364,24491,16193
+Alpha-beta d5 (network),Minimax d4 (heuristic),5143,X,514332043333441044555000550111166666622,39,5.0,4.0,0.0272,0.02,12331,18416
+Minimax d4 (heuristic),Alpha-beta d5 (network),3642,draw,364233322324223445440660060500665511111155,42,4.0,5.0,0.0184,0.0165,17918,7047
+Alpha-beta d5 (network),Minimax d4 (heuristic),3642,O,364243443334355554222220060066660011,36,5.0,4.0,0.0204,0.0196,7667,17432
+Minimax d4 (heuristic),Alpha-beta d5 (network),0640,X,064035334456132,15,4.0,5.0,0.0522,0.0559,15558,6610
+Alpha-beta d5 (network),Minimax d4 (heuristic),0640,O,064032434433342225035554000622666611,36,5.0,4.0,0.0279,0.0247,10713,23460
+Minimax d4 (heuristic),Alpha-beta d5 (network),0563,O,056332422334244343224506665566000055111111,42,4.0,5.0,0.023,0.0191,21270,7953
+Alpha-beta d5 (network),Minimax d4 (heuristic),0563,O,056333354444340355111514115000066622,36,5.0,4.0,0.0599,0.0267,18532,21185
+Minimax d4 (heuristic),Alpha-beta d5 (network),5665,X,566555333334536660650100111112202202244,39,4.0,5.0,0.0232,0.032,18595,10003
+Alpha-beta d5 (network),Minimax d4 (heuristic),5665,O,5665332422330124435601005532602141,34,5.0,4.0,0.0818,0.0365,25688,30179
+Minimax d4 (heuristic),Alpha-beta d5 (network),5043,O,504333332222255535542600000666161414,36,4.0,5.0,0.0253,0.0317,20748,11098
+Alpha-beta d5 (network),Minimax d4 (heuristic),5043,O,504332131420321132100232,24,5.0,4.0,0.0688,0.0436,13519,23508
+Minimax d4 (heuristic),Alpha-beta d5 (network),6621,draw,662114222444233333112346466600000055555511,42,4.0,5.0,0.0282,0.0291,24622,11097
+Alpha-beta d5 (network),Minimax d4 (heuristic),6621,X,662112223403331132234444664555555661100,39,5.0,4.0,0.0354,0.0238,13668,22237
+Minimax d4 (heuristic),Alpha-beta d5 (network),5256,O,5256221122151511333303562536666000004444,40,4.0,5.0,0.0183,0.0318,22016,15902
+Alpha-beta d5 (network),Minimax d4 (heuristic),5256,O,5256255232533323324045000111100116666644,40,5.0,4.0,0.0182,0.0169,9302,19098
+Minimax d4 (heuristic),Alpha-beta d5 (network),0141,O,014114154545540100552220202241666633,36,4.0,5.0,0.0247,0.0434,24099,18707
+Alpha-beta d5 (network),Minimax d4 (heuristic),0141,O,01414114353334544553355000101022,32,5.0,4.0,0.0325,0.0217,13254,20305
+Minimax d4 (heuristic),Alpha-beta d5 (network),1616,X,16163233112336622232444444616155555,35,4.0,5.0,0.0203,0.0377,22591,16037
+Alpha-beta d5 (network),Minimax d4 (heuristic),1616,O,1616344331203144633114405222,28,5.0,4.0,0.0455,0.0298,15075,21434
+Minimax d4 (heuristic),Alpha-beta d5 (network),4300,O,430033334442222300420026646611111155555566,42,4.0,5.0,0.018,0.0174,20427,8841
+Alpha-beta d5 (network),Minimax d4 (heuristic),4300,O,430033333444645555500154111222,30,5.0,4.0,0.0374,0.0199,13375,16358
+Minimax d4 (heuristic),Alpha-beta d5 (network),2430,O,243033332442242324041111666611000055555566,42,4.0,5.0,0.0165,0.0143,19128,6836
+Alpha-beta d5 (network),Minimax d4 (heuristic),2430,X,243023224334334466221406666511100001155,39,5.0,4.0,0.0163,0.016,8637,19038
+Minimax d4 (heuristic),Alpha-beta d5 (network),2425,X,2425323345031,13,4.0,5.0,0.0372,0.0441,12799,5811
+Alpha-beta d5 (network),Minimax d4 (heuristic),2425,X,242522344452105510211441150500066666633,39,5.0,4.0,0.0319,0.0222,14779,21397
+Minimax d4 (heuristic),Alpha-beta d5 (network),0426,X,042631223113233024432111040,27,4.0,5.0,0.0346,0.0409,23441,10673
+Alpha-beta d5 (network),Minimax d4 (heuristic),0426,X,042631232233324442434666000660055555511,39,5.0,4.0,0.0238,0.0209,9176,19955
+Minimax d4 (heuristic),Alpha-beta d5 (network),4164,O,416443333202422323442600066111001155555566,42,4.0,5.0,0.0192,0.0247,21018,10401
+Alpha-beta d5 (network),Minimax d4 (heuristic),4164,O,416435453334345535145611110000006622,36,5.0,4.0,0.0321,0.0223,10758,18955
+Minimax d4 (heuristic),Alpha-beta d5 (network),4423,X,4423344333422255355046022000011,31,4.0,5.0,0.0317,0.0475,21279,11961
+Alpha-beta d5 (network),Minimax d4 (heuristic),4423,O,4423344333340054222260200061666611,34,5.0,4.0,0.0288,0.024,9163,15491
+Minimax d4 (heuristic),Alpha-beta d5 (network),0463,O,0463243343324344665662260200210011,34,4.0,5.0,0.0233,0.0214,18826,7459
+Alpha-beta d5 (network),Minimax d4 (heuristic),0463,O,046323332242314454122366004060056611,36,5.0,4.0,0.0329,0.0306,11353,23689
+Minimax d4 (heuristic),Alpha-beta d5 (network),2412,O,241230234103332122135555445564466600006611,42,4.0,5.0,0.0225,0.0273,23166,12011
+Alpha-beta d5 (network),Minimax d4 (heuristic),2412,O,241230224444242011100010133555556566633366,42,5.0,4.0,0.0236,0.0164,9156,17195
+Minimax d4 (heuristic),Alpha-beta d5 (network),1161,X,11613114332033003012244004222,29,4.0,5.0,0.0298,0.0389,20649,10338
+Alpha-beta d5 (network),Minimax d4 (heuristic),1161,O,1161144434023333463616641222,28,5.0,4.0,0.0435,0.0348,11522,21912
+Minimax d4 (heuristic),Alpha-beta d5 (network),0452,O,04521122251144524151554024006666600633,38,4.0,5.0,0.0279,0.0517,24016,17672
+Alpha-beta d5 (network),Minimax d4 (heuristic),0452,X,04524312223131411344332214000006556,35,5.0,4.0,0.0333,0.0299,12260,24284
+Minimax d4 (heuristic),Alpha-beta d5 (network),3005,draw,300533333444444555000051151111666622222266,42,4.0,5.0,0.0188,0.0226,15794,8922
+Alpha-beta d5 (network),Minimax d4 (heuristic),3005,X,30053333005355050566411111212,29,5.0,4.0,0.0431,0.0268,10411,15585
+Minimax d4 (heuristic),Alpha-beta d5 (network),6110,X,61103333544114351345505006414560022,35,4.0,5.0,0.0315,0.0559,25704,17200
+Alpha-beta d5 (network),Minimax d4 (heuristic),6110,X,61101322331132235256455552166630600,35,5.0,4.0,0.047,0.033,16122,25313
+Minimax d4 (heuristic),Alpha-beta d5 (network),6056,X,605634333555444435340500101110116622222,39,4.0,5.0,0.0238,0.0359,22710,13090
+Alpha-beta d5 (network),Minimax d4 (heuristic),6056,O,60563423345442552426223335450000066611,38,5.0,4.0,0.0282,0.026,10978,24938
+Minimax d4 (heuristic),Alpha-beta d5 (network),4536,X,4536334456132,13,4.0,5.0,0.0431,0.0401,12757,4440
+Alpha-beta d5 (network),Minimax d4 (heuristic),4536,X,4536333431366444641111665000202,31,5.0,4.0,0.0491,0.0229,14704,16692
+Minimax d4 (heuristic),Alpha-beta d5 (network),5424,O,542442555544222564200611100001116633,36,4.0,5.0,0.0183,0.0206,18546,9287
+Alpha-beta d5 (network),Minimax d4 (heuristic),5424,O,5424454244252555021333311130321000016666,40,5.0,4.0,0.0131,0.0128,7101,15791
+Minimax d4 (heuristic),Alpha-beta d5 (network),6161,O,61611122662323321333125555556600,32,4.0,5.0,0.0232,0.0385,22446,16005
+Alpha-beta d5 (network),Minimax d4 (heuristic),6161,O,6161334533131136555444404222,28,5.0,4.0,0.0812,0.0293,23979,20570
+Minimax d4 (heuristic),Alpha-beta d5 (network),5463,draw,546344321256353345543460011005011016222266,42,4.0,5.0,0.0208,0.0256,25641,13872
+Alpha-beta d5 (network),Minimax d4 (heuristic),5463,X,54633212334435455511435110202,29,5.0,4.0,0.0451,0.036,13408,23794
+Minimax d4 (heuristic),Alpha-beta d5 (network),4233,O,423356233335246422644205,24,4.0,5.0,0.0299,0.0485,18039,11588
+Alpha-beta d5 (network),Minimax d4 (heuristic),4233,O,423333344422245634555220066666000011,36,5.0,4.0,0.0676,0.0226,23115,18586
+Minimax d4 (heuristic),Alpha-beta d5 (network),5556,X,555654443345433332626,21,4.0,5.0,0.0371,0.0659,19230,11686
+Alpha-beta d5 (network),Minimax d4 (heuristic),5556,O,555624225255223301336303001006644444,36,5.0,4.0,0.0242,0.0147,9915,16262
+Minimax d4 (heuristic),Alpha-beta d5 (network),2024,O,202422433344336304206066240011111155555566,42,4.0,5.0,0.0177,0.0288,22105,14363
+Alpha-beta d5 (network),Minimax d4 (heuristic),2024,X,202422334334334466221406666511100001155,39,5.0,4.0,0.0178,0.016,8577,19012
+Minimax d4 (heuristic),Alpha-beta d5 (network),0345,O,0345334353344455400000115511116666662222,40,4.0,5.0,0.0134,0.0099,16504,5763
+Alpha-beta d5 (network),Minimax d4 (heuristic),0345,O,0345353335535656222022000026661644,34,5.0,4.0,0.021,0.0162,9359,15914
+Minimax d4 (heuristic),Alpha-beta d5 (network),2611,X,2611330,7,4.0,5.0,0.0308,0.0381,4216,1372
+Alpha-beta d5 (network),Minimax d4 (heuristic),2611,X,2611304,7,5.0,4.0,0.029,0.0248,1660,2129
+Minimax d4 (heuristic),Alpha-beta d5 (network),0520,X,05202231233030030131111555225546444,35,4.0,5.0,0.0183,0.0237,21772,11260
+Alpha-beta d5 (network),Minimax d4 (heuristic),0520,O,05203133322132325255111515666600006644,38,5.0,4.0,0.0235,0.0158,10417,18358
+Minimax d4 (heuristic),Alpha-beta d5 (network),5126,O,51261422445255422511614145666600000033,38,4.0,5.0,0.0206,0.0232,22775,12422
+Alpha-beta d5 (network),Minimax d4 (heuristic),5126,O,51261221433112445655466400124255663333,38,5.0,4.0,0.0529,0.0281,24030,28834
+Minimax d4 (heuristic),Alpha-beta d5 (network),1236,draw,123633322123223644644645540000060655111155,42,4.0,5.0,0.0163,0.016,19561,7922
+Alpha-beta d5 (network),Minimax d4 (heuristic),1236,O,1236333133444454551551511042000006666622,40,5.0,4.0,0.0183,0.0145,10096,17754
+Minimax d4 (heuristic),Alpha-beta d5 (network),0061,O,006141151445455511446500222020226633,36,4.0,5.0,0.0205,0.033,21749,15820
+Alpha-beta d5 (network),Minimax d4 (heuristic),0061,O,00611443222132333442364142666611,32,5.0,4.0,0.0342,0.026,13153,24216
+Minimax d4 (heuristic),Alpha-beta d5 (network),6510,O,6510333311422221146336166655500000225544,40,4.0,5.0,0.023,0.035,26824,16869
+Alpha-beta d5 (network),Minimax d4 (heuristic),6510,X,651021514331144233205,21,5.0,4.0,0.0477,0.0381,11075,19901
+Minimax d4 (heuristic),Alpha-beta d5 (network),6454,X,64544544556566131501011400166002233,35,4.0,5.0,0.0206,0.0316,22517,15477
+Alpha-beta d5 (network),Minimax d4 (heuristic),6454,O,64544546440600612221211033,26,5.0,4.0,0.0294,0.0259,10331,18984
+Minimax d4 (heuristic),Alpha-beta d5 (network),4500,O,4500553333122352215311140000125266666644,40,4.0,5.0,0.0243,0.029,26485,14097
+Alpha-beta d5 (network),Minimax d4 (heuristic),4500,X,450034414331443113563001105550522,33,5.0,4.0,0.0245,0.0204,10509,19382
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),6363,X,6363663313361114544444116000022222255,37,4.0,6.625,0.0199,0.0669,18581,54768
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),6363,X,636333663322512222111110660444400440055,39,6.3889,4.0,0.0656,0.0189,68465,16143
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0243,X,024333344422223300111,21,4.0,5.125,0.0463,0.0769,19703,25031
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0243,X,024334333304422000440222161555111,33,5.9333,4.0,0.0702,0.0179,44068,16420
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),3662,X,366222233332030002164466554444655005511,39,4.0,7.0,0.0193,0.0771,20275,83987
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),3662,O,36623332223235026655555000111110106644,38,7.1765,4.0,0.0694,0.0144,73757,16765
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),3241,X,32412324343322443056562466660000055,35,4.0,5.8,0.0204,0.0684,21284,51287
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),3241,X,3241434433563114114360061665655550002,37,6.2353,4.0,0.069,0.0201,66203,20490
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),4121,O,41214435431223324332246666656111555500,38,4.0,6.1176,0.0219,0.0719,23747,71932
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),4121,X,41213521122215554441245500004006633,35,6.375,4.0,0.0692,0.0199,78658,21289
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),6046,X,604635214333131114422223246466610000055,39,4.0,6.0,0.0259,0.0721,27345,49281
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),6046,X,604635442132234336634040001220111,33,5.8,4.0,0.0746,0.0244,61290,24518
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),2456,O,24564455242264456550112266600011010133,38,4.0,6.5294,0.0174,0.0663,20674,71328
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),2456,O,24564244102220011146101204665555506633,38,6.0588,4.0,0.0732,0.0242,65721,24974
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),4120,O,41201441441555526155410220203303,32,4.0,6.1429,0.0237,0.0777,22634,76138
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),4120,X,41201223333234544434000006666662211,35,6.0,4.0,0.0727,0.0217,66111,21602
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),5065,draw,506534333553352222224444004500011111166666,42,4.0,6.8421,0.0165,0.0693,19942,79789
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),5065,draw,506534455444545000333336661111101062622222,42,6.8947,4.0,0.072,0.0145,77918,17595
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),2340,O,2340333222444433224055055000515611,34,4.0,6.0667,0.0188,0.0713,19889,56447
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),2340,draw,234033322243441241320411166660100066555555,42,7.5263,4.0,0.0702,0.0153,95607,20280
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),2324,X,23243443356534422255543662151111100,35,4.0,5.8,0.0217,0.077,23389,58415
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),2324,O,232435623345556632253265000000661144,36,6.5625,4.0,0.071,0.0199,78176,22863
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),5143,O,514333320111244156355454134650000022,36,4.0,5.6875,0.0244,0.0706,28103,63032
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),5143,X,5143320433440111344030001155566666622,37,6.5882,4.0,0.065,0.0209,70729,22012
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),3642,X,364233344422223325544100000555056666611,39,4.0,6.7059,0.0162,0.0769,20530,74074
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),3642,X,3642343344334400000016666651515,31,5.7143,4.0,0.0738,0.0202,51719,15267
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0640,X,06403233343344114524110051122225555006666,41,4.0,6.9444,0.0165,0.0734,20626,83614
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0640,X,0640323433443344000016666651515,31,5.5714,4.0,0.0738,0.0212,40521,17287
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0563,O,056333352355222302005250066644444411616111,42,4.0,6.9474,0.0164,0.0671,21258,71130
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0563,X,0563333552445325022230205644404,31,5.5714,4.0,0.0766,0.0323,49463,22698
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),5665,X,56655333335502222234111112650046444,35,4.0,5.7333,0.0277,0.076,24430,55961
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),5665,X,566553333355420222326665206000011,33,5.6667,4.0,0.0746,0.031,50758,21476
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),5043,O,50433333232542440044222000665555661111,38,4.0,6.6471,0.0196,0.0639,17381,49133
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),5043,O,5043321334454344100322200066665566221111,40,6.3333,4.0,0.0795,0.0217,74973,21534
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),6621,X,662111333354413222211326666004444000055,39,4.0,6.6471,0.0239,0.0698,24237,57022
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),6621,O,662112123133226443344555,24,5.2,4.0,0.0739,0.0425,35472,24390
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),5256,X,52562512251151133326566333624441644,35,4.0,5.8667,0.0263,0.0747,25282,58981
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),5256,X,52563335533222225350000001111114666664444,41,6.7895,4.0,0.07,0.0177,66625,18303
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0141,O,01411514441103403333565550340560666622,38,4.0,6.1765,0.0248,0.0715,21421,69204
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0141,draw,014135434431133431004120005556666222225566,42,7.2632,4.0,0.0693,0.0166,75423,20171
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),1616,X,161630112423223663000,21,4.0,5.0,0.0438,0.0763,22424,23974
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),1616,X,1616343320204,13,3.8,4.0,0.0516,0.051,8005,10047
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),4300,O,4300333344434046006660222222555566111111,40,4.0,7.5,0.0184,0.0637,16774,72757
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),4300,draw,430033334440300441211111222022666666555555,42,7.7368,4.0,0.0652,0.0121,78610,16579
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),2430,X,243033322244443341122566666600000111155,39,4.0,6.5882,0.0168,0.0732,20357,67372
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),2430,X,243032332232326666660000111101155555544,39,6.5556,4.0,0.0687,0.0131,69719,15480
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),2425,X,2425323433011044243314110022156006556,37,4.0,6.125,0.0222,0.0717,25092,53286
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),2425,X,2425332233103552552356600011100116644,37,6.5294,4.0,0.0698,0.0178,71497,20077
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0426,draw,042631232233326326666444454000111155510505,42,4.0,6.8947,0.0165,0.0604,20134,65409
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0426,O,042631232244211333434021141556550000666655,42,7.0526,4.0,0.0719,0.0174,87711,23110
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),4164,O,416443333403140013111400065555655622,36,4.0,6.6875,0.0189,0.0611,20478,68454
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),4164,X,41644435535511144011005052332222200,35,5.875,4.0,0.0721,0.0224,67233,21236
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),4423,O,44233443334354001001111162552202,32,4.0,6.2857,0.0179,0.0769,17223,68485
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),4423,draw,442334433353442225556225501111116660000066,42,7.8947,4.0,0.0651,0.0116,88061,15874
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0463,O,046323433443340450011111155555006622,36,4.0,6.1875,0.0165,0.0714,18956,60262
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0463,draw,046323433443340004005222252556665511111166,42,7.5789,4.0,0.0665,0.0145,85931,17264
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),2412,X,241230234244301112433302450666666001155,39,4.0,6.5294,0.0199,0.0757,26024,72967
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),2412,X,24122326542234455646611154550110003,35,5.9375,4.0,0.0751,0.0197,69946,20857
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),1161,X,1161325433335115224,19,4.0,5.0,0.0378,0.0663,19315,22212
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),1161,O,116114554554443051040150033333066666222222,42,7.1053,4.0,0.0657,0.0169,81008,22851
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0452,X,04521122234544113342420005555101066666633,41,4.0,6.5556,0.0204,0.0694,26815,66212
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0452,X,045211211544463552215241245000006666633,39,6.2222,4.0,0.0657,0.0269,60753,26321
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),3005,draw,300533355355311101115664444400402222226666,42,4.0,7.3684,0.0153,0.0587,19024,75939
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),3005,O,300533333555151411454444006600116622,36,6.6875,4.0,0.0695,0.0168,67824,16084
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),6110,draw,611035333504455444131153145000066666222222,42,4.0,6.8947,0.0202,0.0618,26486,73035
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),6110,X,61103145334554433610202,23,4.9,4.0,0.0719,0.0362,26914,22771
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),6056,O,6056343333300144444011101105555566662222,40,4.0,6.6667,0.0189,0.0628,19402,61987
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),6056,draw,605634333344443400000555515111112222226666,42,6.7368,4.0,0.0707,0.0139,68772,17206
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),4536,O,453635212241441242210401133666363655550000,42,4.0,6.8947,0.019,0.0694,24133,88570
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),4536,X,4536334456202,13,4.0,4.0,0.0464,0.0391,9905,10051
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),5424,O,542442555425422151126611140000006633,36,4.0,6.625,0.0195,0.0678,20670,81040
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),5424,X,5424451203334223443355502,25,5.3636,4.0,0.0685,0.0311,41733,20704
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),6161,O,6161130366342204,16,4.0,4.5,0.0349,0.053,15590,15675
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),6161,X,6161444435155633522155333141422220000,37,5.4706,4.0,0.0705,0.0249,57372,26012
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),5463,O,5463443356554411133361460000660101552222,40,4.0,6.5556,0.0201,0.0703,25805,87125
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),5463,draw,546332123344564336222265556000005601114141,42,6.2632,4.0,0.0763,0.0178,69263,23262
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),4233,X,42335623322655532236650000056601111,35,4.0,5.7333,0.0215,0.0762,22760,57099
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),4233,X,42333322243021114324454055066666600055511,41,6.3158,4.0,0.0739,0.0159,93759,20665
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),5556,X,555652111122224444440500033333320101566,39,4.0,6.0588,0.0217,0.0812,28004,81746
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),5556,X,5556554222246633212566611144410041300,37,6.0588,4.0,0.0773,0.0205,76532,21306
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),2024,O,202422444432111111333240006633665555556600,42,4.0,7.5263,0.0178,0.0673,21342,100468
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),2024,X,2024224442341111110246666656503,31,5.9286,4.0,0.0704,0.0218,58469,19195
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0345,O,034533443443304011110555001551666622,36,4.0,5.875,0.0177,0.0727,19062,61490
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0345,X,034535335355302006516621221122106660144,39,6.6111,4.0,0.0718,0.0178,85574,18873
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),2611,X,2611340,7,4.0,2.0,0.0358,0.0005,4783,41
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),2611,X,2611304,7,2.0,4.0,0.0008,0.0262,128,2129
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0520,O,0520223123333322544154555444000066666611,40,4.0,6.9444,0.0161,0.0652,19388,64542
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0520,X,052031222333325532555411111040044044666,39,7.1667,4.0,0.0739,0.0159,82497,19131
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),5126,O,5126122512015426444423554315166600000633,40,4.0,5.5556,0.0226,0.0656,26973,59849
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),5126,X,5126344256552442333134345050000022111,37,5.5294,4.0,0.0752,0.024,70401,25789
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),1236,X,123633313222235665526655560000111010444,39,4.0,6.5882,0.0169,0.0609,19803,64250
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),1236,draw,123622233311113322155555500000666066444444,42,7.2105,4.0,0.0721,0.0195,80933,18797
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),0061,O,00614441141511555465222666040200225633,38,4.0,5.8824,0.0224,0.0726,23310,68360
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),0061,X,006114432221211000303,21,5.0,4.0,0.0692,0.0433,29833,20513
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),6510,O,651033331443311114455522440202,30,4.0,5.6154,0.0266,0.0775,19749,46114
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),6510,X,6510211333353311554022262215404,31,5.1429,4.0,0.0793,0.0297,43881,21766
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),6454,O,64544546445212226511110303,26,4.0,5.0,0.0335,0.0743,19587,28601
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),6454,draw,645445545542221101122141663250006003333366,42,6.1579,4.0,0.0705,0.0235,59022,23994
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),4500,X,450055333312253444455340000662222666611,39,4.0,6.7647,0.0255,0.0688,24237,63992
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),4500,X,45005444322222634545265000501666611,35,5.8125,4.0,0.0733,0.0295,72887,22358
+Minimax d4 (heuristic),Deepening 0.1 s (network),6363,O,6363663311331100040202,22,4.0,4.1111,0.0586,0.0723,18007,9644
+Deepening 0.1 s (network),Minimax d4 (heuristic),6363,O,636333666322223262111151155444,30,5.1538,4.0,0.0718,0.0174,17276,15454
+Minimax d4 (heuristic),Deepening 0.1 s (network),0243,O,024333334224424346666606555520020011551111,42,4.0,6.1579,0.0165,0.0718,19833,36888
+Deepening 0.1 s (network),Minimax d4 (heuristic),0243,X,024334333344104450001061165551166665522,39,5.7778,4.0,0.0762,0.0134,33719,16190
+Minimax d4 (heuristic),Deepening 0.1 s (network),3662,X,366223332233201626600000644544445555511,39,4.0,6.1176,0.0145,0.0679,17988,30605
+Deepening 0.1 s (network),Minimax d4 (heuristic),3662,X,366262663223332131611255550551100,33,5.4667,4.0,0.0706,0.0213,24831,18153
+Minimax d4 (heuristic),Deepening 0.1 s (network),3241,X,32412322333661131126266605000,29,4.0,4.5833,0.0281,0.0809,20869,13392
+Deepening 0.1 s (network),Minimax d4 (heuristic),3241,draw,324143445633313114416000016600555222225566,42,5.7895,4.0,0.074,0.0184,19715,19245
+Minimax d4 (heuristic),Deepening 0.1 s (network),4121,X,412141144135355453353315400000066,33,4.0,4.7857,0.065,0.083,22511,9761
+Deepening 0.1 s (network),Minimax d4 (heuristic),4121,draw,412144531223321325631143244555500000066666,42,5.5789,4.0,0.0675,0.0397,14895,23983
+Minimax d4 (heuristic),Deepening 0.1 s (network),6046,X,60463521444333221313114142266606255,35,4.0,4.9333,0.0299,0.0817,25693,17526
+Deepening 0.1 s (network),Minimax d4 (heuristic),6046,X,6046353333555621204,19,3.875,4.0,0.0747,0.0474,6969,17071
+Minimax d4 (heuristic),Deepening 0.1 s (network),2456,X,24564452224545552423363060060001131,35,4.0,5.2,0.0217,0.078,20124,17165
+Deepening 0.1 s (network),Minimax d4 (heuristic),2456,X,24562244351021144512511266406556600,35,4.6875,4.0,0.0769,0.0307,19135,25214
+Minimax d4 (heuristic),Deepening 0.1 s (network),4120,draw,412014433332422323116420004006666611555555,42,4.0,5.8421,0.0245,0.0718,23421,19726
+Deepening 0.1 s (network),Minimax d4 (heuristic),4120,X,41203523223332555350400256666006611,35,4.75,4.0,0.0807,0.0331,17506,21900
+Minimax d4 (heuristic),Deepening 0.1 s (network),5065,O,50653433335544530440500041111611666622,38,4.0,5.7647,0.027,0.0675,20942,18311
+Deepening 0.1 s (network),Minimax d4 (heuristic),5065,X,50655332133113115423055222612466404,35,4.375,4.0,0.0801,0.051,12310,24215
+Minimax d4 (heuristic),Deepening 0.1 s (network),2340,O,234033333222444426400026665006651511,36,4.0,4.75,0.0241,0.0801,17584,18433
+Deepening 0.1 s (network),Minimax d4 (heuristic),2340,O,234033322243441241115555553121466666600000,42,5.4211,4.0,0.068,0.0237,25794,25250
+Minimax d4 (heuristic),Deepening 0.1 s (network),2324,draw,232433442233030400465550460666225655111111,42,4.0,5.2105,0.0224,0.0735,21760,22146
+Deepening 0.1 s (network),Minimax d4 (heuristic),2324,X,232422533332351554444554200006666660011,39,5.7778,4.0,0.0731,0.0186,23175,17458
+Minimax d4 (heuristic),Deepening 0.1 s (network),5143,O,514330233324425622014344002600111661555566,42,4.0,5.8947,0.0212,0.0719,24912,29003
+Deepening 0.1 s (network),Minimax d4 (heuristic),5143,X,514332043333441044555011055110066666622,39,5.6111,4.0,0.0699,0.0187,24441,18719
+Minimax d4 (heuristic),Deepening 0.1 s (network),3642,O,364233344423225553464665226655000011111100,42,4.0,6.6316,0.0171,0.0611,22766,29083
+Deepening 0.1 s (network),Minimax d4 (heuristic),3642,X,364243443334350400020022122655555666611,39,5.7222,4.0,0.0733,0.0198,22641,16379
+Minimax d4 (heuristic),Deepening 0.1 s (network),0640,O,064032333222436366204411112000114455555566,42,4.0,5.5789,0.0226,0.0729,24352,26926
+Deepening 0.1 s (network),Minimax d4 (heuristic),0640,O,064032434433342225035554000666662255,36,5.25,4.0,0.0822,0.0263,23429,23637
+Minimax d4 (heuristic),Deepening 0.1 s (network),0563,O,056332422334244343224506665566000055111111,42,4.0,6.4211,0.0198,0.0683,21270,27487
+Deepening 0.1 s (network),Minimax d4 (heuristic),0563,X,056333353245544420522440032006166662511,39,5.0,4.0,0.0752,0.029,20224,25377
+Minimax d4 (heuristic),Deepening 0.1 s (network),5665,X,5665553333345366606115011110000222224,37,4.0,5.6875,0.0197,0.0732,18627,20315
+Deepening 0.1 s (network),Minimax d4 (heuristic),5665,X,566533244301442332424223000555500666611,39,5.9444,4.0,0.0701,0.0218,33415,23437
+Minimax d4 (heuristic),Deepening 0.1 s (network),5043,O,5043333322222555355426000006611611116644,40,4.0,6.1111,0.0178,0.074,20821,29180
+Deepening 0.1 s (network),Minimax d4 (heuristic),5043,O,504332131420113001335252,24,4.6,4.0,0.0806,0.0338,13040,22897
+Minimax d4 (heuristic),Deepening 0.1 s (network),6621,O,662114222444233333112344000000665555115566,42,4.0,6.3684,0.0193,0.0678,24748,31546
+Deepening 0.1 s (network),Minimax d4 (heuristic),6621,X,662112223403331132444324664555555661100,39,5.6111,4.0,0.0715,0.0212,29407,24309
+Minimax d4 (heuristic),Deepening 0.1 s (network),5256,X,52562211221105520300336666444446514100533,41,4.0,5.2222,0.0233,0.0801,27220,26923
+Deepening 0.1 s (network),Minimax d4 (heuristic),5256,O,5256551144445451141122226626366300000033,40,6.2222,4.0,0.0735,0.0141,33511,17887
+Minimax d4 (heuristic),Deepening 0.1 s (network),0141,O,014114154545540100552221240066226633,36,4.0,5.5,0.0221,0.069,23567,29371
+Deepening 0.1 s (network),Minimax d4 (heuristic),0141,X,01415333351153532115526220404,29,4.6154,4.0,0.078,0.0279,16945,19625
+Minimax d4 (heuristic),Deepening 0.1 s (network),1616,draw,161636622211332332324446641155445555000000,42,4.0,6.4211,0.0188,0.0682,22891,30792
+Deepening 0.1 s (network),Minimax d4 (heuristic),1616,O,1616342062444262216614545552110000033333,40,5.1667,4.0,0.075,0.0262,21968,24478
+Minimax d4 (heuristic),Deepening 0.1 s (network),4300,O,430033334442222300420024666611111155555566,42,4.0,6.7895,0.0204,0.0665,20305,28261
+Deepening 0.1 s (network),Minimax d4 (heuristic),4300,draw,430033336011113644041646612262222450055555,42,5.8421,4.0,0.0732,0.0175,30106,22112
+Minimax d4 (heuristic),Deepening 0.1 s (network),2430,X,24303333244402232004161,23,4.0,4.7778,0.0285,0.0799,19969,13824
+Deepening 0.1 s (network),Minimax d4 (heuristic),2430,O,24302322333231444246114106666611,32,5.5,4.0,0.0784,0.017,25593,16865
+Minimax d4 (heuristic),Deepening 0.1 s (network),2425,X,2425323345031,13,4.0,4.0,0.0404,0.0596,12799,3399
+Deepening 0.1 s (network),Minimax d4 (heuristic),2425,X,242522344452105510211414051666650006633,39,6.0,4.0,0.0704,0.018,41720,22454
+Minimax d4 (heuristic),Deepening 0.1 s (network),0426,O,0426312231132330244326661166144400005555,40,4.0,5.7778,0.0199,0.0686,24728,30710
+Deepening 0.1 s (network),Minimax d4 (heuristic),0426,X,042631232233324442430004666005555556611,39,5.5556,4.0,0.0723,0.0195,23643,20590
+Minimax d4 (heuristic),Deepening 0.1 s (network),4164,O,416443320242233323442100116000661166555555,42,4.0,6.6316,0.0226,0.0684,21411,31376
+Deepening 0.1 s (network),Minimax d4 (heuristic),4164,O,416435453334345535541611616100000022,36,5.6875,4.0,0.0764,0.0188,26251,18634
+Minimax d4 (heuristic),Deepening 0.1 s (network),4423,X,4423344333422255355042260000066,31,4.0,5.0769,0.0233,0.0768,20970,20544
+Deepening 0.1 s (network),Minimax d4 (heuristic),4423,O,4423344333340054222260600626066155,34,5.1333,4.0,0.0819,0.025,19817,16146
+Minimax d4 (heuristic),Deepening 0.1 s (network),0463,draw,046324344333435555422200002206666611111155,42,4.0,6.0526,0.0176,0.0706,20524,26857
+Deepening 0.1 s (network),Minimax d4 (heuristic),0463,O,046323332242314454122366605040006655,36,5.25,4.0,0.0825,0.023,26489,24016
+Minimax d4 (heuristic),Deepening 0.1 s (network),2412,O,2412302341033321221355554455666600006611,40,4.0,6.1111,0.0213,0.0757,23574,35698
+Deepening 0.1 s (network),Minimax d4 (heuristic),2412,O,241230331322114263312104,24,4.9,4.0,0.0739,0.0279,14715,20093
+Minimax d4 (heuristic),Deepening 0.1 s (network),1161,O,116131143320330030100222555555444666226644,42,4.0,6.1053,0.0193,0.0677,20406,25934
+Deepening 0.1 s (network),Minimax d4 (heuristic),1161,O,116114133333555535516466444400000022,36,5.125,4.0,0.0766,0.0322,16289,18157
+Minimax d4 (heuristic),Deepening 0.1 s (network),0452,O,04521122251145444145522510000066666633,38,4.0,5.5882,0.0346,0.0711,24017,22183
+Deepening 0.1 s (network),Minimax d4 (heuristic),0452,X,04524312223131411344332214000006655,35,5.125,4.0,0.0728,0.0257,21667,24284
+Minimax d4 (heuristic),Deepening 0.1 s (network),3005,draw,300533333444444555000550222116622266661111,42,4.0,7.0526,0.014,0.0637,15972,34552
+Deepening 0.1 s (network),Minimax d4 (heuristic),3005,X,30053333005355664521204,23,4.6,4.0,0.0736,0.0271,15570,17164
+Minimax d4 (heuristic),Deepening 0.1 s (network),6110,X,61103333544114351551300440550042266,35,4.0,5.0667,0.0222,0.0811,25060,24345
+Deepening 0.1 s (network),Minimax d4 (heuristic),6110,O,611013223311323223626661605005555544,36,6.0,4.0,0.0741,0.0179,31641,20065
+Minimax d4 (heuristic),Deepening 0.1 s (network),6056,X,6056343335554444353405001110110122262,37,4.0,5.4375,0.0214,0.0804,22864,27523
+Deepening 0.1 s (network),Minimax d4 (heuristic),6056,X,60563433335555365066060001111112222,35,5.6875,4.0,0.0711,0.0172,28031,16841
+Minimax d4 (heuristic),Deepening 0.1 s (network),4536,X,4536334456132,13,4.0,4.25,0.0367,0.0552,12757,4959
+Deepening 0.1 s (network),Minimax d4 (heuristic),4536,O,45363334313644645466611101555051000022,38,6.0588,4.0,0.0767,0.0157,32137,16150
+Minimax d4 (heuristic),Deepening 0.1 s (network),5424,O,542442555544222561411126001100006633,36,4.0,5.875,0.0204,0.0717,19431,31151
+Deepening 0.1 s (network),Minimax d4 (heuristic),5424,O,542445424425522210110000066111556633,36,6.0625,4.0,0.0767,0.0136,38495,15541
+Minimax d4 (heuristic),Deepening 0.1 s (network),6161,O,61611122662323321333125555556600,32,4.0,5.1429,0.0257,0.0674,22446,22511
+Deepening 0.1 s (network),Minimax d4 (heuristic),6161,O,61613333546634411434555242,26,4.2727,4.0,0.0808,0.0316,9979,21616
+Minimax d4 (heuristic),Deepening 0.1 s (network),5463,X,54634432125635334554311540611610002,35,4.0,5.3333,0.0236,0.0792,25246,22531
+Deepening 0.1 s (network),Minimax d4 (heuristic),5463,O,5463321233442234563246666412000101,34,4.8,4.0,0.0778,0.0234,17638,22459
+Minimax d4 (heuristic),Deepening 0.1 s (network),4233,X,4233562332256366355221511115166004444,37,4.0,5.25,0.0222,0.0762,23856,23468
+Deepening 0.1 s (network),Minimax d4 (heuristic),4233,O,4233332232244434655066642000600611,34,4.5333,4.0,0.0807,0.0223,15643,18984
+Minimax d4 (heuristic),Deepening 0.1 s (network),5556,X,555655223444432332051,21,4.0,4.375,0.0329,0.0769,20295,8475
+Deepening 0.1 s (network),Minimax d4 (heuristic),5556,O,55562422525522104414114461100000666633,38,6.2353,4.0,0.0715,0.0145,32116,16016
+Minimax d4 (heuristic),Deepening 0.1 s (network),2024,O,202422433344336304206066240011111155555566,42,4.0,6.2632,0.0184,0.0614,22105,22182
+Deepening 0.1 s (network),Minimax d4 (heuristic),2024,X,202422334334334466221406666511010001155,39,5.5556,4.0,0.0694,0.0218,20403,19012
+Minimax d4 (heuristic),Deepening 0.1 s (network),0345,O,03453343533444554550000066611116661122,38,4.0,6.5882,0.0128,0.0693,15945,35475
+Deepening 0.1 s (network),Minimax d4 (heuristic),0345,X,03453533355356562220221006621660011,35,5.375,4.0,0.076,0.0161,31105,16647
+Minimax d4 (heuristic),Deepening 0.1 s (network),2611,X,2611330,7,4.0,2.0,0.0296,0.0017,4216,44
+Deepening 0.1 s (network),Minimax d4 (heuristic),2611,X,2611304,7,2.0,4.0,0.0023,0.03,135,2129
+Minimax d4 (heuristic),Deepening 0.1 s (network),0520,X,05202231233030030131111555225546444,35,4.0,5.5333,0.0232,0.0699,21772,22623
+Deepening 0.1 s (network),Minimax d4 (heuristic),0520,O,052031333221323252556611016556016644,36,5.3125,4.0,0.0817,0.0165,28037,19625
+Minimax d4 (heuristic),Deepening 0.1 s (network),5126,X,51261424224144535526333,23,4.0,4.3333,0.0369,0.0742,24909,10493
+Deepening 0.1 s (network),Minimax d4 (heuristic),5126,X,51261221433131134256504,23,4.3,4.0,0.0788,0.0357,11671,18375
+Minimax d4 (heuristic),Deepening 0.1 s (network),1236,draw,123633322123223644664444000606555555001111,42,4.0,6.5789,0.0162,0.066,18894,31995
+Deepening 0.1 s (network),Minimax d4 (heuristic),1236,O,1236333133444454551551514000021006666622,40,6.2778,4.0,0.0729,0.0149,38502,17978
+Minimax d4 (heuristic),Deepening 0.1 s (network),0061,O,00614115144545541166645566002222002233,38,4.0,5.8235,0.0211,0.0664,22716,26338
+Deepening 0.1 s (network),Minimax d4 (heuristic),0061,X,006114432221441253333324216664100006655,39,5.3333,4.0,0.0774,0.0251,25913,26404
+Minimax d4 (heuristic),Deepening 0.1 s (network),6510,draw,651033331222223113165551265566600000444444,42,4.0,6.0526,0.0193,0.0652,23164,26306
+Deepening 0.1 s (network),Minimax d4 (heuristic),6510,X,651021514331144220303,21,4.3333,4.0,0.0728,0.0408,12690,19884
+Minimax d4 (heuristic),Deepening 0.1 s (network),6454,X,645441532333556643252,21,4.0,4.625,0.0387,0.076,22513,10680
+Deepening 0.1 s (network),Minimax d4 (heuristic),6454,O,64544546440600612221211033,26,4.7273,4.0,0.0825,0.0271,13765,18984
+Minimax d4 (heuristic),Deepening 0.1 s (network),4500,O,4500553333122352215311140000156666226644,40,4.0,5.7222,0.022,0.0697,26535,32853
+Deepening 0.1 s (network),Minimax d4 (heuristic),4500,X,450034414344313113563001555150022,33,5.1333,4.0,0.0787,0.0192,24148,18670
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),6363,O,63633333444440421122,20,5.0,5.0,0.0294,0.0331,15936,7251
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),6363,O,6363326642310134,16,5.0,5.0,0.0794,0.0388,10923,13658
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0243,draw,024333432332442246264660000660555511111155,42,5.0,5.0,0.0055,0.014,8346,7534
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0243,draw,024333333444140221110015225654662166655500,42,5.0,5.0,0.0199,0.0063,12039,10497
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),3662,draw,366233322322443445460600204665551155111100,42,5.0,5.0,0.0083,0.0297,11048,13741
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),3662,O,36623333322221101111266555566000550044,38,5.0,5.0,0.0179,0.0061,8400,7982
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),3241,X,3241443321535,13,5.0,5.0,0.0362,0.0495,13457,6651
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),3241,O,3241333134654546445511310525100000666622,40,5.0,5.0,0.047,0.0125,24839,17730
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),4121,O,4121353342244533234400000066556611115522,40,5.0,5.0,0.0087,0.02,13171,12043
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),4121,O,4121122235313332135166255550666644,34,5.0,5.0,0.03,0.0073,11093,7799
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),6046,X,604635334421231,15,5.0,5.0,0.0205,0.0566,7597,6920
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),6046,O,60463533355452445523306441122021,32,5.0,5.0,0.0352,0.0134,14753,14894
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),2456,X,2456445233343322031,19,5.0,5.0,0.0269,0.0383,16693,8450
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),2456,O,24564425321021411515525401426600006633,38,5.0,5.0,0.0388,0.0159,16932,20169
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),4120,O,412022143530432031,18,5.0,5.0,0.019,0.055,9806,10382
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),4120,O,4120353335515335222112615261666644,34,5.0,5.0,0.0311,0.0117,13183,13338
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),5065,X,50653445544455433333060060061122221,35,5.0,5.0,0.0106,0.0192,11663,7301
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),5065,O,506553333122531110553220,24,5.0,5.0,0.059,0.0172,13448,11764
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),2340,draw,234033332224434624000040266666111111555555,42,5.0,5.0,0.0095,0.031,10478,11245
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),2340,O,23403333302244400211122455546666006611,38,5.0,5.0,0.0214,0.007,10709,9194
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),2324,draw,232433442233632444265555660660005500111111,42,5.0,5.0,0.009,0.019,14364,11729
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),2324,O,23243433365434,14,5.0,5.0,0.0412,0.0267,6735,10745
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),5143,O,51434433340314430555551100116666006622,38,5.0,5.0,0.008,0.0201,11843,11588
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),5143,O,51433332022132243444111214550056005656,38,5.0,5.0,0.0233,0.0113,12461,14853
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),3642,X,3642334323324442622400666000111,31,5.0,5.0,0.0065,0.0119,7690,5397
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),3642,O,3642442322410422646633033006655511,34,5.0,5.0,0.021,0.0081,8491,9316
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0640,X,064035334421231,15,5.0,5.0,0.0183,0.0489,8414,7246
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0640,O,06403242442240033332324005555566566611,38,5.0,5.0,0.0224,0.0087,10854,10999
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0563,O,056332422334244343452206665566005500111111,42,5.0,5.0,0.0087,0.0196,10552,8132
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0563,O,05633332444543445520556300111111006622,38,5.0,5.0,0.031,0.0125,13467,13900
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),5665,X,56655533244401433343111545010010022,35,5.0,5.0,0.0166,0.0312,19872,13765
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),5665,O,5665332422330124456166302362005554440011,40,5.0,5.0,0.0465,0.0159,21738,21588
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),5043,O,5043433355321544314222,22,5.0,5.0,0.0164,0.0403,10697,9930
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),5043,X,5043333355521542634,19,5.0,5.0,0.0406,0.0199,8777,9373
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),6621,X,662122125223333153434,21,5.0,5.0,0.0139,0.0303,8038,5929
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),6621,X,66211113333633112200022266655555544,35,5.0,5.0,0.0233,0.0114,10423,12197
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),5256,O,525633332312210115135155622000006644444466,42,5.0,5.0,0.0147,0.0327,19985,15030
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),5256,O,52562553121112213333365251666644,32,5.0,5.0,0.0254,0.0089,11831,10670
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0141,X,01413112333465454553232,23,5.0,5.0,0.0204,0.0317,17269,9734
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0141,draw,014144433433331112666146660000055222225555,42,5.0,5.0,0.019,0.0091,12377,14616
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),1616,X,16163233233211266232664444115544555,35,5.0,5.0,0.0132,0.0366,17965,17130
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),1616,X,1616303324234,13,5.0,5.0,0.0488,0.0267,6400,7937
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),4300,O,430033332042200211114423201146646655665555,42,5.0,5.0,0.0093,0.0233,14370,13819
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),4300,O,430033333444645552141111552222,30,5.0,5.0,0.0351,0.0101,12645,9402
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),2430,X,243033232243342404426000111,27,5.0,5.0,0.009,0.0233,6611,5881
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),2430,X,2430223433324224535404600006611,31,5.0,5.0,0.0257,0.0079,8814,7006
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),2425,X,2425323345131,13,5.0,5.0,0.03,0.0573,9313,6201
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),2425,X,242522344452105510211441150500066666633,39,5.0,5.0,0.0313,0.0151,14779,17439
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0426,draw,042631223113342312113026666655554454450000,42,5.0,5.0,0.0084,0.0189,10298,9268
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0426,X,0426312234331044320223011414155006655,37,5.0,5.0,0.0367,0.0148,14499,14056
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),4164,O,416443420232233323264416600011001155555566,42,5.0,5.0,0.0099,0.0172,12762,7852
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),4164,O,41643543356554336643515114000000116622,38,5.0,5.0,0.0415,0.0174,15458,17896
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),4423,X,4423344333422255355046022000011,31,5.0,5.0,0.0111,0.0366,10712,11961
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),4423,X,44233443353320041111141000066666622,35,5.0,5.0,0.0168,0.0073,7437,7765
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0463,X,0463244232422353443321515,25,5.0,5.0,0.0105,0.0285,7730,6504
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0463,O,04632334323324442622664511,26,5.0,5.0,0.0295,0.011,6812,7202
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),2412,X,241223256233335610555144434,27,5.0,5.0,0.0267,0.07,20325,16315
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),2412,O,24123024133443313414661166660000022255,38,5.0,5.0,0.0269,0.014,11774,16626
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),1161,O,1161311443330203003222,22,5.0,5.0,0.0373,0.0432,12308,7270
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),1161,O,11611242254433323323451261666644,32,5.0,5.0,0.0632,0.0147,14465,12538
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0452,draw,045244231334344133555111061655660000222266,42,5.0,5.0,0.0097,0.0185,9485,7341
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0452,O,045244545512252333,18,5.0,5.0,0.0462,0.02,7164,8228
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),3005,X,30053333554521234,17,5.0,5.0,0.0175,0.0509,7674,7862
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),3005,X,300533330300555505411622424,27,5.0,5.0,0.0402,0.0129,10964,9191
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),6110,X,611033333511155520634422424,27,5.0,5.0,0.0272,0.0732,18997,16860
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),6110,O,611011222263213331336662605555550044,36,5.0,5.0,0.0479,0.0122,16289,12159
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),6056,O,60563443343345455355400000111111666622,38,5.0,5.0,0.0157,0.0372,14172,12199
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),6056,O,60563423345442552422256400050033,32,5.0,5.0,0.0435,0.022,11721,15672
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),4536,X,4536334421231,13,5.0,5.0,0.0287,0.0648,7630,5084
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),4536,X,4536333431366544415542222112206000511,37,5.0,5.0,0.0499,0.0161,11906,11855
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),5424,X,54244245224455055213333,23,5.0,5.0,0.0171,0.0469,10881,9106
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),5424,O,542442242255525456463331110333001101666600,42,5.0,5.0,0.0217,0.0095,10129,11429
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),6161,X,6161455554461362032245442102333,31,5.0,5.0,0.03,0.0482,27129,15201
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),6161,O,6161334533124434121122244366256655,34,5.0,5.0,0.0926,0.017,26904,15676
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),5463,O,54635333354525532000444046001122,32,5.0,5.0,0.0131,0.0284,11757,10187
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),5463,X,546333353215531124220,21,5.0,5.0,0.0451,0.0213,9744,10227
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),4233,X,42333323452213226666000000555556644,35,5.0,5.0,0.0199,0.0264,19352,8738
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),4233,O,42333232243346424402000600666611,32,5.0,5.0,0.0391,0.0073,14615,8224
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),5556,O,5556333324013234,16,5.0,5.0,0.022,0.0325,8645,5288
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),5556,O,5556242252552644133116644011466210000330,40,5.0,5.0,0.0294,0.0169,11988,17763
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),2024,X,20243322331340352000206666555556644,35,5.0,5.0,0.0098,0.0223,10321,8353
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),2024,X,202422342333300312606660066544445555511,39,5.0,5.0,0.0227,0.0086,10104,9242
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0345,O,0345334353345544400000551166111166662222,40,5.0,5.0,0.0088,0.012,10439,5865
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0345,O,034533344543440355600255200611122122,36,5.0,5.0,0.0328,0.0118,13075,12302
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),2611,X,2611334,7,5.0,5.0,0.0115,0.0437,1693,1372
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),2611,X,2611334,7,5.0,5.0,0.0299,0.0196,1693,1562
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0520,X,052031333313115544422,21,5.0,5.0,0.0134,0.0346,7426,6829
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0520,O,052031333112215232311002555566666644,36,5.0,5.0,0.039,0.0111,12034,11715
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),5126,O,512634332442335341114411222666660000550055,42,5.0,5.0,0.0105,0.016,11570,6863
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),5126,O,5126112212343433003434,22,5.0,5.0,0.0449,0.0128,9386,8195
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),1236,X,12362333312115155522434,23,5.0,5.0,0.0142,0.0535,9606,11624
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),1236,X,12363333113116655500500516566004422,35,5.0,5.0,0.0311,0.0102,13281,11033
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),0061,X,00611444244222112300116426060665533,35,5.0,5.0,0.0151,0.0357,15896,12251
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),0061,O,006113213333131166002226665555444424,36,5.0,5.0,0.0257,0.0073,11530,9329
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),6510,X,651022232233331456555144434,27,5.0,5.0,0.0178,0.0542,14670,13877
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),6510,X,65102152223433464344332214111006655,35,5.0,5.0,0.0373,0.011,14747,11708
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),6454,X,645445554465666531411116100000033,33,5.0,5.0,0.025,0.0386,24768,14865
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),6454,O,64544546440212212522510111550033,32,5.0,5.0,0.0191,0.0125,8648,13484
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),4500,X,450044541443333513232,21,5.0,5.0,0.013,0.0325,8668,7055
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),4500,X,450034414331443113563001155225522,33,5.0,5.0,0.0303,0.0134,10418,12064
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),6363,O,63633212245431,14,5.0,3.8,0.0409,0.0484,14728,8114
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),6363,O,63633212245441,14,4.2,5.0,0.0631,0.028,12424,9309
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0243,X,024334333030014444006515555511116666622,39,5.0,6.8235,0.0068,0.069,9752,65342
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0243,draw,024333334444340000062222111112166655555566,42,8.3158,5.0,0.0626,0.0042,85763,6328
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),3662,O,366233336632222010211106065551155544,36,5.0,6.0,0.0106,0.078,12066,64900
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),3662,O,3662333323222255556644114455660011110044,40,6.4444,5.0,0.0735,0.009,52683,7452
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),3241,X,324144325656335543354410111150220,33,5.0,5.6429,0.0197,0.0758,21113,53310
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),3241,X,324144325656552344222545100000033,33,5.4,5.0,0.0749,0.019,52540,17238
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),4121,O,4121353533113310550156650000666622,34,5.0,5.9333,0.0175,0.0681,13149,55484
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),4121,X,4121122215442411424606665555005033333,37,6.7647,5.0,0.0723,0.0073,94109,10201
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),6046,X,604635334421221,15,5.0,4.6,0.0198,0.0626,7850,9237
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),6046,X,60463544213224333232512665566550044,35,6.3125,5.0,0.0733,0.0112,72120,11803
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),2456,O,2456445524333310536122022434,28,5.0,5.3333,0.0222,0.0752,16393,45886
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),2456,draw,245644523333101434436665566001111005502222,42,6.5263,5.0,0.077,0.0127,73181,14125
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),4120,O,4120221514203134335443551213004255006666,40,5.0,5.8889,0.0211,0.0738,24179,70078
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),4120,X,41202214052140412555445112333,29,5.0769,5.0,0.0727,0.0163,40431,14022
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),5065,X,50653445544454500066622222200661133,35,5.0,6.1333,0.0135,0.074,14064,58639
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),5065,O,5065344554445450003333320012222211,34,6.0667,5.0,0.0714,0.0121,48039,13629
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),2340,draw,234033322244131011100322156550604445665566,42,5.0,6.9474,0.009,0.0707,13440,88064
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),2340,draw,234033330322220244444055555005111111666666,42,8.5263,5.0,0.0641,0.0039,93869,5881
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),2324,X,23243422331332256655544,23,5.0,5.1111,0.0118,0.0681,8555,28390
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),2324,X,232434332213325251441,21,5.0,5.0,0.063,0.0224,30820,13838
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),5143,draw,514344333202422335552244605006560061111166,42,5.0,6.7895,0.0107,0.069,13805,69612
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),5143,O,51434442022323310343224656666611001155,38,6.7059,5.0,0.0736,0.0104,74727,11345
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),3642,O,364234333322222441114164000066006611,36,5.0,6.625,0.0065,0.0709,7224,68125
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),3642,X,364233343544253446661556610221211120055,39,6.6667,5.0,0.0719,0.0088,83664,12157
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0640,O,0640323342322003613221111100666655555544,40,5.0,6.7222,0.0087,0.0675,11869,66526
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0640,X,06403233343544253440001552260556622,35,6.4375,5.0,0.0768,0.0148,65614,12291
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0563,O,056333353244526100365566650001111122,36,5.0,5.9375,0.0139,0.0686,14281,61469
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0563,O,0563333244454344113266661111000006555522,40,6.6111,5.0,0.0757,0.01,84391,14119
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),5665,O,566553333355430052444424006666001111112222,42,5.0,7.2105,0.0077,0.0649,10566,70009
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),5665,X,5665533123332212122351444,25,5.2727,5.0,0.0742,0.0118,35555,8575
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),5043,O,5043441513336431436224111600000666222255,40,5.0,6.5,0.0154,0.0706,18814,84854
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),5043,X,5043333355521542634,19,4.625,5.0,0.0646,0.0186,21480,9373
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),6621,draw,662122125134344223353436666111000044555500,42,5.0,6.7368,0.0101,0.0679,13176,73095
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),6621,O,66211113233333116606600502222555550044,38,6.6471,5.0,0.0736,0.0063,65605,7763
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),5256,O,52563335253356342424,20,5.0,4.875,0.0189,0.0654,8922,19449
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),5256,X,525635333635655311221222444,27,5.5833,5.0,0.0754,0.0121,49066,10007
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0141,O,014135334445355334455000222221,30,5.0,5.4615,0.0146,0.0772,13840,50579
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0141,O,0141354443101505561104400666655633,34,5.8667,5.0,0.0751,0.0184,49152,17724
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),1616,X,1616303324240,13,5.0,4.0,0.0208,0.0523,7348,6767
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),1616,X,1616303324234,13,4.2,5.0,0.0455,0.0314,13957,7937
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),4300,draw,430033332444143252564655556600002221111166,42,5.0,7.0526,0.0095,0.068,12366,88596
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),4300,O,430033334443446061100110555566661122,36,6.625,5.0,0.0759,0.0084,77608,9806
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),2430,O,243032333344444225552502666600006611,36,5.0,6.5,0.0065,0.0729,7901,69185
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),2430,X,243033323122413220005110056445455546611,39,6.6667,5.0,0.0717,0.0086,79637,10663
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),2425,X,242532341010331123312256555516446,33,5.0,5.9286,0.012,0.0714,15041,60458
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),2425,X,24253234101011332313444541620026556,35,5.625,5.0,0.0721,0.0123,56752,12879
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0426,X,04263123224444221140666566101100033,35,5.0,6.0667,0.0118,0.0749,11648,52310
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0426,X,04263122343310442340341001011556522,35,5.5625,5.0,0.0775,0.0159,54766,16907
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),4164,draw,416443420232242055556631333542566611110000,42,5.0,6.3158,0.0142,0.0692,18447,79154
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),4164,X,41644333434432052301111160006660622,35,6.4375,5.0,0.0711,0.0088,77156,10374
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),4423,O,442334433343456261000000666622,30,5.0,6.0769,0.0074,0.0734,7326,64543
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),4423,O,4423344335332004400555006666556611111122,40,7.5,5.0,0.0693,0.0066,84813,7734
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0463,X,0463233343035424006445666005555611221,37,5.0,6.5,0.0096,0.0722,13681,67866
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0463,O,04632334322442334262400000666555,32,6.4286,5.0,0.0678,0.007,53611,8295
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),2412,O,24122323224331443414316666115556655500,38,5.0,7.3529,0.0081,0.0622,10470,79434
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),2412,X,24122323433136512245434,23,5.1,5.0,0.0687,0.0314,41148,19687
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),1161,X,116132454435334221122553352150000006644,39,5.0,6.6471,0.009,0.0713,12625,74427
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),1161,O,1161122220332416661266533534,28,5.4167,5.0,0.0707,0.0237,30964,12456
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0452,O,0452442313343441335600000666662221211155,40,5.0,6.9444,0.0058,0.0698,8532,84124
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0452,draw,045211222345541441334533300000665566622611,42,6.5789,5.0,0.0767,0.0091,89739,13456
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),3005,O,3005333534545244554342100666660061111122,40,5.0,7.2778,0.0091,0.0689,11985,91740
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),3005,O,300533333555551142441121166444666622220000,42,6.7368,5.0,0.0741,0.0072,81792,10392
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),6110,O,6110353335341450522566661100022321265044,40,5.0,5.8889,0.018,0.0787,23121,81969
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),6110,X,611031143330344403411066422222266655555,39,7.2222,5.0,0.0758,0.0103,98712,13595
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),6056,O,60563444446653333005552530040662222211,38,5.0,6.1765,0.013,0.0708,15844,75842
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),6056,X,605634333344443400000111111666622,33,6.0667,5.0,0.0801,0.0118,63546,13049
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),4536,X,4536352121223323355256650611000,31,5.0,6.0769,0.01,0.0721,10282,49536
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),4536,X,453633452121441233365554451110022,33,5.2667,5.0,0.0758,0.0178,57085,18110
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),5424,O,54244242542265551015611121000040663333,38,5.0,5.8824,0.0167,0.0675,20922,54405
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),5424,O,5424424254226555101561112416666000330033,40,6.5,5.0,0.0692,0.0128,63127,16191
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),6161,O,616143333202242230566320006605555544,36,5.0,5.75,0.0225,0.0709,27920,65100
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),6161,O,6161433332022423223665000065556011115544,40,6.2778,5.0,0.0774,0.013,83231,17528
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),5463,O,54635333321511155321222424,26,5.0,5.2727,0.0177,0.0734,14558,50820
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),5463,X,54633335512253444410551311461000022,35,5.8125,5.0,0.0725,0.0145,59307,13800
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),4233,X,423332234244335642206416666011100110055,39,5.0,6.7647,0.0189,0.0688,23808,51068
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),4233,X,423332235642443342624016601110016160055,39,6.7222,5.0,0.0722,0.0109,80788,11936
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),5556,O,5556333324013432,16,5.0,4.5,0.0206,0.0531,8322,15252
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),5556,X,5556554226444311333343225,25,5.0909,5.0,0.0758,0.0217,37530,15944
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),2024,X,20243322331340322600600666655555544,35,5.0,6.7333,0.0099,0.0696,10632,65293
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),2024,X,2024224442341111110246666656533,31,5.9286,5.0,0.071,0.0084,58469,8689
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0345,O,03453344344330400005555566611116116622,38,5.0,6.6471,0.0106,0.0699,11464,71047
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0345,O,0345333445432430240000116655566566111122,40,6.8889,5.0,0.0745,0.0098,79643,12615
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),2611,X,2611340,7,5.0,2.0,0.038,0.0005,6016,41
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),2611,X,2611334,7,2.0,5.0,0.0008,0.0179,128,1562
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0520,X,05203133322122435555444,23,5.0,5.4444,0.0123,0.0784,10228,36120
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0520,draw,052031222333344143011122100066665555544466,42,7.1579,5.0,0.0684,0.0089,74627,12450
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),5126,O,512634332113224543341625,24,5.0,5.0,0.0169,0.0721,11627,28993
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),5126,draw,512634445335353352105001012221120044466666,42,6.6842,5.0,0.0727,0.0061,70493,8866
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),1236,X,12362333321232244060665651100556444,35,5.0,6.4,0.0089,0.0762,10145,65683
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),1236,O,1236222633332311126644445555000000656544,40,6.4444,5.0,0.0818,0.012,89391,17598
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),0061,O,00611133333110454361044420046655522222,38,5.0,6.0,0.0134,0.0676,17528,58643
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),0061,X,00611311324444222240432006066115333,35,6.0,5.0,0.0773,0.01,58689,10614
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),6510,O,651022224333436566233061112655151544,36,5.0,5.875,0.0134,0.075,14915,69366
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),6510,O,65102115522420221404465101445560606633,38,6.0,5.0,0.0726,0.0124,57422,15479
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),6454,O,645445516323233344553401011022,30,5.0,5.6154,0.015,0.0773,15279,50250
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),6454,O,64544551224244251665500211201160006633,38,6.3529,5.0,0.0745,0.0123,79867,16125
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),4500,O,4500445412144222211200331016066666333355,40,5.0,7.1667,0.0097,0.0652,13699,87665
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),4500,O,45005553433333550000166444466111661122,38,6.5882,5.0,0.0716,0.0077,64095,9217
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),6363,O,63633333444440421122,20,5.0,4.25,0.0343,0.0658,15936,8471
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),6363,O,6363326642310140,16,4.0,5.0,0.0733,0.0378,6030,14634
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0243,O,0243334323324424242000660066665511,34,5.0,6.1333,0.006,0.0653,6881,28495
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0243,draw,024333333444140221110015225654216060666555,42,5.7368,5.0,0.0749,0.0071,28788,10050
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),3662,draw,366233322322443446460660425005551155111100,42,5.0,6.3158,0.0068,0.0688,10294,30799
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),3662,O,3662333332622266621555555011111000004444,40,6.9444,5.0,0.0677,0.0055,37367,7433
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),3241,X,3241443321535,13,5.0,4.0,0.033,0.0567,13457,3254
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),3241,O,324144233322420304355555,24,3.9,5.0,0.0816,0.0179,8400,12800
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),4121,O,412135334224453323422400066055006611115566,42,5.0,6.0526,0.0084,0.0714,12266,31458
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),4121,X,4121424435221122115004400005533,31,5.0714,5.0,0.075,0.0121,22070,12650
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),6046,X,604635334421231,15,5.0,4.2,0.0185,0.0648,7597,4410
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),6046,X,604635333554525544233064416660000222211,39,5.4444,5.0,0.0732,0.0116,25901,14411
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),2456,X,245644523334344110331122255215156666600,39,5.0,6.0,0.0118,0.0771,16389,31390
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),2456,O,245644252214303145533336,24,4.9,5.0,0.079,0.02,16292,14216
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),4120,O,412022143530432031,18,5.0,4.1429,0.021,0.0644,9806,6852
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),4120,X,4120441224144211335,19,4.125,5.0,0.0662,0.0122,8698,6794
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),5065,O,50653445544455433033031111110666006622,38,5.0,6.1765,0.0088,0.0676,11745,30881
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),5065,O,5065533331223225111010,22,4.4444,5.0,0.0823,0.0222,11717,14059
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),2340,O,234033332224434244266001105050111155556666,42,5.0,6.3158,0.0075,0.0689,10429,31464
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),2340,draw,234033333022444002111224466661115555550066,42,6.5789,5.0,0.0706,0.0062,32815,8472
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),2324,O,232433442233632244466000605555550011661111,42,5.0,6.3158,0.0101,0.073,15093,36407
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),2324,O,23243433365445,14,4.2,5.0,0.0679,0.0334,6280,11842
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),5143,O,51434433340314410131155555006666006622,38,5.0,6.5882,0.0094,0.0638,12082,36714
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),5143,X,514333320221322434442411110000066666655,39,6.1667,5.0,0.0713,0.011,31596,14031
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),3642,O,364233432332444262240066660000551111,36,5.0,6.25,0.0061,0.0664,7686,29024
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),3642,O,36424423223434433022650505,26,5.3636,5.0,0.078,0.0075,20069,6397
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0640,X,0640323343233244224006121,25,5.0,5.0,0.0096,0.0814,8225,16666
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0640,X,06403242442262511153335,23,4.4,5.0,0.0732,0.0147,12242,9385
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0563,O,0563324223342443434252000600556655116611,40,5.0,6.3889,0.0091,0.0657,10628,32085
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0563,O,05633332444543445520550300066611111166,38,5.8824,5.0,0.0763,0.0112,30905,13534
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),5665,X,56655533244401433343111545010010022,35,5.0,5.1333,0.0192,0.0795,19872,23676
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),5665,O,5665332444015466256445226211111052000033,40,5.7778,5.0,0.0745,0.011,30817,15667
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),5043,O,5043433355321544314222,22,5.0,4.4444,0.0154,0.0725,10697,13954
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),5043,X,5043333355521542634,19,4.5,5.0,0.0693,0.0181,13522,9373
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),6621,X,662122125223333153434,21,5.0,4.5,0.0127,0.0766,8038,7038
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),6621,X,662111133336631020432,21,4.3333,5.0,0.075,0.0171,11219,9260
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),5256,X,525633332311221145444,21,5.0,4.375,0.0248,0.078,16014,10351
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),5256,O,52565511422244542446111210005060066633,38,5.5882,5.0,0.0778,0.0175,30081,18825
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0141,X,01413112333465454553222,23,5.0,4.6667,0.0211,0.08,17281,12859
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0141,O,01415333331411235445564656,26,4.5455,5.0,0.0855,0.0156,14459,11145
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),1616,X,16163662332332112232664441415544505,35,5.0,5.5333,0.0132,0.0749,16176,23209
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),1616,X,1616303311300324234,19,3.875,5.0,0.073,0.0331,7951,15386
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),4300,O,430033332040022211114423201144666655555566,42,5.0,6.4211,0.0102,0.0643,14129,29693
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),4300,draw,430033336355552522024224044040666665111111,42,6.6316,5.0,0.0704,0.0077,34027,10363
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),2430,O,243033232243342404426600006666115511,36,5.0,6.375,0.0053,0.065,7142,32162
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),2430,X,24302234333242243440556000011116611,35,5.8125,5.0,0.0697,0.0068,22212,7211
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),2425,X,2425323345131,13,5.0,4.0,0.0313,0.0651,9313,3401
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),2425,X,242522344452105510211414051666666500033,39,5.8333,5.0,0.0708,0.0131,35604,18348
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0426,draw,042631223113342312113662066655554454450000,42,5.0,6.2632,0.0072,0.0688,10610,29768
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0426,X,0426312234331044320223011414155006655,37,5.2353,5.0,0.0773,0.0114,27512,14056
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),4164,O,416443420232233323214460066606111155550055,42,5.0,6.4737,0.0102,0.0668,12555,26335
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),4164,O,41643543356554335341665114000000616122,38,5.3529,5.0,0.0796,0.0142,26804,18282
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),4423,draw,442334422324332230401510050066665555111166,42,5.0,6.6316,0.0049,0.0708,7431,34569
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),4423,X,44233443353320041111141000066666622,35,5.75,5.0,0.0755,0.0075,28063,7765
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0463,O,0463244323322423632411664000005555556611,40,5.0,6.0556,0.0097,0.0736,13969,37194
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0463,O,04632334323324442622040000666565,32,5.8571,5.0,0.0728,0.0069,27710,7494
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),2412,O,241223243564424555152465011011666633,36,5.0,5.3125,0.0141,0.0729,16844,25052
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),2412,O,2412232322341535,16,4.3333,5.0,0.0696,0.0209,5500,8256
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),1161,O,1161311443330203003222,22,5.0,4.6667,0.0169,0.071,12308,15319
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),1161,O,11611242254433323323452666116644,32,5.0,5.0,0.0814,0.0108,24901,12830
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0452,draw,045244231334344133511116066665565500222200,42,5.0,6.2632,0.0055,0.0728,8524,31857
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0452,O,045244545512252333,18,4.2857,5.0,0.0739,0.0187,7767,8228
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),3005,X,30053333554321224,17,5.0,4.3333,0.0149,0.0688,6948,7100
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),3005,X,300533330300555505411646224,27,4.9167,5.0,0.0734,0.0113,19045,9156
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),6110,X,6110333334434441115555666,25,5.0,4.7,0.0232,0.0826,18246,12273
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),6110,O,6110112222631221003066554544444005556633,40,5.6111,5.0,0.0789,0.0102,31041,13816
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),6056,O,60563443343343224540006655665522220011,38,5.0,5.8235,0.0097,0.0723,11584,28852
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),6056,O,60563423345442552422256400050033,32,5.0714,5.0,0.0794,0.0152,23582,15672
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),4536,X,4536334421231,13,5.0,4.25,0.0199,0.0554,7630,4948
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),4536,O,453633343136654441551511614500000066,36,5.4375,5.0,0.0764,0.0104,24869,12940
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),5424,draw,542442452333243322340000060655566566111111,42,5.0,6.7368,0.0112,0.0673,11929,27133
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),5424,X,542442242255455352343333100000066666611,39,6.2778,5.0,0.0688,0.011,26657,11209
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),6161,O,6161455554411233254244202511200000666633,40,5.0,5.5,0.0222,0.0699,29797,27077
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),6161,O,6161333354663442220255522354466054000011,40,5.2778,5.0,0.0802,0.0195,25154,20232
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),5463,O,54635333354525523044000004461122,32,5.0,5.2857,0.0118,0.0731,12211,23105
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),5463,X,546333353215531124220,21,4.3333,5.0,0.0711,0.0186,11198,10227
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),4233,O,4233332344415653111141462222666655,34,5.0,5.4,0.0255,0.0693,23981,23964
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),4233,O,423332442233443204000525111555,30,4.5385,5.0,0.0779,0.0096,13574,9323
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),5556,O,5556333324013234,16,5.0,4.0,0.0214,0.0621,8645,6128
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),5556,O,5556242252552644133116641440000121600633,40,5.6111,5.0,0.0829,0.0137,31797,17247
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),2024,X,20243234432334430620400026566656555,35,5.0,5.7333,0.0081,0.0708,8400,23913
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),2024,O,20242234442463333326466111111000006655,38,6.1765,5.0,0.0775,0.0102,32866,12229
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0345,O,034533435334554445502222220000661611,36,5.0,6.0625,0.0076,0.0727,9644,29093
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0345,O,03453334454344035560550220066611122122,38,6.1765,5.0,0.0704,0.0103,32376,12354
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),2611,X,2611334,7,5.0,2.0,0.0102,0.0014,1693,44
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),2611,X,2611334,7,2.0,5.0,0.0022,0.023,135,1562
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0520,X,052031333010031131051666655522424,33,5.0,5.2857,0.011,0.0806,12824,19623
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0520,O,052031333112215232311002666655556644,36,5.5625,5.0,0.0792,0.0103,29547,12055
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),5126,X,5126343324423433511116466466555,31,5.0,4.7692,0.0185,0.0818,12955,12325
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),5126,X,512652232122333363444,21,4.1111,5.0,0.078,0.0146,9479,6669
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),1236,X,1236233332132111102445006060062665454,37,5.0,4.6875,0.0168,0.0828,11434,13651
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),1236,X,123633331116316020424,21,3.7778,5.0,0.0718,0.0344,4849,8080
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),0061,X,00611444244222112300116626004665533,35,5.0,4.8667,0.0171,0.0808,15979,18167
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),0061,X,0061132133331311666660000555422,31,5.2143,5.0,0.0718,0.0096,21522,8439
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),6510,X,651022232233331644453660662000055,33,5.0,4.6429,0.0196,0.0804,16031,16443
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),6510,X,65101113334403232,17,3.8571,5.0,0.0682,0.0167,6240,6486
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),6454,X,6454415323553345316,19,5.0,4.4286,0.019,0.076,9790,7173
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),6454,O,64544546440212212522510111556363,32,5.0714,5.0,0.0802,0.0161,16402,13485
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),4500,X,450044541443333513252,21,5.0,4.625,0.0145,0.0767,8756,10188
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),4500,X,450034414344333131110155556502222220066,39,6.0,5.0,0.0738,0.0075,28726,9601
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),6363,O,6363326642301134,16,5.0,4.0,0.0977,0.0547,10625,11858
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),6363,O,63633333444440421112,20,4.5,5.0,0.0757,0.0427,19742,7147
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0243,O,02433334354456321222650200440011,32,5.0,5.2857,0.0492,0.0741,14760,40299
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0243,draw,024333334224424346606622665550111110010555,42,7.4211,5.0,0.069,0.0187,80960,10541
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),3662,O,3662333332222020111111555566400565040644,40,5.0,6.2778,0.0202,0.077,10159,70394
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),3662,draw,366233322322320066000044664411454555551111,42,7.3684,5.0,0.0663,0.0179,62032,8736
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),3241,O,3241333134654546445511310201606660550022,40,5.0,6.1111,0.0506,0.0651,25227,67970
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),3241,X,3241332412136523341100220,25,4.8182,5.0,0.0726,0.0537,33241,12314
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),4121,O,4121151511552222040444353254666600006633,40,5.0,6.1667,0.0613,0.0734,18316,43739
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),4121,O,412144353325221133544315242100000066666655,42,6.8947,5.0,0.0706,0.0373,69911,12904
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),6046,X,6046353335545244552440330600022221111,37,5.0,5.9375,0.0362,0.073,14730,49871
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),6046,X,60463544213223455335405003622,29,5.3846,5.0,0.0783,0.0656,57142,18822
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),2456,O,2456442533220145145542000111215660066633,40,5.0,6.3333,0.0286,0.0694,15933,92135
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),2456,X,2456445233343301232,19,4.5,5.0,0.0664,0.04,23968,8089
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),4120,O,4120353335515335211222615261666644,34,5.0,6.0667,0.0357,0.0692,12949,54198
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),4120,O,41202214052414424211155555666666000033,38,6.7647,5.0,0.0669,0.0179,70440,8535
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),5065,X,506553333355226352200042444,27,5.0,5.7273,0.0405,0.0766,12924,45179
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),5065,X,506534455444554333330600100111222,33,6.3333,5.0,0.076,0.0196,68492,7212
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),2340,O,2340333222443414431211121565555500,34,5.0,6.3333,0.0198,0.0723,7540,64368
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),2340,O,234033330222444344000055556226661111116655,42,7.2632,5.0,0.0681,0.0207,72071,10039
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),2324,O,23243433365434,14,5.0,3.8,0.07,0.0522,6735,11215
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),2324,X,23243344223363244426660011101116655,35,6.4375,5.0,0.0761,0.0335,72321,11827
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),5143,O,5143333201322225355454445642111616,34,5.0,6.0,0.033,0.0695,14275,60702
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),5143,X,5143333344451522234,19,4.625,5.0,0.0641,0.0723,28751,12998
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),3642,O,36424344333504305550045222562002666611,38,5.0,6.1765,0.0181,0.073,9047,62592
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),3642,draw,364233322324223445440660506000661111115555,42,7.3158,5.0,0.0699,0.0114,86906,6890
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0640,O,06403243443335422232555005520466066611,38,5.0,6.2941,0.0214,0.0703,11744,72124
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0640,X,064035443356232,15,4.5,5.0,0.0554,0.0454,15745,7067
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0563,O,0563333545535356142422,22,5.0,5.0,0.0436,0.0676,11381,31217
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0563,O,056332422334244343224506665566000055111111,42,7.2105,5.0,0.0706,0.0148,81254,7953
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),5665,O,566533242233012443560355625100200144,36,5.0,5.75,0.0618,0.0815,25975,75453
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),5665,X,5665551132333131135222254646424,31,5.7143,5.0,0.0739,0.0288,52107,10438
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),5043,O,504333335551226612213020,24,5.0,4.9,0.0493,0.0721,13135,34346
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),5043,X,50433333555122202003424,23,5.0,5.0,0.0716,0.0548,32370,12353
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),6621,X,662112223131334533211256566565500000044,39,5.0,6.7647,0.0229,0.0684,11544,64215
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),6621,X,6621142242422466655633335,25,5.0,5.0,0.0742,0.0357,29299,8668
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),5256,O,5256255232533323324115466116116644,34,5.0,6.0,0.0355,0.0708,9543,54345
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),5256,O,525633332312210115135155622000664444440066,42,7.0526,5.0,0.0675,0.0452,65737,15086
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0141,O,014144421112224241000233656566660033,36,5.0,5.75,0.0488,0.0791,14199,50420
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0141,X,01413112333465454553232,23,4.7,5.0,0.0723,0.0518,28213,9734
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),1616,X,1616303324240,13,5.0,4.0,0.0619,0.0526,7503,6767
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),1616,X,16163233233211266232661155555544444,35,5.8125,5.0,0.0673,0.0498,40884,17025
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),4300,draw,430033333444645552122111110400022266666555,42,5.0,6.4211,0.0443,0.0709,14876,67611
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),4300,O,430033334442222300242400111111666666555555,42,7.7895,5.0,0.0636,0.0243,59579,8404
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),2430,X,243023224443246462066333006651111110055,39,5.0,6.3529,0.0446,0.0733,10562,43476
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),2430,O,243033332442242324041111666600001155555566,42,7.0526,5.0,0.0734,0.0176,76107,6921
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),2425,X,242522344452105510211441100005656666633,39,5.0,6.5882,0.054,0.0668,14908,47779
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),2425,X,2425323345131,13,4.0,5.0,0.0538,0.0921,9477,6201
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0426,X,042631232233324443424666000665500555511,39,5.0,6.4118,0.0413,0.0771,9360,47945
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0426,X,042631223113233064432112044,27,5.0833,5.0,0.0763,0.0576,36155,11357
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),4164,O,416435453334345535145611166100000022,36,5.0,6.0,0.0433,0.072,10890,47363
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),4164,O,416443420232233323614420001100666611555555,42,6.7895,5.0,0.0722,0.0274,52614,8770
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),4423,draw,442334433334052222240611111100666660055555,42,5.0,7.6316,0.0393,0.0692,8858,50795
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),4423,draw,442334433342225553452260000006661111116655,42,6.7895,5.0,0.0745,0.0414,49875,9348
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0463,O,046323332242322311444050000466656611,36,5.0,6.0,0.0396,0.0759,8714,44626
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0463,X,046324423224334233466666000251111110055,39,6.4444,5.0,0.0684,0.0381,61557,10288
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),2412,O,24123023143443313414661166660000022255,38,5.0,6.3529,0.0257,0.0708,12081,74987
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),2412,X,241223256233335610555113424,27,5.0833,5.0,0.0765,0.0559,42321,16465
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),1161,X,11611333331453565515566660000002442,35,5.0,6.3333,0.0285,0.0701,11911,48478
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),1161,O,116131144333020344006222,24,5.1,5.0,0.0781,0.0379,34010,8707
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0452,O,04524454551442252333,20,5.0,4.75,0.0496,0.0652,7254,20742
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0452,X,0452442313342231334526166666421115555,37,5.6471,5.0,0.0802,0.0637,48735,11980
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),3005,X,30053335535531111044222,23,5.0,5.3333,0.0792,0.0785,8978,29385
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),3005,X,30053333554512234,17,4.1429,5.0,0.0624,0.1278,9486,7170
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),6110,O,611011222263213333136666200055555544,36,5.0,6.1875,0.057,0.066,16831,52130
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),6110,X,6110333335111555206300010445422,31,5.1429,5.0,0.0732,0.0629,47888,17115
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),6056,O,60563423345442552425223653340006660011,38,5.0,6.1765,0.0249,0.0719,11389,71311
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),6056,X,6056343335554444353405111111000022222,37,5.7059,5.0,0.0732,0.0315,60482,13384
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),4536,O,4536353312355131151051666660000022,34,5.0,6.3333,0.0231,0.0675,10342,63497
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),4536,X,4536334456232,13,4.0,5.0,0.0475,0.0437,9905,4721
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),5424,O,542442242255545251460110111000066633,36,5.0,6.625,0.0258,0.0656,10671,63592
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),5424,X,5424424522554425250333000600661166633,37,7.1176,5.0,0.0719,0.0216,93898,10679
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),6161,O,6161334533124434144311522222666655,34,5.0,6.2,0.0572,0.0676,24536,67187
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),6161,X,6161455554461362032245442102333,31,5.3571,5.0,0.0794,0.0414,59470,15201
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),5463,O,5463333532155111151223225400062644,34,5.0,5.9333,0.0386,0.0689,14638,55928
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),5463,O,54635333442342344522252666661155111100,38,6.4118,5.0,0.0734,0.0321,62583,9483
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),4233,O,42333234334226424402060000666611,32,5.0,6.2143,0.0475,0.0675,13183,45184
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),4233,X,4233332345522441410111312246666555500,37,6.1176,5.0,0.0679,0.0381,62012,14486
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),5556,O,5556233533230510220266630004562644,34,5.0,5.6,0.0647,0.0745,19307,42333
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),5556,O,555654443355442333012113406122112266660000,42,6.4211,5.0,0.0763,0.0296,57431,10748
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),2024,O,20242234233333446426166411110001006655,38,5.0,6.5294,0.0443,0.0729,12719,62245
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),2024,O,202422433344336362460624000011111166555555,42,7.0,5.0,0.0649,0.0392,66849,15680
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0345,O,0345333445434403556006116211121222,34,5.0,5.6,0.0437,0.0804,15047,55976
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0345,X,034533335242434,15,4.3333,5.0,0.0529,0.0435,12647,5113
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),2611,X,2611340,7,5.0,2.0,0.1397,0.0005,5962,41
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),2611,X,2611334,7,2.0,5.0,0.0008,0.0448,128,1372
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0520,O,05203133322132325255111515666600006644,38,5.0,6.5882,0.023,0.0687,10417,72099
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0520,X,05203122232333003455512556006666644,35,6.3125,5.0,0.0652,0.0352,58019,11546
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),5126,O,512612233311303262310600126665555544,36,5.0,5.9375,0.0638,0.0721,17676,66717
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),5126,O,5126344453343443553210500110151666600622,40,7.0556,5.0,0.0727,0.0176,88303,8175
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),1236,O,123633313222231456525505516601444441006600,42,5.0,7.0526,0.021,0.0625,10428,68101
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),1236,X,1236233322311143424,19,5.0,5.0,0.065,0.0975,25702,9064
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),0061,O,006114443333433111040001626662554622,36,5.0,6.125,0.0384,0.0716,13729,62226
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),0061,X,00611444244222112300116426066605533,35,5.8125,5.0,0.0707,0.0282,58472,12310
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),6510,O,651022342344333232544100420006666611,36,5.0,5.8125,0.0272,0.0728,13631,64707
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),6510,X,651022233322335563424,21,4.7778,5.0,0.0718,0.0414,22477,9580
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),6454,O,64544546440212212522510111550033,32,5.0,5.5,0.0199,0.0741,8648,47108
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),6454,X,645445554465663511022121122033133,33,5.3333,5.0,0.0809,0.0373,58111,16417
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),4500,O,450033313331411441445000016666665522,36,5.0,6.375,0.0187,0.066,7003,62089
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),4500,O,45005551444114551101402222200266666633,38,6.9412,5.0,0.0656,0.0253,71274,13208
+Alpha-beta d5 (network),Deepening 0.1 s (network),6363,X,636333532325554224654,21,5.0,4.5,0.0848,0.077,18620,8813
+Deepening 0.1 s (network),Alpha-beta d5 (network),6363,O,63633366226323262211111155555544,32,5.8571,5.0,0.0727,0.0272,25424,11396
+Alpha-beta d5 (network),Deepening 0.1 s (network),0243,draw,024333333226444240600211115514565612550066,42,5.0,5.1579,0.0326,0.0809,15299,29954
+Deepening 0.1 s (network),Alpha-beta d5 (network),0243,O,0243333363111144145552122554422500,34,5.2667,5.0,0.0815,0.0281,22107,8348
+Alpha-beta d5 (network),Deepening 0.1 s (network),3662,X,36623332332220111115551666560525000,35,5.0,5.4,0.0279,0.0791,10943,25969
+Deepening 0.1 s (network),Alpha-beta d5 (network),3662,X,36623332332220111115551525500666644,35,5.25,5.0,0.0708,0.0242,23539,9406
+Alpha-beta d5 (network),Deepening 0.1 s (network),3241,draw,324133332446422215325666665555001144110000,42,5.0,6.3158,0.0589,0.0706,26902,36199
+Deepening 0.1 s (network),Alpha-beta d5 (network),3241,X,3241442333224525633664655566452111011,37,4.6471,5.0,0.0777,0.0426,18406,19328
+Alpha-beta d5 (network),Deepening 0.1 s (network),4121,X,41211122533345443331555415460606600660022,41,5.0,6.2222,0.0356,0.0709,15922,32005
+Deepening 0.1 s (network),Alpha-beta d5 (network),4121,O,41211512112554242254455466666600000033,38,6.6471,5.0,0.0713,0.0177,33226,9316
+Alpha-beta d5 (network),Deepening 0.1 s (network),6046,O,6046353335553621642401113545441100006622,40,5.0,5.1667,0.0428,0.0732,19993,26184
+Deepening 0.1 s (network),Alpha-beta d5 (network),6046,X,6046353335553664212401144156532,31,4.5714,5.0,0.0828,0.041,21624,16061
+Alpha-beta d5 (network),Deepening 0.1 s (network),2456,X,245644223332134,15,5.0,4.2,0.0366,0.0626,7053,5783
+Deepening 0.1 s (network),Alpha-beta d5 (network),2456,X,245644223332134,15,4.0,5.0,0.0653,0.0434,6701,5883
+Alpha-beta d5 (network),Deepening 0.1 s (network),4120,X,412035333352663222166550111120000556644,39,5.0,5.4118,0.0293,0.0771,15787,27906
+Deepening 0.1 s (network),Alpha-beta d5 (network),4120,O,41203533335212245441,20,4.375,5.0,0.0788,0.0489,11037,9396
+Alpha-beta d5 (network),Deepening 0.1 s (network),5065,O,50655522223444342331,20,5.0,4.375,0.0307,0.0673,6095,10248
+Deepening 0.1 s (network),Alpha-beta d5 (network),5065,O,50655522223444345331,20,4.5,5.0,0.076,0.0306,8905,7562
+Alpha-beta d5 (network),Deepening 0.1 s (network),2340,draw,234033333222500454554450412500266661111166,42,5.0,6.0526,0.0252,0.066,13473,27637
+Deepening 0.1 s (network),Alpha-beta d5 (network),2340,X,234033333222565564425,21,4.5556,5.0,0.0744,0.035,13570,7345
+Alpha-beta d5 (network),Deepening 0.1 s (network),2324,draw,232433334422341155544150025501102100666666,42,5.0,5.8421,0.0292,0.0703,14437,28322
+Deepening 0.1 s (network),Alpha-beta d5 (network),2324,O,232433334422341155544155226516116600,36,5.5,5.0,0.0766,0.0348,25521,15721
+Alpha-beta d5 (network),Deepening 0.1 s (network),5143,X,5143302324224433134,19,5.0,4.1429,0.0537,0.0782,10748,6771
+Deepening 0.1 s (network),Alpha-beta d5 (network),5143,X,51433333520524132,17,3.8571,5.0,0.0686,0.08,6032,10342
+Alpha-beta d5 (network),Deepening 0.1 s (network),3642,O,3642442322433335452206114515,28,5.0,4.8333,0.0245,0.0762,9319,19376
+Deepening 0.1 s (network),Alpha-beta d5 (network),3642,O,3642442322334135534011412112655566506600,40,6.3889,5.0,0.0704,0.0273,35381,13338
+Alpha-beta d5 (network),Deepening 0.1 s (network),0640,X,064035443321231,15,5.0,4.2,0.0368,0.0644,7372,5659
+Deepening 0.1 s (network),Alpha-beta d5 (network),0640,X,064035443356232,15,4.0,5.0,0.0613,0.0495,6766,7067
+Alpha-beta d5 (network),Deepening 0.1 s (network),0563,X,05633242333223445655566626244,29,5.0,4.8333,0.0467,0.084,14541,18168
+Deepening 0.1 s (network),Alpha-beta d5 (network),0563,O,05633242322344563454435552206666000101,38,5.6471,5.0,0.0752,0.0287,23605,12850
+Alpha-beta d5 (network),Deepening 0.1 s (network),5665,O,5665332423223065665336452520000011111144,40,5.0,5.8333,0.0447,0.0651,17419,23091
+Deepening 0.1 s (network),Alpha-beta d5 (network),5665,O,56653324440153342442663101,26,4.6364,5.0,0.0838,0.0491,14678,13329
+Alpha-beta d5 (network),Deepening 0.1 s (network),5043,O,504333335122661255115221444435066142006600,42,5.0,4.7895,0.0377,0.0794,18365,23420
+Deepening 0.1 s (network),Alpha-beta d5 (network),5043,O,504333335551226611121232,24,4.8,5.0,0.0819,0.0451,15932,12707
+Alpha-beta d5 (network),Deepening 0.1 s (network),6621,X,662112233311303022325155555001466006644,39,5.0,5.1176,0.0386,0.0775,15333,20910
+Deepening 0.1 s (network),Alpha-beta d5 (network),6621,O,6621141411443633222300366263441255000055,40,5.2778,5.0,0.0761,0.0422,23185,20626
+Alpha-beta d5 (network),Deepening 0.1 s (network),5256,O,52562245445233322453436351410110,32,5.0,5.0,0.035,0.075,12785,18558
+Deepening 0.1 s (network),Alpha-beta d5 (network),5256,O,525655114334343314415351222160400066660022,42,5.8947,5.0,0.0766,0.0219,32610,11904
+Alpha-beta d5 (network),Deepening 0.1 s (network),0141,O,0141444541155222152333,22,5.0,4.3333,0.0663,0.0755,16215,14973
+Deepening 0.1 s (network),Alpha-beta d5 (network),0141,X,01415112362253322335514153424,29,4.0769,5.0,0.0794,0.052,10548,15520
+Alpha-beta d5 (network),Deepening 0.1 s (network),1616,X,161636623333553656550051111000022,33,5.0,5.4286,0.034,0.0751,14873,23576
+Deepening 0.1 s (network),Alpha-beta d5 (network),1616,O,1616323323233211002666611255555544,34,5.4,5.0,0.0736,0.0348,26444,16071
+Alpha-beta d5 (network),Deepening 0.1 s (network),4300,draw,430033333004464644020222522555111111556666,42,5.0,6.3684,0.0253,0.066,11640,24685
+Deepening 0.1 s (network),Alpha-beta d5 (network),4300,draw,430033336222555232264411100664464610110555,42,5.5263,5.0,0.0796,0.0244,28456,11405
+Alpha-beta d5 (network),Deepening 0.1 s (network),2430,draw,243023224333443420006160555554052111116666,42,5.0,5.5789,0.0273,0.0711,14050,27572
+Deepening 0.1 s (network),Alpha-beta d5 (network),2430,X,243023223333464422146450111110000666655,39,6.0556,5.0,0.0733,0.0187,28909,8423
+Alpha-beta d5 (network),Deepening 0.1 s (network),2425,X,242522333331236625455544066044500006611,39,5.0,5.3529,0.0302,0.078,14827,22791
+Deepening 0.1 s (network),Alpha-beta d5 (network),2425,X,24252233330135525113020,23,4.2,5.0,0.0761,0.0477,11880,12408
+Alpha-beta d5 (network),Deepening 0.1 s (network),0426,O,042631223133411255444334,24,5.0,4.2,0.0545,0.0784,12468,9803
+Deepening 0.1 s (network),Alpha-beta d5 (network),0426,O,042631223133411255430454,24,4.5,5.0,0.0824,0.0425,11872,11064
+Alpha-beta d5 (network),Deepening 0.1 s (network),4164,O,41643543334565543166535411000000116622,38,5.0,5.5294,0.0335,0.0738,16648,32910
+Deepening 0.1 s (network),Alpha-beta d5 (network),4164,O,416435433565534544331511011660000022,36,5.5,5.0,0.0786,0.0276,28525,13872
+Alpha-beta d5 (network),Deepening 0.1 s (network),4423,X,442334433330425622555455111111022000066,39,5.0,5.9412,0.0226,0.0767,10503,32340
+Deepening 0.1 s (network),Alpha-beta d5 (network),4423,O,4423344333302222646566200014600611,34,5.0667,5.0,0.0812,0.0276,21649,11305
+Alpha-beta d5 (network),Deepening 0.1 s (network),0463,draw,046324344333345222455555111111066622000066,42,5.0,5.7368,0.0186,0.0769,9225,24883
+Deepening 0.1 s (network),Alpha-beta d5 (network),0463,X,04632442322433423355140000026666611,35,4.75,5.0,0.0767,0.0285,18445,9854
+Alpha-beta d5 (network),Deepening 0.1 s (network),2412,O,24123023131122300443316162666644,32,5.0,4.8571,0.0259,0.0738,10375,20160
+Deepening 0.1 s (network),Alpha-beta d5 (network),2412,O,2412303313233241011212644446666600,34,5.6667,5.0,0.0729,0.0263,23278,11216
+Alpha-beta d5 (network),Deepening 0.1 s (network),1161,O,1161124225443335213433221644666655,34,5.0,5.5333,0.034,0.0738,12542,23313
+Deepening 0.1 s (network),Alpha-beta d5 (network),1161,X,116112422544333001330024232,27,4.4167,5.0,0.0784,0.0389,16393,12253
+Alpha-beta d5 (network),Deepening 0.1 s (network),0452,X,0452445313355434431663222,25,5.0,4.7,0.0361,0.0811,11313,13054
+Deepening 0.1 s (network),Alpha-beta d5 (network),0452,O,0452444533232323,16,4.1667,5.0,0.0695,0.0349,5576,4831
+Alpha-beta d5 (network),Deepening 0.1 s (network),3005,X,3005333300535502222025444,25,5.0,4.5,0.0348,0.0809,9474,13718
+Deepening 0.1 s (network),Alpha-beta d5 (network),3005,X,300533330054663006655551111116622,33,5.2,5.0,0.0768,0.0361,24730,12783
+Alpha-beta d5 (network),Deepening 0.1 s (network),6110,O,61101124442242422106005656664155550033,38,5.0,5.4118,0.0252,0.0717,14341,33552
+Deepening 0.1 s (network),Alpha-beta d5 (network),6110,O,61101124442242422110006455555500666633,38,5.7647,5.0,0.0764,0.0197,29250,10593
+Alpha-beta d5 (network),Deepening 0.1 s (network),6056,O,60563423345442552114256211000114520033,38,5.0,4.5882,0.0367,0.082,17628,26868
+Deepening 0.1 s (network),Alpha-beta d5 (network),6056,O,605634333555353500644000644411111122,36,5.375,5.0,0.0768,0.0269,25050,11984
+Alpha-beta d5 (network),Deepening 0.1 s (network),4536,O,453633323432544522,18,5.0,4.4286,0.0275,0.0626,5728,10075
+Deepening 0.1 s (network),Alpha-beta d5 (network),4536,X,45363332343244155555441222112116600,35,5.9375,5.0,0.0749,0.0211,27203,8280
+Alpha-beta d5 (network),Deepening 0.1 s (network),5424,O,542442224401552551152110146600006336,36,5.0,5.625,0.0242,0.0725,11537,29891
+Deepening 0.1 s (network),Alpha-beta d5 (network),5424,draw,542442224401551551541621312666033333660000,42,6.5789,5.0,0.0704,0.0359,33607,16384
+Alpha-beta d5 (network),Deepening 0.1 s (network),6161,O,61613345311344313144666655542222225500,38,5.0,5.2941,0.077,0.0742,25623,22942
+Deepening 0.1 s (network),Alpha-beta d5 (network),6161,O,6161333354663444322224,22,3.7778,5.0,0.0794,0.0722,6398,13841
+Alpha-beta d5 (network),Deepening 0.1 s (network),5463,X,546333312352424,15,5.0,4.2,0.0438,0.0659,7139,5905
+Deepening 0.1 s (network),Alpha-beta d5 (network),5463,X,5463333123144546114413166660022,31,4.5,5.0,0.0765,0.0469,13293,12438
+Alpha-beta d5 (network),Deepening 0.1 s (network),4233,O,423333355525223424,18,5.0,4.1429,0.0822,0.0659,13020,8929
+Deepening 0.1 s (network),Alpha-beta d5 (network),4233,O,4233332345442234555252,22,4.3333,5.0,0.0786,0.0273,9367,6897
+Alpha-beta d5 (network),Deepening 0.1 s (network),5556,X,555622343332522044433545646,27,5.0,4.6364,0.0656,0.0848,18134,13396
+Deepening 0.1 s (network),Alpha-beta d5 (network),5556,O,555622343301532331221161665516620000,36,5.0,5.0,0.0813,0.0272,24758,10786
+Alpha-beta d5 (network),Deepening 0.1 s (network),2024,draw,202422334333443420006160555554052111116666,42,5.0,5.5789,0.0278,0.0718,13990,27669
+Deepening 0.1 s (network),Alpha-beta d5 (network),2024,X,20242233433344342000646210066111511,35,5.375,5.0,0.0759,0.0242,23045,9886
+Alpha-beta d5 (network),Deepening 0.1 s (network),0345,X,034533335242424,15,5.0,4.0,0.046,0.0635,6290,3591
+Deepening 0.1 s (network),Alpha-beta d5 (network),0345,X,03453333525542434,17,4.1429,5.0,0.0677,0.049,7331,7105
+Alpha-beta d5 (network),Deepening 0.1 s (network),2611,X,2611334,7,5.0,2.0,0.0387,0.0027,1693,44
+Deepening 0.1 s (network),Alpha-beta d5 (network),2611,X,2611334,7,2.0,5.0,0.0047,0.054,135,1372
+Alpha-beta d5 (network),Deepening 0.1 s (network),0520,O,052031333001522311553112225566666644,36,5.0,5.25,0.039,0.0724,15653,23932
+Deepening 0.1 s (network),Alpha-beta d5 (network),0520,X,0520313333135544422,19,4.375,5.0,0.069,0.0311,10126,6214
+Alpha-beta d5 (network),Deepening 0.1 s (network),5126,X,512614224424333,15,5.0,4.2,0.0366,0.0628,5868,6339
+Deepening 0.1 s (network),Alpha-beta d5 (network),5126,X,512614224422333,15,4.0,5.0,0.0622,0.0422,7823,4789
+Alpha-beta d5 (network),Deepening 0.1 s (network),1236,X,12363332213223111555615660660525000,35,5.0,5.3333,0.0255,0.0787,11143,25726
+Deepening 0.1 s (network),Alpha-beta d5 (network),1236,X,12363332213223111555655510266006644,35,5.3125,5.0,0.0729,0.021,25017,9909
+Alpha-beta d5 (network),Deepening 0.1 s (network),0061,O,0061144434433333211020012201242655666655,40,5.0,5.9444,0.0273,0.071,13207,29674
+Deepening 0.1 s (network),Alpha-beta d5 (network),0061,X,00611444344333334111162660050202225562655,41,5.4737,5.0,0.0759,0.0219,27425,9174
+Alpha-beta d5 (network),Deepening 0.1 s (network),6510,O,6510223423410343304421221556000466635611,40,5.0,4.7222,0.0513,0.0814,22517,20272
+Deepening 0.1 s (network),Alpha-beta d5 (network),6510,O,65101552112244245445254206661100600633,38,5.2941,5.0,0.0766,0.0409,22517,17593
+Alpha-beta d5 (network),Deepening 0.1 s (network),6454,O,6454454455540503333633661111100120022222,40,5.0,5.2778,0.0263,0.0787,12672,27223
+Deepening 0.1 s (network),Alpha-beta d5 (network),6454,O,64544544555405162333232266101116612200,38,5.8235,5.0,0.084,0.0267,34845,12552
+Alpha-beta d5 (network),Deepening 0.1 s (network),4500,O,4500333331441135655141145522246662226600,40,5.0,5.5556,0.0437,0.0759,18440,27487
+Deepening 0.1 s (network),Alpha-beta d5 (network),4500,O,4500555114414433335331546661160000226622,40,5.7778,5.0,0.0771,0.0318,27023,13858
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),6363,O,63636623333122242621605555550110,32,6.1429,4.9286,0.079,0.0794,48325,18439
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),6363,O,6363326642301124,16,4.0,4.0,0.0709,0.0535,5886,11858
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0243,O,024333334224424342525550006666551111116600,42,7.4737,6.7368,0.0719,0.0701,95711,41494
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0243,X,024334333013100006444111145555666665522,39,5.9444,7.0588,0.0745,0.0716,31462,81216
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),3662,draw,366233322322320066000044664511545555441111,42,7.3684,6.3684,0.0711,0.0732,73181,33111
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),3662,O,36623333326222666111141404,26,5.0909,5.8182,0.0762,0.0664,14643,38119
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),3241,X,3241443321535,13,3.8,4.0,0.0462,0.0572,11155,3254
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),3241,X,32414423343443152013000,23,4.2,5.4444,0.073,0.0729,11227,37631
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),4121,draw,412135221323331211355542556666600644440000,42,7.2105,6.1579,0.0715,0.072,74927,26404
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),4121,O,4121445315333545511335016000440022,34,5.0667,5.8,0.0816,0.0751,18048,60160
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),6046,X,60463544213223455335405004622,29,5.3077,4.8333,0.0788,0.0869,51474,20402
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),6046,O,604635333554325255310666600001111122,36,5.375,6.0625,0.0729,0.0671,20096,54743
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),2456,draw,245644523334344110336551111505666600002222,42,6.6842,5.6842,0.0726,0.0747,81361,28385
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),2456,O,245644252214303145533336,24,4.6,4.8,0.0822,0.0721,11222,25637
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),4120,O,41202214052414424100002555556666661133,38,6.3529,5.7059,0.0718,0.0714,69011,25727
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),4120,draw,412045445225502214524111165666333333006060,42,6.1579,7.3158,0.0731,0.0646,27183,80888
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),5065,O,5065344554411116633353341045160000662222,40,6.3333,5.6667,0.0689,0.0687,63478,23267
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),5065,O,506553333313551110141204044222,30,4.6923,5.2308,0.0796,0.0728,13969,35698
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),2340,O,234033330222444344000055522656111111666655,42,7.7368,6.7895,0.0638,0.0637,76226,35135
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),2340,O,2340333222443414431211125551655500,34,5.5333,6.2,0.0774,0.071,21573,59128
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),2324,draw,232433442233632244466000000666555555111111,42,7.3684,6.7368,0.0677,0.0654,84005,31680
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),2324,O,23243433365445,14,4.2,3.8,0.0658,0.0504,6280,11216
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),5143,X,5143333344451522264,19,4.625,4.1429,0.0642,0.0727,28752,8769
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),5143,O,5143333201322225355454445642111616,34,5.4667,5.9333,0.0784,0.0695,29011,56688
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),3642,X,3642333432244253455650252,25,5.2727,4.8,0.0708,0.0753,41240,13006
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),3642,X,364243443333252224021466600055500665511,39,5.9444,7.0588,0.0753,0.0732,33845,69444
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0640,X,064035443356232,15,4.5,4.2,0.0547,0.0646,15745,5704
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0640,X,0640324344333542223224555550000111166,37,5.8824,6.6875,0.0723,0.0707,30376,64242
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0563,draw,056332422332444343455500202006666611111155,42,7.0526,6.2105,0.0674,0.0669,77346,25069
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0563,O,05633335324444205535500441600661111122,38,5.7647,6.4118,0.0749,0.0684,26829,68349
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),5665,X,566555113233313113626621522644444,33,5.6,5.1429,0.0746,0.0803,45512,20358
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),5665,X,566553333355222232054002000666644,33,5.1333,6.1429,0.0741,0.0729,23447,59533
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),5043,draw,504333335122224443412566601110064215006655,42,6.0526,4.8421,0.0765,0.0797,74043,26208
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),5043,O,504333335551226612211010,24,4.9,4.9,0.0831,0.0722,18189,34391
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),6621,O,6621142242422466660000505550454533333311,40,6.5,5.8333,0.0734,0.0711,80147,25797
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),6621,X,662111133233242135225355566150000006644,39,5.6111,6.5882,0.0724,0.0714,30903,67949
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),5256,X,525633332311221145444,21,4.5556,4.25,0.072,0.0798,26062,8459
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),5256,O,525655122211101210620303003666645533,36,5.3125,5.875,0.0793,0.0726,24963,59830
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0141,O,014114154545540122002525224100666633,36,6.375,5.5,0.0694,0.0676,80050,31957
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0141,O,014153333314112356555510222200020666664444,42,6.2105,7.6316,0.0733,0.0661,29129,74039
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),1616,X,16163662223311233232661155555544444,35,6.0,5.6667,0.0674,0.071,48138,19699
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),1616,X,161630331124240,15,3.8333,4.2,0.0644,0.0618,6856,9083
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),4300,draw,430033334442222300244266666006111111555555,42,7.5789,6.7895,0.0663,0.0643,78528,30630
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),4300,O,430033336310114004144606645555551122,36,5.5625,6.3125,0.0786,0.0699,27702,60032
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),2430,O,243033332444436222260400006611111155555566,42,6.8947,6.1579,0.0746,0.0715,56982,20448
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),2430,X,243023224443246462033366005661111110055,39,5.5,6.4706,0.0762,0.0732,24452,62534
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),2425,X,2425323345131,13,4.2,4.0,0.0467,0.0602,14605,3401
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),2425,X,242522344410233334324666666000111,33,5.1333,6.1429,0.0758,0.0734,20674,50066
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0426,O,0426312231132330613224411444666655000055,40,6.9444,5.7778,0.0732,0.0702,83187,25178
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0426,X,042631232233324442430004660066655555511,39,5.9444,6.9412,0.0686,0.0685,27143,62636
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),4164,draw,416443320242233323614426666000110055555511,42,7.2632,6.6316,0.0678,0.0657,74986,29583
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),4164,O,416435453334345535145611616100000022,36,5.4375,6.125,0.0788,0.0759,21267,57004
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),4423,draw,442334433353404552506000062222111111666655,42,7.3158,6.2632,0.0692,0.0663,85917,26646
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),4423,O,4423344333340252224201666666000011,34,5.8,6.6,0.0775,0.0705,29890,71306
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0463,O,0463243443330232224125466600006611,34,6.1333,5.3333,0.0748,0.0762,56015,25711
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0463,O,046323332242322311666060000655444455,36,5.625,6.3125,0.0762,0.0706,23716,54333
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),2412,O,241223243564424555156425011011666633,36,6.0625,5.3125,0.0743,0.0735,64548,27220
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),2412,O,2412232322341535,16,4.3333,4.3333,0.0693,0.0533,5500,12875
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),1161,O,1161122225543325533331261066665544,34,6.2,5.0,0.0728,0.0713,55126,18414
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),1161,O,116113333314555535516466444400000022,36,5.5,6.125,0.0765,0.0706,22678,60570
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0452,X,045211222544455112435611642566000660033,39,6.0556,5.7647,0.068,0.0718,73425,31080
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0452,X,0452445554222441333,19,4.375,5.2857,0.0666,0.0596,13348,23335
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),3005,O,300533335444544315151154000066661122,36,6.125,5.5625,0.072,0.0703,60473,27016
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),3005,X,300533355355311114101656440004466,33,4.9333,6.3571,0.0786,0.0745,19442,58595
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),6110,X,611033333443544114255621140000055,33,5.3333,4.7143,0.0753,0.0808,49935,14492
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),6110,X,611011222263122333164644455665554453300,39,5.0,6.0588,0.0786,0.0758,21471,53911
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),6056,X,6056343335554444353405111111000022222,37,5.5882,5.375,0.074,0.0786,51023,22958
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),6056,O,60563423345442552425223643350006660011,38,5.5294,6.2941,0.0812,0.0744,23643,76842
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),4536,X,4536334456232,13,3.8,4.0,0.0463,0.0566,6321,3374
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),4536,O,4536353353052112236211121266665500,34,4.9333,5.6667,0.0751,0.0692,18515,47027
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),5424,O,54244245225455242501010011110066666633,38,7.3529,6.6471,0.0635,0.0656,63068,34962
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),5424,O,5424422425221503355411143333506600,34,5.5333,6.0,0.0755,0.0681,23370,51343
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),6161,X,616145115154453266323,21,4.2222,4.25,0.0694,0.0763,22960,10622
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),6161,O,6161333354663440554212,22,4.1111,4.5556,0.0813,0.0695,8628,20684
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),5463,X,54633331215112464,17,4.2857,4.0,0.0602,0.0706,14609,5554
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),5463,O,54633335321551222112131260556644,32,4.7143,5.2143,0.0806,0.0738,15396,34484
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),4233,X,4233332345522441410310242555566666600,37,6.0588,5.4375,0.0694,0.0756,74186,24535
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),4233,O,42333244332244320400002505111555,32,4.8571,6.0,0.0741,0.0665,15620,60026
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),5556,X,555655422223410144421241166133333,33,5.4,5.1429,0.0757,0.0797,54980,17580
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),5556,draw,555623353322233525026660006611111144444400,42,6.6842,7.4211,0.0741,0.0653,37399,83304
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),2024,X,202433223333262144440004006555665556611,39,6.8333,6.2941,0.0681,0.075,64578,26409
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),2024,X,202422334443246462363366650100111110055,39,5.9444,6.9412,0.0711,0.0683,27272,60770
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0345,X,034533335242424,15,4.5,4.4,0.0525,0.0631,16541,6706
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0345,O,03453334454344035560060606661111112222,38,5.2941,5.8235,0.0812,0.0755,24387,50610
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),2611,X,2611334,7,2.0,2.0,0.0011,0.002,128,44
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),2611,X,2611340,7,2.0,2.0,0.0028,0.0005,135,41
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0520,X,052031222333313010014151205244665554464,39,6.2778,5.5294,0.0702,0.0727,57460,20453
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0520,O,052031333112141154644522,24,4.4,5.0,0.0816,0.0715,10117,25909
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),5126,X,51263444533434435532101122226115500,35,6.3125,5.8,0.0784,0.086,78717,26976
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),5126,X,51265222551336333663455660000220011,35,4.75,6.0667,0.0785,0.0731,21743,59964
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),1236,X,1236233322311141464,19,4.875,4.7143,0.0655,0.0766,20824,11794
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),1236,X,1236333132222314566445626600011144455,37,5.1176,6.375,0.0772,0.0734,23763,60956
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),0061,X,00611444244222112300116626660045533,35,5.6875,5.0,0.0735,0.0773,54280,19522
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),0061,O,006111144322323224241446133366556655,36,5.375,6.0,0.0778,0.0708,20031,52654
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),6510,X,651022233322335612555114444,27,5.0833,4.3636,0.0766,0.0836,32958,12936
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),6510,X,6510111333352320424,19,3.625,4.4286,0.0761,0.073,4335,11197
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),6454,X,6454415323553345316,19,4.75,4.4286,0.0675,0.0749,18369,7173
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),6454,O,64544546440212212522510111556633,32,5.0,5.2143,0.0803,0.0751,14973,32763
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),4500,O,4500555111444451116566463333332222226600,40,6.5,5.5556,0.0721,0.0715,67627,22566
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),4500,X,45003331335161155531100560660662222,35,5.25,6.0667,0.0739,0.075,21725,57904
