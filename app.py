@@ -70,6 +70,9 @@ def your_move(column):
 
 def computer_move():
     """Called at the end of a page run, after your piece is on screen, so you see it land before the reply."""
+    # The browser version only sends the page to the screen while Python waits, not while it searches, so wait a
+    # moment first. Without this, Hard (which searches for a full second) showed your piece only with its reply.
+    time.sleep(0.05)
     start = time.perf_counter()
     move = st.session_state.agent.choose(st.session_state.boards[-1])
     time.sleep(max(0, pause() - (time.perf_counter() - start)))
