@@ -1,0 +1,31 @@
+agent,opponent,games,wins,draws,losses,score,ci_low,ci_high
+Random,Minimax d4 (heuristic),100,0,0,100,0.0,0.0,0.0
+Random,Alpha-beta d5 (heuristic),100,0,0,100,0.0,0.0,0.0
+Random,Alpha-beta d5 (network),100,0,0,100,0.0,0.0,0.0
+Random,Deepening 0.1 s (heuristic),100,0,0,100,0.0,0.0,0.0
+Random,Deepening 0.1 s (network),100,1,0,99,0.01,0.0,0.03
+Minimax d4 (heuristic),Random,100,100,0,0,1.0,1.0,1.0
+Minimax d4 (heuristic),Alpha-beta d5 (heuristic),100,34,17,49,0.425,0.345,0.505
+Minimax d4 (heuristic),Alpha-beta d5 (network),100,47,10,43,0.52,0.44,0.6
+Minimax d4 (heuristic),Deepening 0.1 s (heuristic),100,30,14,56,0.37,0.29,0.45
+Minimax d4 (heuristic),Deepening 0.1 s (network),100,42,10,48,0.47,0.375,0.57
+Alpha-beta d5 (heuristic),Random,100,100,0,0,1.0,1.0,1.0
+Alpha-beta d5 (heuristic),Minimax d4 (heuristic),100,49,17,34,0.575,0.495,0.655
+Alpha-beta d5 (heuristic),Alpha-beta d5 (network),100,62,8,30,0.66,0.585,0.735
+Alpha-beta d5 (heuristic),Deepening 0.1 s (heuristic),100,35,11,54,0.405,0.32,0.49
+Alpha-beta d5 (heuristic),Deepening 0.1 s (network),100,48,8,44,0.52,0.44,0.605
+Alpha-beta d5 (network),Random,100,100,0,0,1.0,1.0,1.0
+Alpha-beta d5 (network),Minimax d4 (heuristic),100,43,10,47,0.48,0.4,0.56
+Alpha-beta d5 (network),Alpha-beta d5 (heuristic),100,30,8,62,0.34,0.265,0.415
+Alpha-beta d5 (network),Deepening 0.1 s (heuristic),100,25,6,69,0.28,0.2,0.36
+Alpha-beta d5 (network),Deepening 0.1 s (network),100,46,10,44,0.51,0.43,0.59
+Deepening 0.1 s (heuristic),Random,100,100,0,0,1.0,1.0,1.0
+Deepening 0.1 s (heuristic),Minimax d4 (heuristic),100,56,14,30,0.63,0.55,0.71
+Deepening 0.1 s (heuristic),Alpha-beta d5 (heuristic),100,54,11,35,0.595,0.51,0.68
+Deepening 0.1 s (heuristic),Alpha-beta d5 (network),100,69,6,25,0.72,0.64,0.8
+Deepening 0.1 s (heuristic),Deepening 0.1 s (network),100,55,11,34,0.605,0.52,0.685
+Deepening 0.1 s (network),Random,100,99,0,1,0.99,0.97,1.0
+Deepening 0.1 s (network),Minimax d4 (heuristic),100,48,10,42,0.53,0.43,0.625
+Deepening 0.1 s (network),Alpha-beta d5 (heuristic),100,44,8,48,0.48,0.395,0.56
+Deepening 0.1 s (network),Alpha-beta d5 (network),100,44,10,46,0.49,0.41,0.57
+Deepening 0.1 s (network),Deepening 0.1 s (heuristic),100,34,11,55,0.395,0.315,0.48
