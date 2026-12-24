@@ -8,9 +8,9 @@ The project compares ways of choosing a move: random play, minimax, alpha-beta p
 We want to know whether a network trained on labelled positions beats a hand-written scoring function, first at the
 same search depth and then with the same thinking time.
 
-So far you can play against a random opponent, minimax at depth 2 or 4, alpha-beta at depth 6, iterative deepening
-with one second per move, or alpha-beta at depth 4 that scores positions with the neural network. The tournament
-between them isn't built yet.
+There are three levels: Easy plays random moves, Medium is alpha-beta looking 4 moves ahead, and Hard is iterative
+deepening with one second per move. "More opponents" lists every opponent, including alpha-beta that scores positions
+with the neural network. The Results tab shows both experiments.
 
 ## Run the game on your computer
 
@@ -26,6 +26,8 @@ streamlit run app.py
 ```
 
 On Mac or Linux, replace the two `.venv` lines with `python3.14 -m venv .venv` and `source .venv/bin/activate`.
+If PowerShell refuses to run `.venv\Scripts\activate`, skip that line and start the next commands with
+`.venv\Scripts\python -m`, for example `.venv\Scripts\python -m pip install -r requirements-dev.txt`.
 
 Run the tests with `python -m pytest`. A few slower checks, such as alpha-beta giving the same scores as minimax, run
 with `python -m pytest -m slow` (about a minute and a half).
@@ -36,7 +38,9 @@ The rules, the opponents and the page are separate files, so each can be changed
 
 | File | What it does |
 |---|---|
-| `app.py` | The page you play on |
+| `app.py` | The page you play on, with the Play and Results tabs |
+| `src/ui.py`, `ui.css`, `ui.js` | The board, the falling pieces, the landing sound and the end-of-game screen |
+| `src/results_page.py` | The Results tab, read from the files in `results/` |
 | `src/board.py` | Rules of the game, with the board stored as two integers |
 | `src/agents.py` | What every opponent has in common, and the random one |
 | `src/heuristic.py` | Scores an unfinished position by counting open lines of four |
@@ -93,6 +97,62 @@ python -m experiments.train_network
 python -m experiments.plot_network
 python -m experiments.eval_speed
 ```
+
+## Experiment 1: how much alpha-beta saves
+
+Positions visited, averaged over 20 fixed positions ([results/pruning.csv](results/pruning.csv),
+[chart](results/pruning.png)):
+
+| Depth | Minimax | Alpha-beta | Alpha-beta, centre first |
+|---|---|---|---|
+| 4 | 2,323 | 644 | 290 |
+| 6 | 94,086 | 9,316 | 3,450 |
+| 8 | 3,672,553 | 128,799 | 40,659 |
+
+At depth 8, alpha-beta that tries the centre columns first visits about 90 times fewer positions than minimax and
+takes 0.47 seconds instead of 51.
+
+## Experiment 2: round-robin tournament
+
+Six agents played every other agent 100 times, 1,500 games in all. Each pairing played 50 random four-move openings
+twice, once from each side. Score = (wins + draws / 2) / games, and the 95% confidence interval comes from resampling
+the openings ([results/tournament_agents.csv](results/tournament_agents.csv)):
+
+| Agent | Score (95% CI) | Wins / draws / losses | Mean depth |
+|---|---|---|---|
+| Iterative deepening, 0.1 s, hand-written scoring | 0.710 (0.666 to 0.752) | 334 / 42 / 124 | 6.13 |
+| Alpha-beta depth 5, hand-written scoring | 0.632 (0.592 to 0.670) | 294 / 44 / 162 | 5.00 |
+| Iterative deepening, 0.1 s, network | 0.577 (0.541 to 0.613) | 269 / 39 / 192 | 5.35 |
+| Minimax depth 4, hand-written scoring | 0.557 (0.514 to 0.599) | 253 / 51 / 196 | 4.00 |
+| Alpha-beta depth 5, network | 0.522 (0.483 to 0.560) | 244 / 34 / 222 | 5.00 |
+| Random | 0.002 (0.000 to 0.006) | 1 / 0 / 499 | |
+
+Head to head, the hand-written scoring against the network
+([results/tournament_pairings.csv](results/tournament_pairings.csv)):
+
+- **Same depth** (alpha-beta, depth 5): 0.66 (0.585 to 0.735), from 62 wins, 8 draws and 30 losses.
+- **Same time** (0.1 seconds a move): 0.605 (0.52 to 0.685), from 55 wins, 11 draws and 34 losses. With the same
+  time, the hand-written scoring also searched deeper on average (6.13 against 5.35), because it is faster to compute.
+
+Both intervals lie above 0.5, so in these games the hand-written scoring beat the network at the same depth and at
+the same thinking time.
+
+[results/lost_games.txt](results/lost_games.txt) looks at the network's losses in those two pairings. It was already
+lost at its first move in only 1 of 62 and 1 of 55 games. In the five mistakes shown there, the network's own search
+ranked the losing move best, while the same search with the hand-written scoring preferred a safe column.
+
+To run the experiments again (the chart needs `pip install -r requirements-train.txt`):
+
+```
+python -m experiments.pruning
+python -m experiments.plot_pruning
+python -m experiments.tournament
+python -m experiments.tournament_stats
+python -m experiments.lost_games
+```
+
+`experiments.pruning` is slow because plain minimax at depth 8 takes about 50 seconds per position. If
+`experiments.tournament` stops, run it again: games already in `results/tournament.csv` are skipped.
 
 ## Team
 
