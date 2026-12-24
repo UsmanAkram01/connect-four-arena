@@ -126,3 +126,11 @@
 .c4-stat b { display: block; font-size: 1.1rem; }
 .c4-stat span { font-size: 0.7rem; color: var(--muted); }
 .c4-explain { font-size: 0.85rem; color: var(--muted); margin: 0; }
+
+/* Results tab: head-to-head grid */
+.c4-grid { border-collapse: separate; border-spacing: 2px; font-size: 0.85rem; width: 100%; }
+.c4-grid th { font-weight: 600; color: var(--muted); padding: 4px; }
+.c4-grid-box { overflow-x: auto; } /* if it is still too wide, it scrolls in its own box */
+.c4-grid th.c4-name { text-align: left; color: inherit; font-weight: 400; }
+.c4-grid td { text-align: center; padding: 6px 2px; border-radius: 4px; min-width: 2.4rem; }
+.c4-grid td.c4-self { color: var(--muted); }
