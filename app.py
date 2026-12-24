@@ -4,7 +4,7 @@ import time
 
 import streamlit as st
 
-from src import ui
+from src import results_page, ui
 from src.agents import RandomAgent
 from src.board import COLUMNS, ROWS, Board
 from src.heuristic import evaluate
@@ -129,33 +129,37 @@ st.html(ui.style())
 st.html('<h1 class="c4-title"><span class="r">Connect</span>-<span class="y">Four</span> Arena</h1>')
 st.caption("Get four in a row before the computer does.")
 
-st.segmented_control("Difficulty", list(LEVELS), key="level", on_change=pick_level, width="stretch")
-if st.session_state.level:
-    st.caption(LEVEL_NOTES[st.session_state.level])
-with st.expander("More opponents"):
-    st.selectbox("Opponent", list(AGENTS), key="opponent", on_change=pick_opponent)
-st.segmented_control(
-    "Who starts?", ["You", "Computer"], key="starter", required=True, on_change=new_game, width="stretch"
-)
+play_tab, results_tab = st.tabs(["Play", "Results"])
+with play_tab:
+    st.segmented_control("Difficulty", list(LEVELS), key="level", on_change=pick_level, width="stretch")
+    if st.session_state.level:
+        st.caption(LEVEL_NOTES[st.session_state.level])
+    with st.expander("More opponents"):
+        st.selectbox("Opponent", list(AGENTS), key="opponent", on_change=pick_opponent)
+    st.segmented_control(
+        "Who starts?", ["You", "Computer"], key="starter", required=True, on_change=new_game, width="stretch"
+    )
 
-st.html(status(board))
-with st.container(key="drop"):
-    for c in range(COLUMNS):
-        playable = c in board.legal_moves() and not st.session_state.thinking
-        st.button("▼", key=f"column-{c}", help=f"Drop in column {c + 1}", disabled=not playable,
-                  on_click=your_move, args=(c,))
+    st.html(status(board))
+    with st.container(key="drop"):
+        for c in range(COLUMNS):
+            playable = c in board.legal_moves() and not st.session_state.thinking
+            st.button("▼", key=f"column-{c}", help=f"Drop in column {c + 1}", disabled=not playable,
+                      on_click=your_move, args=(c,))
 
-new_piece, st.session_state.new_piece = st.session_state.new_piece, None  # animate a piece only once
-celebrate = new_piece is not None and board.winner() == you()
-st.html(ui.board_html(board, new_piece, celebrate), unsafe_allow_javascript=True)
+    new_piece, st.session_state.new_piece = st.session_state.new_piece, None  # animate a piece only once
+    celebrate = new_piece is not None and board.winner() == you()
+    st.html(ui.board_html(board, new_piece, celebrate), unsafe_allow_javascript=True)
 
-with st.container(horizontal=True, key="actions"):
-    your_moves_made = len(st.session_state.boards) > (2 if you() == "O" else 1)
-    st.button("↶ Undo", key="undo", disabled=st.session_state.thinking or not your_moves_made, on_click=undo)
-    st.button("New game", key="new-game", type="primary", on_click=new_game)
+    with st.container(horizontal=True, key="actions"):
+        your_moves_made = len(st.session_state.boards) > (2 if you() == "O" else 1)
+        st.button("↶ Undo", key="undo", disabled=st.session_state.thinking or not your_moves_made, on_click=undo)
+        st.button("New game", key="new-game", type="primary", on_click=new_game)
 
-with st.expander("What the computer was thinking", expanded=True):
-    st.html(ui.thinking_html(st.session_state.last_move))
+    with st.expander("What the computer was thinking", expanded=True):
+        st.html(ui.thinking_html(st.session_state.last_move))
+with results_tab:
+    results_page.show()
 
 if st.session_state.thinking:
     computer_move()
