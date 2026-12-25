@@ -1,0 +1,90 @@
+== Alpha-beta d5 (network) against Alpha-beta d5 (heuristic): 62 losses ==
+Already lost when the network first moved: 1 of 62.
+The 3 shortest losses with a clear mistake:
+
+Game Alpha-beta d5 (heuristic) (X) vs Alpha-beta d5 (network) (O), opening 3241, moves 3241443321535
+The network played O. Its mistake was move 8, column 4:
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . O . .
+. . . X X . .
+. O O X X . .
+1 2 3 4 5 6 7
+After it, the opponent wins by force in 5 more moves.
+Columns that avoided a forced loss: 3, 7. Alpha-beta depth 5 with the heuristic would play column 3.
+What a depth-5 search with each evaluation thought of each move, from the network's side (higher is better for the network; about 1,000,000 means it saw its own loss):
+  column 3 (safe): network -611, heuristic -12
+  column 7 (safe): network -825, heuristic -30
+  column 4 (mistake): network -429, heuristic -22
+
+Game Alpha-beta d5 (heuristic) (X) vs Alpha-beta d5 (network) (O), opening 2425, moves 2425323345131
+The network played O. Its mistake was move 8, column 4:
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . O . . . .
+. . X X . . .
+. . X X O O .
+1 2 3 4 5 6 7
+After it, the opponent wins by force in 5 more moves.
+Columns that avoided a forced loss: 1, 5. Alpha-beta depth 5 with the heuristic would play column 5.
+What a depth-5 search with each evaluation thought of each move, from the network's side (higher is better for the network; about 1,000,000 means it saw its own loss):
+  column 1 (safe): network -867, heuristic -30
+  column 5 (safe): network -831, heuristic -12
+  column 4 (mistake): network -411, heuristic -22
+
+Game Alpha-beta d5 (heuristic) (X) vs Alpha-beta d5 (network) (O), opening 4536, moves 4536334421231
+The network played O. Its mistake was move 8, column 5:
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . O . . .
+. . . X X . .
+. . . X X O O
+1 2 3 4 5 6 7
+After it, the opponent wins by force in 5 more moves.
+Columns that avoided a forced loss: 2, 6. Alpha-beta depth 5 with the heuristic would play column 6.
+What a depth-5 search with each evaluation thought of each move, from the network's side (higher is better for the network; about 1,000,000 means it saw its own loss):
+  column 2 (safe): network -627, heuristic -26
+  column 6 (safe): network -501, heuristic -6
+  column 5 (mistake): network -307, heuristic -22
+
+== Deepening 0.1 s (network) against Deepening 0.1 s (heuristic): 55 losses ==
+Already lost when the network first moved: 1 of 55.
+The 2 shortest losses with a clear mistake:
+
+Game Deepening 0.1 s (network) (X) vs Deepening 0.1 s (heuristic) (O), opening 2324, moves 23243433365445
+The network played X. Its mistake was move 9, column 4:
+. . . . . . .
+. . . . . . .
+. . . O . . .
+. . . X . . .
+. . X X O . .
+. . X O O . .
+1 2 3 4 5 6 7
+After it, the opponent wins by force in 5 more moves.
+Columns that avoided a forced loss: 2, 3, 5, 6, 7. Alpha-beta depth 5 with the heuristic would play column 3.
+What a depth-5 search with each evaluation thought of each move, from the network's side (higher is better for the network; about 1,000,000 means it saw its own loss):
+  column 2 (safe): network -15, heuristic +31
+  column 3 (safe): network +387, heuristic +54
+  column 5 (safe): network +311, heuristic +26
+  column 6 (safe): network -115, heuristic +15
+  column 7 (safe): network -65, heuristic +15
+  column 4 (mistake): network +447, heuristic +24
+
+Game Deepening 0.1 s (heuristic) (X) vs Deepening 0.1 s (network) (O), opening 0640, moves 064035443356232
+The network played O. Its mistake was move 10, column 4:
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . O . .
+O . . X X . .
+X . . X X O O
+1 2 3 4 5 6 7
+After it, the opponent wins by force in 5 more moves.
+Columns that avoided a forced loss: 2, 6. Alpha-beta depth 5 with the heuristic would play column 6.
+What a depth-5 search with each evaluation thought of each move, from the network's side (higher is better for the network; about 1,000,000 means it saw its own loss):
+  column 2 (safe): network -702, heuristic -28
+  column 6 (safe): network -347, heuristic -4
+  column 4 (mistake): network -300, heuristic -23

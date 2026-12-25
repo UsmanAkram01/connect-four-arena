@@ -14,7 +14,7 @@
       import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
 
       // Every Python file the app imports has to be listed here.
-      const paths = ["app.py", "src/__init__.py", "src/agents.py", "src/board.py", "src/dataset.py", "src/heuristic.py", "src/network.py", "src/search.py", "models/network.npz"];
+      const paths = ["app.py", "src/__init__.py", "src/agents.py", "src/board.py", "src/dataset.py", "src/heuristic.py", "src/network.py", "src/results_page.py", "src/search.py", "src/ui.py", "src/ui.css", "src/ui.js", "models/network.npz", ".streamlit/config.toml", "results/pruning.csv", "results/pruning.png", "results/tournament_agents.csv", "results/tournament_pairings.csv"];
       const files = Object.fromEntries(paths.map((path) => [path, { url: new URL(path, location.href).href }]));
       mount({ requirements: ["numpy"], entrypoint: "app.py", files }, document.getElementById("root"));
     </script>
